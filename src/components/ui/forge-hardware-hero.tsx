@@ -886,3 +886,10 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
 }
 
 
+const HeroCopy = memo(HeroCopyBase)
+
+
+
+
+
+
