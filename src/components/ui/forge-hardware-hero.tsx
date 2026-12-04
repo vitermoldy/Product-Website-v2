@@ -2873,3 +2873,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   mix-blend-mode: screen;
 }
 
+.fg-picker {
