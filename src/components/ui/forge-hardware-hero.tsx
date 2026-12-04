@@ -1067,3 +1067,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
       onFocus={() => onActive(id)}
       onBlur={() => onActive(null)}
       style={style}
+      className="fg-tool fg-focus absolute cursor-pointer rounded-[10px] transition-[scale] duration-150 after:absolute after:-inset-2 after:content-[''] active:scale-[0.97]"
