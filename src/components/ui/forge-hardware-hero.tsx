@@ -1793,3 +1793,4 @@ const ForgeSplash = () => {
                 className='fg-splash-flash absolute inset-x-[-25%] bottom-[-0.08em] h-[0.16em]'
               />
               <Sparks seed={index + 1} count={SPLASH.sparks} at={impactAt(index)} go={go} />
+            </span>
