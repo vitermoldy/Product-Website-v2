@@ -2204,3 +2204,4 @@ const Navbar = () => {
             >
               {menuOpen ? <X aria-hidden className='size-5' /> : <Menu aria-hidden className='size-5' />}
             </button>
+          </div>
