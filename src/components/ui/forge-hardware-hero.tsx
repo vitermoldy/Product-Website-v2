@@ -625,3 +625,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         const width = Math.max(1, Math.round(canvas.clientWidth * scale))
         const height = Math.max(1, Math.round(canvas.clientHeight * scale))
 
+        if (canvas.width !== width || canvas.height !== height) {
