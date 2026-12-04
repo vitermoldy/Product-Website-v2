@@ -2119,3 +2119,5 @@ const Navbar = () => {
     const handleScroll = () => setScrolled(window.scrollY > NAV.frostAfter)
 
     handleScroll()
+    window.addEventListener('scroll', handleScroll, { passive: true })
+
