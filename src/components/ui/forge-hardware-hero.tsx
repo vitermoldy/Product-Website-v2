@@ -2348,3 +2348,4 @@ const HeroSection = () => {
             </m.div>
             <m.div {...reveal(0.5, opened)} className='fg-bench-reveal'>
               <KitBoard
+                project={projectId}
