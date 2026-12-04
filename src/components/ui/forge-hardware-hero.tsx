@@ -2982,3 +2982,4 @@ const Forge = ({
           <script dangerouslySetInnerHTML={{ __html: noSplashScript }} />
           <OpeningProvider>
             <Navbar />
+            <main>{projects.length > 0 && <HeroSection />}</main>
