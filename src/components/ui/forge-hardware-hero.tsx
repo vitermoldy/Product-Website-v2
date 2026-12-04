@@ -550,3 +550,4 @@ const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
 const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) => {
   const { INTRO, SHADER } = useForge()
 
+  // Refs
