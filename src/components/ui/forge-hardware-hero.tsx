@@ -932,3 +932,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
     buttonRefs.current[next]?.focus()
   }
 
+  return (
