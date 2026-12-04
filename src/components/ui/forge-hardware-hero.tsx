@@ -75,3 +75,4 @@ export interface ForgeProject {
   id: ProjectId
   /** Label of the tab */
   label: string
+  /** Built-in icon name, or an icon component, for the tab */
