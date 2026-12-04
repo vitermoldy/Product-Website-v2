@@ -79,3 +79,4 @@ export default function ForgeHardwareHeroDemo() {
         frostAfter: 12
       }}
       copy={{
+        eyebrow: 'Tools for real progress',
