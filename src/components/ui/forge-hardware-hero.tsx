@@ -166,3 +166,4 @@ export interface ForgeSplash {
   /** Sparks thrown by each strike */
   sparks: number
   /** sessionStorage key remembering the splash was seen */
+  storageKey: string
