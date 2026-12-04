@@ -1476,3 +1476,5 @@ const GLOW = [
 
 // Same sparks on every load: a seeded hash instead of Math.random, which would also break hydration
 const rand = (n: number) => {
+  const x = Math.sin(n * 127.1 + 311.7) * 43758.5453
+
