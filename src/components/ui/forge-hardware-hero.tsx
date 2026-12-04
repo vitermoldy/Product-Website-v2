@@ -971,3 +971,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
                   className='bg-fg-accent absolute inset-0 rounded-[10px]'
                 />
               )}
+              <Icon aria-hidden className='relative size-4' strokeWidth={1.9} />
