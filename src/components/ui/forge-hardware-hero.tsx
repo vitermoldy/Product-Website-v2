@@ -2839,3 +2839,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 /**
+ * A lifted tool casts its shadow away from the lamp: the offset is the tool's centre minus the lamp's
