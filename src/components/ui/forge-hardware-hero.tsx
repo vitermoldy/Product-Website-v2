@@ -1407,3 +1407,5 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
           ))}
         </AnimatePresence>
         {count === 0 && <li className='text-fg-grey text-[13px]'>Tap tools on the bench to build a kit.</li>}
+      </ul>
+
