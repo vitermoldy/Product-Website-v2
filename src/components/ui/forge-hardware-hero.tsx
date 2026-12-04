@@ -1363,3 +1363,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
                 {count}
               </m.span>
             </AnimatePresence>
+          </span>
