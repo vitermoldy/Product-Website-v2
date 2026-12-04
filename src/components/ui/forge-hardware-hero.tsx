@@ -1565,3 +1565,4 @@ const ForgeSplash = () => {
   const [stage, setStage] = useState< Stage >('dark')
 
   // Refs
+  const rootRef = useRef< HTMLDivElement >(null)
