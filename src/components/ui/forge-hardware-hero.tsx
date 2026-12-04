@@ -1701,3 +1701,4 @@ const ForgeSplash = () => {
       later(0.35, finish)
     }
 
+    skipRef.current = handleSkip
