@@ -2331,3 +2331,4 @@ const HeroSection = () => {
 
   return (
     <section aria-label='Build your kit' className='fg-hero relative isolate'>
+      <WorkshopLight reduceMotion={reduceMotion} finePointer={finePointer} lit={opened} />
