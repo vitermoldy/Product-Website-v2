@@ -1445,3 +1445,5 @@ const KitDock = memo(KitDockBase)
 
 
 
+type Stage = 'dark' | 'forge' | 'handoff' | 'skip' | 'done'
+
