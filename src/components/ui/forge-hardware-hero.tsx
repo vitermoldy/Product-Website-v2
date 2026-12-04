@@ -2604,3 +2604,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   bottom: 2px;
   height: 1px;
   background: currentColor;
+  transform: scaleX(0);
