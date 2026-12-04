@@ -1728,3 +1728,5 @@ const ForgeSplash = () => {
         animate={{ opacity: stage === 'handoff' || stage === 'skip' ? 0 : 1 }}
         transition={{ duration: stage === 'skip' ? 0.3 : SPLASH.flight * 0.85, ease: 'easeInOut' }}
         className='bg-fg-page absolute inset-0'
+      />
+
