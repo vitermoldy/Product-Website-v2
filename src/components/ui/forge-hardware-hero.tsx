@@ -954,3 +954,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
                 buttonRefs.current[index] = node
               }}
               type='button'
+              role='radio'
