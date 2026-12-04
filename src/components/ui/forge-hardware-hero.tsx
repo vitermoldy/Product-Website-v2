@@ -1493,3 +1493,4 @@ const sparksFor = (seed: number, count: number) =>
       x: round(Math.cos(angle) * speed),
       y: round(Math.sin(angle) * speed),
       fall: round(30 + 50 * rand(seed * 7 + i * 11)),
+      size: round(2 + 2.5 * rand(seed * 5 + i)),
