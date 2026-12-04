@@ -1931,3 +1931,4 @@ const CategoriesMenu = () => {
   const handleEnter = (event: ReactPointerEvent) => {
     if (event.pointerType !== 'mouse') return
 
+    window.clearTimeout(timer.current)
