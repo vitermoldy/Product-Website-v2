@@ -2517,3 +2517,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     }
   }
   @media (width >= 96rem) {
+    .\\32 xl\\:max-w-\\[calc\\(\\(100svh-var\\(--fg-nav-space\\)-232px\\)\\*1\\.5\\+38px\\)\\] {
