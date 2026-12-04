@@ -271,3 +271,4 @@ const DEFAULT_SPLASH: ForgeSplash = {
   enabled: true,
   oncePerSession: false,
   skipBelow: 1024,
+  firstStrike: 0.3,
