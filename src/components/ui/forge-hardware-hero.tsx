@@ -845,3 +845,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
       <h1 className='fg-display text-fg-ink mt-6 lg:[@media(max-height:900px)]:mt-4'>
         <span className='sr-only'>{lines.join(' ')}</span>
         {lines.map((line, index) => (
+          <span key={index} aria-hidden className='fg-mask block'>
