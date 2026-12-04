@@ -1535,3 +1535,4 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
     }
   }, [])
 
+  return (
