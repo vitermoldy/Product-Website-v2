@@ -830,3 +830,5 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
   const { COPY } = useForge()
 
   // Vars
+  const lastLine = lines.length - 1
+
