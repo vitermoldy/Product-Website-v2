@@ -2796,3 +2796,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   color: rgba(245, 243, 239, 0.45);
 }
 
+.fg-ruler-x {
