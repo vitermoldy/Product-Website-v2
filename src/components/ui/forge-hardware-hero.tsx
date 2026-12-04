@@ -1946,3 +1946,4 @@ const CategoriesMenu = () => {
   const handleClick = (event: ReactMouseEvent) => {
     window.clearTimeout(timer.current)
 
+    if (event.detail > 0 && matchMedia('(hover: hover)').matches) setOpen(true)
