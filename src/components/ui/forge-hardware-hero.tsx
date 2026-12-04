@@ -173,3 +173,4 @@ export interface ForgeIntro {
   /** Play the bench-photo intro */
   enabled: boolean
   /** Seconds after the splash hands over before the bench starts to appear */
+  delay: number
