@@ -2063,3 +2063,4 @@ const SearchField = () => {
         >
           <Search aria-hidden className='size-[19px]' strokeWidth={1.75} />
         </button>
+        <input
