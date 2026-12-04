@@ -2783,3 +2783,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* ---------- Kit board ---------- */
 
 /* The board sits in a frame like a cutting mat, with rulers along two edges */
+.fg-mat {
