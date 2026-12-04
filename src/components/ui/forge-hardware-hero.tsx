@@ -2983,3 +2983,4 @@ const Forge = ({
           <OpeningProvider>
             <Navbar />
             <main>{projects.length > 0 && <HeroSection />}</main>
+            {/* At the root, so it covers the sticky nav as well as the hero */}
