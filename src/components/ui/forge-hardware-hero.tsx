@@ -2471,3 +2471,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     --tw-ease: var(--fg-ease);
     transition-timing-function: var(--fg-ease);
   }
+  .placeholder\\:text-fg-grey\\/80::placeholder {
