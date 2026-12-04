@@ -76,3 +76,4 @@ export default function ForgeHardwareHeroDemo() {
         search: { action: '#search', placeholder: 'Search tools, brands…' },
         account: { label: 'Account', href: '#account' },
         cart: { label: 'Cart', href: '#cart' },
+        frostAfter: 12
