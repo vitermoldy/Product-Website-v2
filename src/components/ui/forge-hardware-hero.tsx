@@ -305,3 +305,4 @@ interface ForgeContextValue {
   toolImage: (id: ToolId) => string
   PROJECTS: ResolvedProject[]
   DEFAULT_PROJECT: ProjectId
+  ASSETS: { board: ForgeBoardImage | undefined }
