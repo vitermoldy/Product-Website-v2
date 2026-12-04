@@ -2723,3 +2723,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   background: radial-gradient(circle, rgba(255, 129, 77, 0.16) 0%, rgba(255, 129, 77, 0.05) 38%, transparent 68%);
 }
 
+.fg-splash-flash {
