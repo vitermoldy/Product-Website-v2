@@ -1326,3 +1326,4 @@ type KitDockProps = {
   kit: ToolId[]
   customised: boolean
   onRemove: (id: ToolId) => void
+  onReset: () => void
