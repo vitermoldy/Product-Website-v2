@@ -1078,3 +1078,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
         initial={false}
         animate={target}
         transition={transition}
+        className={cn('pointer-events-none size-full select-none', inKit ? 'fg-lifted' : 'fg-preview')}
