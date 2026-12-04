@@ -610,3 +610,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       gl.uniform1f(at('uDust'), SHADER.dust)
       gl.uniform1f(at('uGrain'), SHADER.grain)
 
+      // Pointer in 0–1 of the canvas, y up; eased every frame so the light moves like it has weight
