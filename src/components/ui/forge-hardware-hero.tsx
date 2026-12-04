@@ -1153,3 +1153,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
 
   // Refs
   const boardRef = useRef< HTMLDivElement >(null)
+  const frameRef = useRef(0)
