@@ -361,3 +361,4 @@ const OpeningContext = createContext< OpeningType >({ opened: true, open: () => 
 /**
  * The splash sits at the root, above the sticky nav, while the hero it opens lives inside main;
  * this is the one flag they share
+ */
