@@ -2277,3 +2277,4 @@ const TrustRow = () => {
 }
 
 // Entrances wait for the splash to hand over; until then they hold their starting pose
+const reveal = (delay: number, go: boolean) => ({
