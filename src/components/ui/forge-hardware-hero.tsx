@@ -2004,3 +2004,4 @@ const SearchField = () => {
   const [query, setQuery] = useState('')
 
   // Refs
+  const inputRef = useRef< HTMLInputElement >(null)
