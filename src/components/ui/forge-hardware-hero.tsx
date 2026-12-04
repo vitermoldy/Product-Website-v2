@@ -753,3 +753,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       teardown = () => {}
     }
 
+    const handleRestored = () => {
