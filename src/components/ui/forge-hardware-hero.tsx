@@ -2347,3 +2347,4 @@ const HeroSection = () => {
               <ProjectPicker active={projectId} tool={active} onPick={handlePick} onPeek={setPeek} />
             </m.div>
             <m.div {...reveal(0.5, opened)} className='fg-bench-reveal'>
+              <KitBoard
