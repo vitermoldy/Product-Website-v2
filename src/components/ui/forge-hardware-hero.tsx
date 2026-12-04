@@ -905,3 +905,4 @@ type ProjectPickerProps = {
 }
 
 // A radio group: one tab stop, arrow keys move the choice
+const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => {
