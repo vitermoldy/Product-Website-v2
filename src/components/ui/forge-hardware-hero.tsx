@@ -11,3 +11,5 @@
  * Fonts: Archivo (variable, wdth + wght) and Geist Mono; load them in the host page, the component falls back to system sans/mono.
  *
  * Usage: <Forge brand={{ name: 'Forge', href: '#' }} projects={projects} tools={tools} categories={categories} boardImage={board} />
+ */
+
