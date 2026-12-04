@@ -1905,3 +1905,4 @@ const CategoriesMenu = () => {
     const handleKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
         setOpen(false)
+        rootRef.current?.querySelector('button')?.focus()
