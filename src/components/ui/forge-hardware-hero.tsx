@@ -2866,3 +2866,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.7);
+}
+
