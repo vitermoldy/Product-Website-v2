@@ -1174,3 +1174,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
       boardRef.current?.style.setProperty('--lx', String(lampRef.current.x))
       boardRef.current?.style.setProperty('--ly', String(lampRef.current.y))
     })
+  }
+
