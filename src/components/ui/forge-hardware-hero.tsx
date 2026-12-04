@@ -2195,3 +2195,4 @@ const Navbar = () => {
               />
             </a>
             <button
+              type='button'
