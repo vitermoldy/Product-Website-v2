@@ -1695,3 +1695,4 @@ const ForgeSplash = () => {
       handed = true
       started = true
       timers.forEach(timer => window.clearTimeout(timer))
+      timers.length = 0
