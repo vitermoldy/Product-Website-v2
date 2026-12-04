@@ -2316,3 +2316,4 @@ const HeroSection = () => {
     setPeek(null)
   }
 
+  // Stable across renders, so hovering one tool does not re-render every tool and the kit dock
