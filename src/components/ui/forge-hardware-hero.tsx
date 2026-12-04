@@ -1503,3 +1503,4 @@ type SparkType = ReturnType< typeof sparksFor >[number]
 /**
  * One spark thrown from its strike: a single compositor animation of opacity and transform, held at its
  * first keyframe (invisible) until its delay has passed
+ */
