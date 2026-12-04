@@ -2040,3 +2040,4 @@ const SearchField = () => {
 
   return (
     <form
+      role='search'
