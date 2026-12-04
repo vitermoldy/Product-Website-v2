@@ -2913,3 +2913,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 @media (max-width: 639.98px) {
   .fg-nav:has(.fg-search-form[data-open]) .fg-logo {
     display: none;
+  }
