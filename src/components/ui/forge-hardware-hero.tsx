@@ -538,3 +538,5 @@ const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
     gl.deleteShader(shader)
 
     return null
+  }
+
