@@ -2919,3 +2919,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 
 const Forge = ({
   brand = { name: '', href: '#' },
+  nav = { links: [], search: { action: '#', placeholder: '' }, account: { label: '', href: '#' }, cart: { label: '', href: '#' }, frostAfter: 12 },
