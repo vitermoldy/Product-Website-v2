@@ -169,3 +169,4 @@ export interface ForgeSplash {
   storageKey: string
 }
 
+export interface ForgeIntro {
