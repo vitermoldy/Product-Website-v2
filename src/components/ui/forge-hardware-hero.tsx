@@ -1275,3 +1275,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
             inKit={kit.includes(id)}
             active={active === id}
             order={kit.indexOf(id)}
+            reduceMotion={reduceMotion}
