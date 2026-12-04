@@ -2313,3 +2313,4 @@ const HeroSection = () => {
 
     setProjectId(id)
     setKit(next.tools)
+    setPeek(null)
