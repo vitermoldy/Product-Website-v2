@@ -1582,3 +1582,4 @@ const ForgeSplash = () => {
   const go = stage === 'forge' || stage === 'handoff'
 
   useEffect(() => {
+    const root = rootRef.current?.closest< HTMLElement >('.fg-root')
