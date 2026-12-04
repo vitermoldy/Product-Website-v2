@@ -692,3 +692,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
           frame = requestAnimationFrame(loop)
         } else if (!run && frame) {
           stop()
+        }
+
