@@ -2856,3 +2856,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 /* On the fully lit bench a hovered tool keeps the photo's own light, so it does not darken under the pointer */
+.fg-board[data-bright] .fg-preview {
