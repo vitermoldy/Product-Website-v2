@@ -521,3 +521,5 @@ void main() {
 
   // Corners fall off, and grain breaks up banding in the near-black
   col *= mix(0.72, 1.0, smoothstep(1.25, 0.35, length((uv - 0.5) * vec2(1.2, 1.0))));
+  col += (hash(frag + fract(t * 7.3) * 91.0) - 0.5) * uGrain;
+
