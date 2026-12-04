@@ -814,3 +814,4 @@ const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
           </m.span>
         ))}
       </m.span>
+    </AnimatePresence>
