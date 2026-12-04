@@ -1375,3 +1375,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
         <AnimatePresence initial={false} mode='popLayout'>
           {kit.map(id => (
             <m.li
+              key={id}
