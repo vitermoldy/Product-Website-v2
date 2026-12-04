@@ -340,3 +340,4 @@ const useMediaQuery = (query: string) => {
     [query]
   )
 
+  return useSyncExternalStore(
