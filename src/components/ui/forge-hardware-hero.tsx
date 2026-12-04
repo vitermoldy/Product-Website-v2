@@ -1977,3 +1977,4 @@ const CategoriesMenu = () => {
       <AnimatePresence>
         {open && (
           <m.div
+            id='fg-categories'
