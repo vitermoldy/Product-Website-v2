@@ -1273,3 +1273,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
             key={id}
             id={id}
             inKit={kit.includes(id)}
+            active={active === id}
