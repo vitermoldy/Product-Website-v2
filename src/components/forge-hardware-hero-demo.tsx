@@ -62,3 +62,4 @@ export default function ForgeHardwareHeroDemo() {
   const [capture] = useState(isCapture)
 
   return (
+    <Forge
