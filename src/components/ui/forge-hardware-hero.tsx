@@ -30,3 +30,5 @@ type ProjectId = string
 type ProjectType = ResolvedProject
 
 /** Built-in icon names accepted by the icon props; any lucide-react icon component works as well */
+export type ForgeIconName = 'drill' | 'hammer' | 'ruler' | 'wrench' | 'glasses' | 'layout-grid' | 'panel-top' | 'scissors' | 'library'
+
