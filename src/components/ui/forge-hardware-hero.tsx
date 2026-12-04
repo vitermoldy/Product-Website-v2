@@ -2391,3 +2391,4 @@ const useReducedPreference = () => {
 /* ----------------------------- Root ----------------------------- */
 
 const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve from the --fg-* variables the root writes from the theme prop */
+[data-slot='forge'] {
