@@ -308,3 +308,4 @@ interface ForgeContextValue {
   ASSETS: { board: ForgeBoardImage | undefined }
   BOARD: ForgeBoardOptions
   INTRO: ForgeIntro
+  SPLASH: ForgeSplash
