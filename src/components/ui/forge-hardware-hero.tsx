@@ -2836,3 +2836,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 
 .fg-tool:focus-visible {
   outline-offset: 4px;
+}
+
