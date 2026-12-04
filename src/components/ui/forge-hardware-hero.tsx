@@ -1372,3 +1372,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
       </div>
 
       <ul className='flex min-h-11 min-w-0 flex-1 [scrollbar-width:none] items-center gap-1 overflow-x-auto'>
+        <AnimatePresence initial={false} mode='popLayout'>
