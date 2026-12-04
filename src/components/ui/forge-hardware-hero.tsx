@@ -1719,3 +1719,4 @@ const ForgeSplash = () => {
       ref={rootRef}
       aria-hidden
       onPointerDown={() => skipRef.current()}
+      className='fg-splash fixed inset-0 z-[100] grid cursor-pointer place-items-center'
