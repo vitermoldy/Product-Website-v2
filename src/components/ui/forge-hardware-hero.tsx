@@ -1598,3 +1598,4 @@ const ForgeSplash = () => {
       openHero()
     }
 
+    const finish = () => {
