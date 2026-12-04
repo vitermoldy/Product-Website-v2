@@ -2591,3 +2591,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   letter-spacing: -0.045em;
 }
 
+/* Grows from the left on the way in and leaves to the right on the way out */
