@@ -1892,3 +1892,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
 }
 
 const CategoriesMenu = () => {
+  // States
