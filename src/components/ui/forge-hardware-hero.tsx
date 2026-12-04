@@ -1874,3 +1874,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
             >
               <span className='bg-fg-ink/[0.06] text-fg-ink group-hover:bg-fg-accent group-hover:text-fg-on-accent grid size-9 shrink-0 place-items-center rounded-[10px] transition-colors duration-300'>
                 <Icon aria-hidden className='size-[17px]' strokeWidth={1.75} />
+              </span>
