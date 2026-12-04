@@ -718,3 +718,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         sync()
       })
 
+      resize()
