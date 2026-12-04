@@ -467,3 +467,4 @@ void main() {
   vec2 mouse = uMouse * size;
   float t = uTime;
 
+  // The beam: from a window above the top-left, falling down and to the right, swaying very slowly
