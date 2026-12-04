@@ -152,3 +152,4 @@ export interface ForgeSplash {
   /** Show the forging splash before the hero */
   enabled: boolean
   /** Only show it on the first visit in a browser tab session */
+  oncePerSession: boolean
