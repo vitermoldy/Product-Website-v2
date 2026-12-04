@@ -303,3 +303,4 @@ interface ForgeContextValue {
   TOOLS: Record< ToolId, ForgeTool >
   TOOL_IDS: ToolId[]
   toolImage: (id: ToolId) => string
+  PROJECTS: ResolvedProject[]
