@@ -595,3 +595,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       }
 
       gl.useProgram(program)
+      gl.bindVertexArray(vao)
+
