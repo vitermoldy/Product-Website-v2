@@ -1663,3 +1663,4 @@ const ForgeSplash = () => {
     }
 
     // A hammer blow jolts the whole frame by a couple of pixels
+    const jolt = (strength: number) => {
