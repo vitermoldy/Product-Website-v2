@@ -615,3 +615,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       const mouse = { ...target }
       const rect = { left: 0, top: 0, width: 1, height: 1 }
       let frame = 0
+      let visible = true
