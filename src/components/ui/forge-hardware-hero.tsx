@@ -2941,3 +2941,4 @@ const Forge = ({
   const value: ForgeContextValue = {
     BRAND: brand,
     NAV: nav,
+    COPY: copy,
