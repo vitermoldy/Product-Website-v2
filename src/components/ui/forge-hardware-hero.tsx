@@ -403,3 +403,4 @@ type WorkshopLightProps = {
   reduceMotion: boolean
   finePointer: boolean
 
+  // The window stays shut until this turns true, then the beam opens
