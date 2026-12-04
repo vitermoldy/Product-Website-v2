@@ -11,3 +11,4 @@ export default defineConfig({
   root,
   base: './',
   server: { port: 5201 },
+  preview: { port: 4201 },
