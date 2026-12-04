@@ -2695,3 +2695,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-root[data-nosplash] .fg-bench-photo {
   opacity: 1 !important;
   filter: none !important;
+  transform: none !important;
