@@ -1167,3 +1167,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
   const moveLamp = (x: number, y: number) => {
     lampRef.current = { x, y }
 
+    if (frameRef.current) return
+
