@@ -2972,3 +2972,4 @@ const Forge = ({
     <ForgeContext.Provider value={value}>
       <style>{BLOCK_CSS}</style>
       <style>{themeCss}</style>
+      <MotionProvider>
