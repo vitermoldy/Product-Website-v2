@@ -297,3 +297,4 @@ const DEFAULT_SHADER: ForgeShader = {
 interface ForgeContextValue {
   BRAND: { name: string; href: string }
   NAV: ForgeNav
+  COPY: ForgeCopy
