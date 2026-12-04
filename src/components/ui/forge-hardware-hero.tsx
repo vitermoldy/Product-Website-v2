@@ -191,3 +191,4 @@ export interface ForgeBoardOptions {
   lift: number
   /** How much a lifted tool grows */
   liftScale: number
+  /** How far the lamp pushes each tool's shadow, in px at the board's edge */
