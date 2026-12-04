@@ -2977,3 +2977,4 @@ const Forge = ({
         <div
           data-slot='forge'
           suppressHydrationWarning
+          className={cn('fg-root bg-fg-page font-fg-sans text-fg-ink min-h-dvh w-full antialiased', className)}
