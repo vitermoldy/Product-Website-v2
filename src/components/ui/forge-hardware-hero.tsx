@@ -299,3 +299,4 @@ interface ForgeContextValue {
   NAV: ForgeNav
   COPY: ForgeCopy
   CATEGORIES: Record< CategoryId, ResolvedCategory >
+  CATEGORY_ORDER: CategoryId[]
