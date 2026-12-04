@@ -2847,3 +2847,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
       calc((var(--tx) - var(--lx)) * var(--fg-reach)) calc((var(--ty) - var(--ly)) * var(--fg-reach) + 6px) 10px
         rgba(0, 0, 0, 0.78)
     )
+    brightness(1.14) saturate(1.06);
