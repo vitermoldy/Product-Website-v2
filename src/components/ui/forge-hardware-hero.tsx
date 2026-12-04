@@ -1637,3 +1637,4 @@ const ForgeSplash = () => {
       const word = wordRef.current
       const logo = root?.querySelector< HTMLElement >('.fg-logo')
 
+      setStage('handoff')
