@@ -434,3 +434,4 @@ uniform float uReveal;
 
 out vec4 fragColor;
 
+float hash(vec2 p) {
