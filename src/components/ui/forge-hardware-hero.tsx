@@ -57,3 +57,4 @@ export interface ForgeCategory {
   blurb: string
 }
 
+export interface ForgeTool {
