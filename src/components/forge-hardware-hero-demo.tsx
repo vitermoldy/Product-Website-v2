@@ -13,3 +13,4 @@ const BOARD_SRC = asset('bench.webp')
 
 const TOOL_SRC = {
   drill: asset('tools/drill.webp'),
+  bitset: asset('tools/bitset.webp'),
