@@ -1682,3 +1682,5 @@ const ForgeSplash = () => {
 
       started = true
       begin()
+    }
+
