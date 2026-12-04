@@ -688,3 +688,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         const run = isLit && !still && visible && !document.hidden
 
         if (run && !frame) {
+          last = performance.now()
