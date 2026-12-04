@@ -1787,3 +1787,4 @@ const ForgeSplash = () => {
               {/* A flash on the anvil where the blow lands */}
               <m.span
                 aria-hidden
+                initial={{ opacity: 0 }}
