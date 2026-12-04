@@ -963,3 +963,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
                 'fg-focus relative flex h-11 flex-1 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-[10px] px-3.5 text-[13px] font-medium whitespace-nowrap transition-colors duration-300',
                 isActive ? 'text-fg-on-accent' : 'text-fg-ink/70 hover:text-fg-ink'
               )}
+            >
