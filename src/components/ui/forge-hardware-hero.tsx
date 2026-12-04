@@ -975,3 +975,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               <span className='relative'>{project.label}</span>
               <AnimatePresence>
                 {usesTool && (
+                  <m.span
