@@ -713,3 +713,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         if (!frame) draw(performance.now())
       })
 
+      const viewObserver = new IntersectionObserver(([entry]) => {
