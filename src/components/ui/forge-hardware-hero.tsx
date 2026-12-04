@@ -1469,3 +1469,4 @@ const COOLING = ['#FFF6DD', '#FFC285', '#FF814D', '#F5F3EF']
 
 const GLOW = [
   '0 0 34px rgba(255,190,120,0.95)',
+  '0 0 22px rgba(255,129,77,0.6)',
