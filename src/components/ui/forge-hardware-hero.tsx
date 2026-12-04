@@ -1358,3 +1358,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
                 animate={{ y: '0%' }}
                 exit={{ y: '-100%' }}
                 transition={{ duration: 0.3, ease: EASE_OUT }}
+                className='block'
