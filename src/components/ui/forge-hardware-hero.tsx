@@ -2750,3 +2750,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 @keyframes fg-ember {
+  30% {
