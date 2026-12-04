@@ -1705,3 +1705,4 @@ const ForgeSplash = () => {
     window.addEventListener('keydown', handleSkip, { once: true })
 
     return () => {
+      cancelled = true
