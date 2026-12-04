@@ -2394,3 +2394,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 [data-slot='forge'] {
   --font-fg-sans: 'Archivo', ui-sans-serif, system-ui, sans-serif;
   --font-fg-mono: 'Geist Mono', ui-monospace, 'SFMono-Regular', monospace;
+}
+
