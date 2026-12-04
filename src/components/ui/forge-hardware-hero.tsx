@@ -167,3 +167,5 @@ export interface ForgeSplash {
   sparks: number
   /** sessionStorage key remembering the splash was seen */
   storageKey: string
+}
+
