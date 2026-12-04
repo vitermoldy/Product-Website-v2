@@ -1258,3 +1258,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         {!reduceMotion && (
           <AnimatePresence initial={false}>
             <m.div
+              key={project}
