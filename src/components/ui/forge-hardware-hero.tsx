@@ -1500,3 +1500,4 @@ const sparksFor = (seed: number, count: number) =>
 
 type SparkType = ReturnType< typeof sparksFor >[number]
 
+/**
