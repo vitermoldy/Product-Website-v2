@@ -84,3 +84,4 @@ export default function ForgeHardwareHeroDemo() {
         primary: { label: 'Shop Tools', href: '#shop' },
         secondary: { label: 'Explore Categories', href: '#categories' },
         picker: 'What are you building?',
+        hint: 'Tap any tool to add or remove it',
