@@ -268,3 +268,4 @@ const DEFAULT_THEME: ForgeTheme = {
 }
 
 const DEFAULT_SPLASH: ForgeSplash = {
+  enabled: true,
