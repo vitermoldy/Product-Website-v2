@@ -2219,3 +2219,4 @@ const Navbar = () => {
             className='fg-inset overflow-hidden lg:hidden'
           >
             <div className='fg-container border-fg-line border-t pt-3 pb-6'>
+              <ul className='grid'>
