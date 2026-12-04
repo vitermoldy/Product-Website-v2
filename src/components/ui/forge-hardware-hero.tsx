@@ -970,3 +970,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
                   transition={{ type: 'spring', stiffness: 380, damping: 32 }}
                   className='bg-fg-accent absolute inset-0 rounded-[10px]'
                 />
+              )}
