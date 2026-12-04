@@ -2531,3 +2531,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   /* Measured from the sticky bar by the navbar; this is only the first-paint guess */
   --fg-nav-space: 76px;
 
+  overflow-x: clip;
