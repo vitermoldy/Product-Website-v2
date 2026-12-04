@@ -2267,3 +2267,4 @@ const TrustRow = () => {
 
         return (
           <li key={item} className='flex items-center gap-1.5'>
+            <Icon aria-hidden className='text-fg-accent size-[15px]' strokeWidth={1.75} />
