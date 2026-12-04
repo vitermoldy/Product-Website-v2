@@ -72,3 +72,4 @@ export interface ForgeTool {
 
 export interface ForgeProject {
   /** Unique id; the id "all" is treated as browsing (no kit) */
+  id: ProjectId
