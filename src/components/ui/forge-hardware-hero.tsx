@@ -164,3 +164,4 @@ export interface ForgeSplash {
   /** Length of the wordmark's flight to the nav, in seconds */
   flight: number
   /** Sparks thrown by each strike */
+  sparks: number
