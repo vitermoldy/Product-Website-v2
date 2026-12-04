@@ -1299,3 +1299,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         <AnimatePresence mode='wait' initial={false}>
           {opened && (
             <m.p
+              key='hint'
