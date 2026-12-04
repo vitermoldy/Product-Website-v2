@@ -1325,3 +1325,4 @@ type KitDockProps = {
   project: ProjectType
   kit: ToolId[]
   customised: boolean
+  onRemove: (id: ToolId) => void
