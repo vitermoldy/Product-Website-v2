@@ -2883,3 +2883,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+/* ---------- Navigation panels ---------- */
+
