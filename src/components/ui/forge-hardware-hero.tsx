@@ -620,3 +620,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       let time = 0
       let openedAt: number | null = null
 
+      const resize = () => {
