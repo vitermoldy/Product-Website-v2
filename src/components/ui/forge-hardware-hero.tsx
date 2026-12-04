@@ -2193,3 +2193,4 @@ const Navbar = () => {
                 className='size-[19px] transition-transform duration-300 ease-(--fg-ease) group-hover:scale-[1.12]'
                 strokeWidth={1.75}
               />
+            </a>
