@@ -1483,3 +1483,4 @@ const rand = (n: number) => {
 
 const sparksFor = (seed: number, count: number) =>
   Array.from({ length: count }, (_, i) => {
+    const angle = -Math.PI * (0.1 + 0.8 * rand(seed * 31 + i))
