@@ -421,3 +421,4 @@ void main() {
 const FRAGMENT = `#version 300 es
 precision highp float;
 
+uniform vec2 uRes;
