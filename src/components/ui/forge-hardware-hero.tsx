@@ -861,3 +861,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
       </m.p>
 
       <m.div
+        {...fadeUp(1.02, go)}
