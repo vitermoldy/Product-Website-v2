@@ -818,3 +818,4 @@ const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
   )
 }
 
+type HeroCopyProps = {
