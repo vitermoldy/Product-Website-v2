@@ -1555,3 +1555,4 @@ const Sparks = ({ seed, count, at, go }: { seed: number; count: number; at: numb
 }
 
 /**
+ * A splash that is the logo being made: it never shows anything the page does not keep, because the
