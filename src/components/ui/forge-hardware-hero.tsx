@@ -2411,3 +2411,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     background-color: var(--fg-accent);
   }
   .bg-fg-ink {
+    background-color: var(--fg-ink);
