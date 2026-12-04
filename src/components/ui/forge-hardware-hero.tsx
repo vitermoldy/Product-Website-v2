@@ -1919,3 +1919,4 @@ const CategoriesMenu = () => {
     return () => {
       window.removeEventListener('keydown', handleKey)
       document.removeEventListener('pointerdown', handlePress)
+    }
