@@ -375,3 +375,8 @@ const OpeningProvider = ({ children }: { children: ReactNode }) => {
   return <OpeningContext.Provider value={value}>{children}</OpeningContext.Provider>
 }
 
+const useOpening = () => useContext(OpeningContext)
+
+
+
+
