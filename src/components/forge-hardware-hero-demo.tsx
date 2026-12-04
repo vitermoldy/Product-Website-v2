@@ -47,3 +47,4 @@ const tools: NonNullable< ForgeProps['tools'] > = {
   glasses: { name: 'Safety Glasses', category: 'safety', href: '#safety-glasses', box: [36.562, 45.028, 8.812, 29.644], image: TOOL_SRC.glasses }
 }
 
+const projects: NonNullable< ForgeProps['projects'] > = [
