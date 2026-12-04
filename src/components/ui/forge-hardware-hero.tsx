@@ -318,3 +318,5 @@ const ForgeContext = createContext< ForgeContextValue | null >(null)
 const useForge = () => {
   const value = useContext(ForgeContext)
 
+  if (!value) throw new Error('Forge parts must render inside <Forge>')
+
