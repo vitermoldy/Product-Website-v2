@@ -142,3 +142,4 @@ export interface ForgeTheme {
   accent: string
   /** Primary button on hover */
   accentDeep: string
+  /** Text that sits on the accent */
