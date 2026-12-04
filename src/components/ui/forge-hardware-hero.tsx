@@ -557,3 +557,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
    * Read by the render loop rather than passed to the setup effect, so a flag settling after hydration
    * or the window opening never tears down and recompiles the WebGL program
    */
+  const flagsRef = useRef({ reduceMotion, finePointer, lit })
