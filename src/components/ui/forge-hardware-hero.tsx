@@ -514,3 +514,4 @@ void main() {
   }
 
   // A faint warm glow follows the pointer, like a work lamp being moved
+  vec2 m = p - mouse;
