@@ -1519,3 +1519,4 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
     animationRef.current = node.animate(
       [
         { opacity: 0, transform: 'translate(0px, 0px)', offset: 0, easing },
+        { opacity: 1, transform: 'translate(0px, 0px)', offset: 0.02, easing },
