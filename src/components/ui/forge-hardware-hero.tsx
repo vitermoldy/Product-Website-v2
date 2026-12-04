@@ -2309,3 +2309,5 @@ const HeroSection = () => {
   const handlePick = (id: ProjectId) => {
     const next = PROJECTS.find(item => item.id === id)
 
+    if (!next) return
+
