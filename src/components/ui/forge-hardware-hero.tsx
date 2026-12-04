@@ -239,3 +239,4 @@ export interface ForgeProps {
   theme?: Partial< ForgeTheme >
   /** Splash dials; any subset overrides the originals */
   splash?: Partial< ForgeSplash >
+  /** Bench intro dials; any subset overrides the originals */
