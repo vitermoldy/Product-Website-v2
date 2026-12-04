@@ -92,3 +92,4 @@ export default function ForgeHardwareHeroDemo() {
       tools={tools}
       projects={projects}
       defaultProject='all'
+      boardImage={{
