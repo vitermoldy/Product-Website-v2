@@ -2026,3 +2026,4 @@ const SearchField = () => {
   }
 
   // An empty field folds away when focus leaves it; a typed query stays visible
+  const handleBlur = () => {
