@@ -1474,3 +1474,4 @@ const GLOW = [
   '0 0 0 rgba(255,129,77,0)'
 ]
 
+// Same sparks on every load: a seeded hash instead of Math.random, which would also break hydration
