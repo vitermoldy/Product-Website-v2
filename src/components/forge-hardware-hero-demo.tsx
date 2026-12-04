@@ -74,3 +74,4 @@ export default function ForgeHardwareHeroDemo() {
           { label: 'Support', href: '#support' }
         ],
         search: { action: '#search', placeholder: 'Search tools, brands…' },
+        account: { label: 'Account', href: '#account' },
