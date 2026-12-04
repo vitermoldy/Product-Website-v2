@@ -1938,3 +1938,4 @@ const CategoriesMenu = () => {
   const handleLeave = (event: ReactPointerEvent) => {
     if (event.pointerType !== 'mouse') return
 
+    window.clearTimeout(timer.current)
