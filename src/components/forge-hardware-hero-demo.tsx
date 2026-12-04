@@ -43,3 +43,4 @@ const tools: NonNullable< ForgeProps['tools'] > = {
   springclamp: { name: 'Spring Clamp', category: 'clamps', href: '#spring-clamp', box: [26.875, 3.471, 12.188, 30.394], image: TOOL_SRC.springclamp },
   hammer: { name: 'Claw Hammer', category: 'hand', href: '#claw-hammer', box: [9.938, 42.12, 18.25, 57.88], image: TOOL_SRC.hammer },
   barclamp: { name: 'Quick-Grip Bar Clamp', category: 'clamps', href: '#bar-clamp', box: [0, 4.221, 20.562, 95.779], image: TOOL_SRC.barclamp },
+  fclamp: { name: 'F-Clamp', category: 'clamps', href: '#f-clamp', box: [60.312, 83.208, 32.875, 16.792], image: TOOL_SRC.fclamp },
