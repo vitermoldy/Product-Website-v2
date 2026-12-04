@@ -320,3 +320,4 @@ const useForge = () => {
 
   if (!value) throw new Error('Forge parts must render inside <Forge>')
 
+  return value
