@@ -1236,3 +1236,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           srcSet={`${ASSETS.board.small} 960w, ${ASSETS.board.large} 1600w`}
           sizes='(min-width: 1024px) 55vw, calc(100vw - 104px)'
           alt={ASSETS.board.alt}
+          width={ASSETS.board.width}
