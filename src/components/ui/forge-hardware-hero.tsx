@@ -2577,3 +2577,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     border-color 0.35s var(--fg-ease);
 }
 
+/* backdrop-filter does not transition, so the colour and border fade while the blur simply switches */
