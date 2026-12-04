@@ -1649,3 +1649,4 @@ const ForgeSplash = () => {
       if (!word || !logo) {
         later(0.4, finish)
 
+        return
