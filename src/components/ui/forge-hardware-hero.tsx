@@ -1564,3 +1564,4 @@ const ForgeSplash = () => {
   // States
   const [stage, setStage] = useState< Stage >('dark')
 
+  // Refs
