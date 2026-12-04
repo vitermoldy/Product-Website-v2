@@ -184,3 +184,4 @@ export interface ForgeIntro {
   beam: number
 }
 
+export interface ForgeBoardOptions {
