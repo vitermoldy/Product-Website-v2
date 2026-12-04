@@ -223,3 +223,4 @@ export interface ForgeProps {
   nav?: ForgeNav
   /** Hero copy. Default: empty */
   copy?: ForgeCopy
+  /** Categories by id, listed in the Categories dropdown in categoryOrder. Default: none */
