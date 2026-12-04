@@ -1638,3 +1638,5 @@ const ForgeSplash = () => {
       const logo = root?.querySelector< HTMLElement >('.fg-logo')
 
       setStage('handoff')
+      open()
+
