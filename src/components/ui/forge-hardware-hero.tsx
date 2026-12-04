@@ -835,3 +835,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
   return (
     <div className='relative max-w-[600px]'>
       <m.p
+        {...fadeUp(0.1, go)}
