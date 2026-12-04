@@ -618,3 +618,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       let visible = true
       let last = performance.now()
       let time = 0
+      let openedAt: number | null = null
+
