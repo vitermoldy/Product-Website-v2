@@ -912,3 +912,5 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
   const buttonRefs = useRef<(HTMLButtonElement | null)[]>([])
 
   // Vars
+  const activeIndex = PROJECTS.findIndex(project => project.id === active)
+
