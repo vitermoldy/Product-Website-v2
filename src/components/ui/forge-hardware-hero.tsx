@@ -2200,3 +2200,4 @@ const Navbar = () => {
               aria-controls={menuOpen ? 'fg-menu' : undefined}
               aria-label={menuOpen ? 'Close menu' : 'Open menu'}
               onClick={() => setMenuOpen(value => !value)}
+              className='fg-focus border-fg-line text-fg-ink ml-1 grid size-11 cursor-pointer place-items-center rounded-[12px] border lg:hidden'
