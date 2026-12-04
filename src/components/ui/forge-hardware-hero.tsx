@@ -948,3 +948,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
           const usesTool = Boolean(tool) && project.id !== 'all' && project.tools.includes(tool as ToolId)
 
           return (
+            <button
