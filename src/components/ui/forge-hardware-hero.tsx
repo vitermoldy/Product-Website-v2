@@ -490,3 +490,4 @@ void main() {
   float dust = 0.0;
 
   if (shape > 0.001) {
+  // Drifting haze and long shafts give the light some body
