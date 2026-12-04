@@ -108,3 +108,4 @@ export interface ForgeCopy {
   primary: { label: string; href: string }
   /** Secondary button */
   secondary: { label: string; href: string }
+  /** Label above the project tabs */
