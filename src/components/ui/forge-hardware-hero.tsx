@@ -1766,3 +1766,4 @@ const ForgeSplash = () => {
                         y: ['-0.32em', '0em', '0em'],
                         scaleY: [1.1, 0.82, 1],
                         scaleX: [0.94, 1.14, 1],
+                        color: COOLING,
