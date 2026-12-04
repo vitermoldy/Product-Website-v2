@@ -69,3 +69,4 @@ export default function ForgeHardwareHeroDemo() {
         links: [
           { label: 'Shop', href: '#shop' },
           { label: 'Categories', href: '#categories', menu: true },
+          { label: 'Brands', href: '#brands' },
