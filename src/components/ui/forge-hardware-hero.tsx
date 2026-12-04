@@ -106,3 +106,4 @@ export interface ForgeCopy {
   subtext: string
   /** Primary button */
   primary: { label: string; href: string }
+  /** Secondary button */
