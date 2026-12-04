@@ -221,3 +221,4 @@ export interface ForgeProps {
   brand?: { name: string; href: string }
   /** Navigation. Default: no links */
   nav?: ForgeNav
+  /** Hero copy. Default: empty */
