@@ -1409,3 +1409,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
         {count === 0 && <li className='text-fg-grey text-[13px]'>Tap tools on the bench to build a kit.</li>}
       </ul>
 
+      <div className='flex shrink-0 items-center gap-2'>
