@@ -635,3 +635,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       }
 
       // Re-read on resize, and on the next pointer move after a scroll, so scrolling itself never forces a layout read
+      let stale = false
+
