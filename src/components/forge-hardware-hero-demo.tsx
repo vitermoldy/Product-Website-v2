@@ -86,3 +86,4 @@ export default function ForgeHardwareHeroDemo() {
         picker: 'What are you building?',
         hint: 'Tap any tool to add or remove it',
         trust: ['Trusted brands', 'Secure checkout', 'Expert support']
+      }}
