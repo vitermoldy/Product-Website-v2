@@ -1953,3 +1953,5 @@ const CategoriesMenu = () => {
   // Tabbing out of the menu closes it
   const handleBlur = (event: FocusEvent< HTMLLIElement >) => {
     if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpen(false)
+  }
+
