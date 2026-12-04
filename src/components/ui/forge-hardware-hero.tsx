@@ -1178,3 +1178,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
 
   // The lamp follows the pointer through two CSS variables, so moving it never renders React
   const handlePointerMove = (event: ReactPointerEvent< HTMLDivElement >) => {
+    if (!finePointer || reduceMotion) return
+
