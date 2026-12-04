@@ -2341,3 +2341,4 @@ const HeroSection = () => {
             </m.div>
           </div>
 
+          {/* On wide but short screens the board is sized from the height, so the whole bench always fits one screen */}
