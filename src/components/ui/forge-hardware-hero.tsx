@@ -1668,3 +1668,4 @@ const ForgeSplash = () => {
     }
 
     const begin = () => {
+      setStage('forge')
