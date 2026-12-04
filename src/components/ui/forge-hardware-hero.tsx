@@ -2185,3 +2185,4 @@ const Navbar = () => {
             </a>
             <a
               href={NAV.cart.href}
+              aria-label={NAV.cart.label}
