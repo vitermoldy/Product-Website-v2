@@ -1238,3 +1238,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           alt={ASSETS.board.alt}
           width={ASSETS.board.width}
           height={ASSETS.board.height}
+          fetchPriority='high'
