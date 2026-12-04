@@ -2701,3 +2701,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* The nav logo waits hidden while the splash wordmark flies in to take its place */
 .fg-root[data-splash='on'] .fg-logo:not(.fg-splash-word) {
   opacity: 0;
+}
+
