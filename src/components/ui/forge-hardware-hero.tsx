@@ -450,3 +450,4 @@ float noise(vec2 p) {
 float fbm(vec2 p) {
   float v = 0.0;
   float a = 0.5;
+  for (int i = 0; i < 4; i++) {
