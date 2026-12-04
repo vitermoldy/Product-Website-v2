@@ -706,3 +706,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         target.y = 1 - (event.clientY - rect.top) / rect.height
       }
 
+      const resizeObserver = new ResizeObserver(() => {
