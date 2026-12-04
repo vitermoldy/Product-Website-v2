@@ -2946,3 +2946,4 @@ const Forge = ({
     CATEGORY_ORDER: categoryOrder,
     TOOLS: tools,
     TOOL_IDS: Object.keys(tools),
+    toolImage: (id: ToolId) => tools[id]?.image ?? '',
