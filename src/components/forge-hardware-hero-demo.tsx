@@ -99,3 +99,4 @@ export default function ForgeHardwareHeroDemo() {
         height: 1066,
         alt: 'A workbench with a cordless drill, bit set, saw, clamps, hammer, square, pencil and safety glasses laid out in rows'
       }}
+    />
