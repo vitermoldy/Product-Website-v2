@@ -1263,3 +1263,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
               initial={{ x: '-60%', opacity: 0.9 }}
               animate={{ x: '160%', opacity: 0 }}
               transition={{ duration: 1.1, ease: EASE_OUT }}
+              className='fg-sweep pointer-events-none absolute inset-y-0 left-0 z-[24] w-1/2'
