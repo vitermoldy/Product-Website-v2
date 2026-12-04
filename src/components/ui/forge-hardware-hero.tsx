@@ -791,3 +791,4 @@ const lineReveal = (index: number, go: boolean) => ({
 const fadeUp = (delay: number, go: boolean) => ({
   initial: { opacity: 0, y: 14 },
   animate: go ? { opacity: 1, y: 0 } : { opacity: 0, y: 14 },
+  transition: { delay, duration: 0.6, ease: EASE_OUT }
