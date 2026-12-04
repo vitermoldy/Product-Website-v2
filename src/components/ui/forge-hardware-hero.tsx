@@ -1131,3 +1131,5 @@ type KitBoardProps = {
   finePointer: boolean
   reduceMotion: boolean
   onToggle: (id: ToolId) => void
+  onActive: (id: ToolId | null) => void
+
