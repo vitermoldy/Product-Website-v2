@@ -286,3 +286,4 @@ const DEFAULT_BOARD: ForgeBoardOptions = { dim: 0.8, lift: 6, liftScale: 1.018, 
 const DEFAULT_SHADER: ForgeShader = {
   base: [0.078, 0.078, 0.078],
   light: [1, 0.74, 0.52],
+  intensity: 0.17,
