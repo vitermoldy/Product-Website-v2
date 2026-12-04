@@ -2081,3 +2081,4 @@ const SearchField = () => {
           )}
         />
       </m.div>
+    </form>
