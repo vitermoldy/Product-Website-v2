@@ -1448,3 +1448,5 @@ const KitDock = memo(KitDockBase)
 type Stage = 'dark' | 'forge' | 'handoff' | 'skip' | 'done'
 
 // Strike time of each letter, and the moment its hammer blow lands (a third of the way into the strike)
+const STRIKE = 0.42
+
