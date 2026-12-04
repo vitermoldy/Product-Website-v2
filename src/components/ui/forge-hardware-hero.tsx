@@ -2014,3 +2014,4 @@ const SearchField = () => {
     if (open) inputRef.current?.focus()
   }, [open])
 
+  const handleSubmit = (event: FormEvent< HTMLFormElement >) => {
