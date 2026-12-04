@@ -1669,3 +1669,4 @@ const ForgeSplash = () => {
 
     const begin = () => {
       setStage('forge')
+      LETTERS.forEach((_, index) => later(impactAt(index), () => jolt(2)))
