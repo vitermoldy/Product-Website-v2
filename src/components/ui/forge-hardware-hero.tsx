@@ -574,3 +574,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
     let teardown = () => {}
 
     // Builds everything the beam needs; run again if the browser restores a lost context
+    const setup = () => {
