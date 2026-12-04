@@ -898,3 +898,5 @@ type ProjectPickerProps = {
 
   // The tool being pointed at on the board: every job that uses it shows a dot
   tool: ToolId | null
+  onPick: (id: ProjectId) => void
+
