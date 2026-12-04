@@ -904,3 +904,4 @@ type ProjectPickerProps = {
   onPeek: (id: ProjectId | null) => void
 }
 
+// A radio group: one tab stop, arrow keys move the choice
