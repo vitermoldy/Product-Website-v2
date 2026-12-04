@@ -2015,3 +2015,4 @@ const SearchField = () => {
   }, [open])
 
   const handleSubmit = (event: FormEvent< HTMLFormElement >) => {
+    if (!open) {
