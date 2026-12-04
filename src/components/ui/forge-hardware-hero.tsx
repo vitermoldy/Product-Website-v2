@@ -901,3 +901,4 @@ type ProjectPickerProps = {
   onPick: (id: ProjectId) => void
 
   // Hovering a job previews its kit on the board without choosing it
+  onPeek: (id: ProjectId | null) => void
