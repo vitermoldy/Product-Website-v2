@@ -1098,3 +1098,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
                 'grid size-5 place-items-center rounded-full',
                 inKit ? 'bg-fg-accent text-fg-on-accent' : 'text-fg-ink bg-white/12'
               )}
+            >
