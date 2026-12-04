@@ -208,3 +208,4 @@ export interface ForgeShader {
   dust: number
   /** Film grain strength */
   grain: number
+  /** How far the light leans with the cursor, 0 = off */
