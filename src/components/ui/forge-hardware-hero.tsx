@@ -1972,3 +1972,5 @@ const CategoriesMenu = () => {
       >
         Categories
         <ChevronDown aria-hidden className={cn('size-3.5 transition-transform duration-300', open && 'rotate-180')} />
+      </button>
+
