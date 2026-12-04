@@ -1881,3 +1881,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
               </span>
               <ArrowRight
                 aria-hidden
+                className='text-fg-grey size-4 shrink-0 transition-transform duration-300 group-hover:translate-x-1'
