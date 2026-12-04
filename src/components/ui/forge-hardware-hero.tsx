@@ -700,3 +700,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       const handlePointer = (event: PointerEvent) => {
         if (!flags.current.finePointer || flags.current.reduceMotion) return
 
+        if (stale) measure()
+
