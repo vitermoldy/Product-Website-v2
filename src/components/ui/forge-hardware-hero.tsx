@@ -1250,3 +1250,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           initial={false}
           animate={{ opacity: bright ? 0 : kit.length ? BOARD.dim : 0.12 }}
           transition={{ duration: 0.5, ease: EASE_OUT }}
+          className='absolute inset-0 bg-[#0b0a09]'
