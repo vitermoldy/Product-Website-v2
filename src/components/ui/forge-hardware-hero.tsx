@@ -432,3 +432,5 @@ uniform float uGrain;
 uniform float uCursor;
 uniform float uReveal;
 
+out vec4 fragColor;
+
