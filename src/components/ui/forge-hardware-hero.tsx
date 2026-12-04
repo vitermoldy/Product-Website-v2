@@ -247,3 +247,4 @@ export interface ForgeProps {
   shader?: Partial< ForgeShader >
   /** Forces reduced motion on or off; by default the visitor's prefers-reduced-motion setting is used */
   reducedMotion?: boolean
+  /** Extra classes for the root element */
