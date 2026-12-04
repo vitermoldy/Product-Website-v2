@@ -15,3 +15,4 @@ const TOOL_SRC = {
   drill: asset('tools/drill.webp'),
   bitset: asset('tools/bitset.webp'),
   auger: asset('tools/auger.webp'),
+  square: asset('tools/square.webp'),
