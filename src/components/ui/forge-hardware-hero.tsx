@@ -2613,3 +2613,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-underline[aria-expanded='true']::after {
   transform: scaleX(1);
   transform-origin: left;
+}
+
