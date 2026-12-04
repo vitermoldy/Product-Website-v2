@@ -2948,3 +2948,4 @@ const Forge = ({
     TOOL_IDS: Object.keys(tools),
     toolImage: (id: ToolId) => tools[id]?.image ?? '',
     PROJECTS: projects.map(project => ({ ...project, icon: resolveIcon(project.icon) })),
+    DEFAULT_PROJECT: defaultProject ?? projects[0]?.id ?? 'all',
