@@ -80,3 +80,4 @@ export interface ForgeProject {
   /** Ids of the tools this job needs; they lift off the board when the project is picked */
   tools: ToolId[]
   /** The three headline lines while this job is chosen; the last is set in the accent colour */
+  title: [string, string, string]
