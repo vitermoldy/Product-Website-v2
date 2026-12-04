@@ -1520,3 +1520,4 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
       [
         { opacity: 0, transform: 'translate(0px, 0px)', offset: 0, easing },
         { opacity: 1, transform: 'translate(0px, 0px)', offset: 0.02, easing },
+        { opacity: 1, transform: `translate(${spark.x * 0.6}px, ${spark.y * 0.6}px)`, offset: 0.4, easing },
