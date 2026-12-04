@@ -373,3 +373,5 @@ const OpeningProvider = ({ children }: { children: ReactNode }) => {
   const value = useMemo(() => ({ opened, open }), [opened, open])
 
   return <OpeningContext.Provider value={value}>{children}</OpeningContext.Provider>
+}
+
