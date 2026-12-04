@@ -2896,3 +2896,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* The native clear button clashes with the bar; Escape clears the field instead */
 .fg-search::-webkit-search-cancel-button {
   -webkit-appearance: none;
+  appearance: none;
