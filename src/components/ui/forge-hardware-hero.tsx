@@ -2377,3 +2377,6 @@ const HeroSection = () => {
       </div>
     </section>
   )
+}
+
+
