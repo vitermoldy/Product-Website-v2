@@ -30,3 +30,4 @@ const categories: NonNullable< ForgeProps['categories'] > = {
   hand: { label: 'Hand Tools', icon: 'hammer', href: '#hand-tools', blurb: 'Hammers, saws and everyday essentials.' },
   measuring: { label: 'Measuring & Layout', icon: 'ruler', href: '#measuring', blurb: 'Squares, pencils and marking tools.' },
   clamps: { label: 'Clamps & Vises', icon: 'wrench', href: '#clamps', blurb: 'Spring, bar and F-clamps.' },
+  safety: { label: 'Safety Gear', icon: 'glasses', href: '#safety', blurb: 'Eye, ear and breathing protection.' }
