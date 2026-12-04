@@ -689,3 +689,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
         if (run && !frame) {
           last = performance.now()
+          frame = requestAnimationFrame(loop)
