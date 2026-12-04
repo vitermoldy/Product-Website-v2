@@ -2943,3 +2943,4 @@ const Forge = ({
     NAV: nav,
     COPY: copy,
     CATEGORIES: Object.fromEntries(Object.entries(categories).map(([id, category]) => [id, { ...category, icon: resolveIcon(category.icon) }])),
+    CATEGORY_ORDER: categoryOrder,
