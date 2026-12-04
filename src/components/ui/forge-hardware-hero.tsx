@@ -2951,3 +2951,4 @@ const Forge = ({
     DEFAULT_PROJECT: defaultProject ?? projects[0]?.id ?? 'all',
     ASSETS: { board: boardImage },
     BOARD: { ...DEFAULT_BOARD, ...boardOptions, lampRest: { ...DEFAULT_BOARD.lampRest, ...boardOptions?.lampRest } },
+    INTRO: { ...DEFAULT_INTRO, ...intro },
