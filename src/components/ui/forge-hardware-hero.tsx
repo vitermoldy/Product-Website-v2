@@ -2506,3 +2506,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     }
   }
   .aria-expanded\\:text-fg-ink[aria-expanded="true"] {
+    color: var(--fg-ink);
