@@ -2963,3 +2963,4 @@ const Forge = ({
 
   /**
    * Runs before the first paint where scripts execute: small screens and reduced-motion visitors skip the splash, so they see
+   * the hero straight away instead of a dark screen waiting for the app's JavaScript
