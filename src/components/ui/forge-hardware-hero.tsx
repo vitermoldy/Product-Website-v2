@@ -426,3 +426,4 @@ uniform float uTime;
 uniform vec2 uMouse;
 uniform vec3 uBase;
 uniform vec3 uLight;
+uniform float uIntensity;
