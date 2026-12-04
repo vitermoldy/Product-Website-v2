@@ -1859,3 +1859,4 @@ const Logo = () => {
 const CategoryList = ({ onPick }: { onPick?: () => void }) => {
   const { CATEGORIES, CATEGORY_ORDER } = useForge()
 
+  return (
