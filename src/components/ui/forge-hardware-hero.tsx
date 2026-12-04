@@ -2853,3 +2853,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* A tool outside the kit, shown while hovered, at the board's own light */
 .fg-preview {
   filter: brightness(0.92) saturate(0.9);
+}
+
