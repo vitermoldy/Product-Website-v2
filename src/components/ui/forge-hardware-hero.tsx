@@ -1913,3 +1913,4 @@ const CategoriesMenu = () => {
       if (!rootRef.current?.contains(event.target as Node)) setOpen(false)
     }
 
+    window.addEventListener('keydown', handleKey)
