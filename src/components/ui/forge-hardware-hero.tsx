@@ -592,3 +592,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
       if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
         return () => {}
+      }
+
