@@ -1712,3 +1712,5 @@ const ForgeSplash = () => {
     }
   }, [reduceMotion, openHero, shakeX])
 
+  if (stage === 'done') return null
+
