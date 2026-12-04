@@ -993,3 +993,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
         })}
       </div>
     </div>
+  )
