@@ -336,3 +336,4 @@ const useMediaQuery = (query: string) => {
       list.addEventListener('change', onChange)
 
       return () => list.removeEventListener('change', onChange)
+    },
