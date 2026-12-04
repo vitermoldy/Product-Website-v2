@@ -612,3 +612,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
       // Pointer in 0–1 of the canvas, y up; eased every frame so the light moves like it has weight
       const target = { x: 0.3, y: 0.7 }
+      const mouse = { ...target }
