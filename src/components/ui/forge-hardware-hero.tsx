@@ -1929,3 +1929,5 @@ const CategoriesMenu = () => {
    * nothing; touch ignores these, since a tap fires a pointer leave straight after it lands
    */
   const handleEnter = (event: ReactPointerEvent) => {
+    if (event.pointerType !== 'mouse') return
+
