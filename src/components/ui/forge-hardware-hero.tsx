@@ -2435,3 +2435,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     font-family: 'Archivo', ui-sans-serif, system-ui, sans-serif;
   }
   .text-fg-accent {
+    color: var(--fg-accent);
