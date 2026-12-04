@@ -1662,3 +1662,4 @@ const ForgeSplash = () => {
       ).then(finish)
     }
 
+    // A hammer blow jolts the whole frame by a couple of pixels
