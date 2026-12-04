@@ -1509,3 +1509,4 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
   const sparkRef = useRef< HTMLSpanElement >(null)
   const animationRef = useRef< Animation | null >(null)
 
+  useEffect(() => {
