@@ -629,3 +629,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
           canvas.width = width
           canvas.height = height
           gl.viewport(0, 0, width, height)
+        }
+
