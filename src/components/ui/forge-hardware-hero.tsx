@@ -2133,3 +2133,4 @@ const Navbar = () => {
       if (event.key === 'Escape') setMenuOpen(false)
     }
 
+    const handleResize = () => {
