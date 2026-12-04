@@ -922,3 +922,5 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
   const handleKeyDown = (event: ReactKeyboardEvent< HTMLDivElement >) => {
     const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[event.key]
 
+    if (!step) return
+
