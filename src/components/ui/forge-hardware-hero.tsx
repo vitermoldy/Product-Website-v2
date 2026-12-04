@@ -2536,3 +2536,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 /* Inner padding: where the logo, the headline and the footer row all start */
+.fg-inset {
