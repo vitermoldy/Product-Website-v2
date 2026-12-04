@@ -1561,3 +1561,4 @@ const Sparks = ({ seed, count, at, go }: { seed: number; count: number; at: numb
 const ForgeSplash = () => {
   const { BRAND, COPY, SPLASH } = useForge()
 
+  // States
