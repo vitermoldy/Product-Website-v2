@@ -2746,3 +2746,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 .fg-logo:hover .fg-ember {
+  animation: fg-ember 0.9s var(--fg-ease);
