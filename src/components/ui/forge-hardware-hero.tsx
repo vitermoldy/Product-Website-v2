@@ -2272,3 +2272,4 @@ const TrustRow = () => {
           </li>
         )
       })}
+    </ul>
