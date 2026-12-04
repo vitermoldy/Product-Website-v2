@@ -2461,3 +2461,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
       color: color-mix(in oklab, var(--fg-ink) 80%, transparent);
     }
   }
+  .text-fg-on-accent {
