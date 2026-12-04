@@ -1342,3 +1342,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
 
   return (
     <div className='fg-dock flex flex-col gap-4 rounded-[20px] p-3 sm:flex-row sm:items-center sm:gap-5 sm:pl-5'>
+      <div className='min-w-0 shrink-0'>
