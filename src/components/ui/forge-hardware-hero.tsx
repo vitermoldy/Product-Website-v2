@@ -2031,3 +2031,5 @@ const SearchField = () => {
   }
 
   const handleKeyDown = (event: ReactKeyboardEvent< HTMLInputElement >) => {
+    if (event.key !== 'Escape') return
+
