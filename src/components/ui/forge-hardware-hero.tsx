@@ -109,3 +109,4 @@ export interface ForgeCopy {
   /** Secondary button */
   secondary: { label: string; href: string }
   /** Label above the project tabs */
+  picker: string
