@@ -952,3 +952,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               key={project.id}
               ref={node => {
                 buttonRefs.current[index] = node
+              }}
