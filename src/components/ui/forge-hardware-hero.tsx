@@ -1633,3 +1633,4 @@ const ForgeSplash = () => {
     const handoff = () => {
       if (handed) return
 
+      handed = true
