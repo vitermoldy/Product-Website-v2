@@ -1603,3 +1603,5 @@ const ForgeSplash = () => {
       setStage('done')
     }
 
+    let seen = false
+
