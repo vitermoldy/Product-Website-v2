@@ -77,3 +77,4 @@ export interface ForgeProject {
   label: string
   /** Built-in icon name, or an icon component, for the tab */
   icon: ForgeIconName | LucideIcon
+  /** Ids of the tools this job needs; they lift off the board when the project is picked */
