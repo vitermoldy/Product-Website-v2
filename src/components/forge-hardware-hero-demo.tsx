@@ -96,3 +96,4 @@ export default function ForgeHardwareHeroDemo() {
         large: BOARD_SRC,
         small: BOARD_SRC,
         width: 1600,
+        height: 1066,
