@@ -6,3 +6,4 @@ Forge: hero toko perkakas. Dibuka dengan splash wordmark "Forge" yang ditempa, l
 
 ```bash
 npm install
+npm run dev      # http://localhost:5201
