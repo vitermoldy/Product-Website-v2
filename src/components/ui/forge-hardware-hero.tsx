@@ -823,3 +823,4 @@ type HeroCopyProps = {
   lines: string[]
 
   // False while the splash is still forging the logo; the copy holds hidden until it hands over
+  go: boolean
