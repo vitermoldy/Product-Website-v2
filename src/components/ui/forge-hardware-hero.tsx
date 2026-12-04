@@ -181,3 +181,4 @@ export interface ForgeIntro {
   /** Starting blur of the bench photo in px */
   blur: number
   /** Seconds the window light takes to open */
+  beam: number
