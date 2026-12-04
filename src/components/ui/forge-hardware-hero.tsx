@@ -1567,3 +1567,4 @@ const ForgeSplash = () => {
   // Refs
   const rootRef = useRef< HTMLDivElement >(null)
   const wordRef = useRef< HTMLDivElement >(null)
+  const shakeX = useMotionValue(0)
