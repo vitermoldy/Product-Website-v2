@@ -2068,3 +2068,4 @@ const SearchField = () => {
           type='search'
           name='q'
           value={query}
+          tabIndex={open ? 0 : -1}
