@@ -157,3 +157,4 @@ export interface ForgeSplash {
   skipBelow: number
   /** Seconds before the first strike */
   firstStrike: number
+  /** Seconds between strikes */
