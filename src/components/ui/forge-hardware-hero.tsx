@@ -1684,3 +1684,4 @@ const ForgeSplash = () => {
       begin()
     }
 
+    // The fonts promise outlives this effect, so a stale run must not start a second forge
