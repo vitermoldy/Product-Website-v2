@@ -1077,3 +1077,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
         fetchPriority='low'
         initial={false}
         animate={target}
+        transition={transition}
