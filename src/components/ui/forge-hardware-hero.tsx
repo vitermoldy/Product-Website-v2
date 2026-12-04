@@ -2045,3 +2045,4 @@ const SearchField = () => {
       onSubmit={handleSubmit}
       data-open={open || undefined}
       className='fg-search-form flex items-center'
+    >
