@@ -1696,3 +1696,4 @@ const ForgeSplash = () => {
       started = true
       timers.forEach(timer => window.clearTimeout(timer))
       timers.length = 0
+      setStage('skip')
