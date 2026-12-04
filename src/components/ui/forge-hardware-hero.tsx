@@ -1606,3 +1606,4 @@ const ForgeSplash = () => {
     let seen = false
 
     try {
+      seen = SPLASH.oncePerSession && sessionStorage.getItem(SPLASH.storageKey) === '1'
