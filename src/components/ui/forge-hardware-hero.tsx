@@ -1907,3 +1907,5 @@ const CategoriesMenu = () => {
         setOpen(false)
         rootRef.current?.querySelector('button')?.focus()
       }
+    }
+
