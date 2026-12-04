@@ -2090,3 +2090,5 @@ const SearchField = () => {
  * transparently over the scene until the page moves
  */
 const Navbar = () => {
+  const { NAV } = useForge()
+
