@@ -1353,3 +1353,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
           <span className='relative inline-flex h-[1.25em] overflow-hidden tabular-nums'>
             <AnimatePresence mode='popLayout' initial={false}>
               <m.span
+                key={count}
