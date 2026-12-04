@@ -472,3 +472,4 @@ void main() {
   vec2 dir = normalize(vec2(0.62 + sway, -1.0));
   vec2 origin = vec2(size.x * 0.08, size.y + 0.32);
   vec2 d = p - origin;
+  float along = dot(d, dir);
