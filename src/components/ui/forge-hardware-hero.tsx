@@ -1865,3 +1865,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
         const category = CATEGORIES[id]
         const Icon = category.icon
 
+        return (
