@@ -353,3 +353,4 @@ const useMediaQuery = (query: string) => {
 type OpeningType = {
   // False while the splash is forging the logo; the hero holds its entrances until it turns true
   opened: boolean
+  open: () => void
