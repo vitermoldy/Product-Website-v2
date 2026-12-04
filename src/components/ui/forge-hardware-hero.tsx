@@ -2005,3 +2005,5 @@ const SearchField = () => {
 
   // Refs
   const inputRef = useRef< HTMLInputElement >(null)
+  const buttonRef = useRef< HTMLButtonElement >(null)
+
