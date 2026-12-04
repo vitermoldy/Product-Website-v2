@@ -893,3 +893,4 @@ const HeroCopy = memo(HeroCopyBase)
 
 
 
+type ProjectPickerProps = {
