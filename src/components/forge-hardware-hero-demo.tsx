@@ -71,3 +71,4 @@ export default function ForgeHardwareHeroDemo() {
           { label: 'Categories', href: '#categories', menu: true },
           { label: 'Brands', href: '#brands' },
           { label: 'Deals', href: '#deals' },
+          { label: 'Support', href: '#support' }
