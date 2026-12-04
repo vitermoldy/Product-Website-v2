@@ -677,3 +677,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         frame = requestAnimationFrame(loop)
       }
 
+      const stop = () => {
