@@ -2196,3 +2196,4 @@ const Navbar = () => {
             </a>
             <button
               type='button'
+              aria-expanded={menuOpen}
