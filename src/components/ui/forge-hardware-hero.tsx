@@ -2533,3 +2533,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 
   overflow-x: clip;
   font-stretch: 102%;
+}
+
