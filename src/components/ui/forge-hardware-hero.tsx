@@ -81,3 +81,5 @@ export interface ForgeProject {
   tools: ToolId[]
   /** The three headline lines while this job is chosen; the last is set in the accent colour */
   title: [string, string, string]
+}
+
