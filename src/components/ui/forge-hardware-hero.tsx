@@ -2042,3 +2042,4 @@ const SearchField = () => {
     <form
       role='search'
       action={NAV.search.action}
+      onSubmit={handleSubmit}
