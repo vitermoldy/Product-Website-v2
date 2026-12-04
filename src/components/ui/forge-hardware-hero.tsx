@@ -2641,3 +2641,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-mask {
   overflow: hidden;
   padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
