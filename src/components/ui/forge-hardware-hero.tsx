@@ -2403,3 +2403,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     @supports (color: color-mix(in lab, red, red)) {
       border-color: color-mix(in oklab, var(--fg-ink) 45%, transparent);
     }
+  }
