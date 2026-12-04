@@ -276,3 +276,4 @@ const DEFAULT_SPLASH: ForgeSplash = {
   hold: 0.5,
   flight: 0.9,
   sparks: 9,
+  storageKey: 'forge-splash-seen'
