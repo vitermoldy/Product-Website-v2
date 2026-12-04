@@ -2477,3 +2477,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
       color: color-mix(in oklab, var(--fg-grey) 80%, transparent);
     }
   }
+  .focus-within\\:border-fg-accent:focus-within {
