@@ -732,3 +732,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       window.addEventListener('pointermove', handlePointer, { passive: true })
 
       return () => {
+        stop()
