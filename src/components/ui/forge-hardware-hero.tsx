@@ -430,3 +430,5 @@ uniform float uIntensity;
 uniform float uDust;
 uniform float uGrain;
 uniform float uCursor;
+uniform float uReveal;
+
