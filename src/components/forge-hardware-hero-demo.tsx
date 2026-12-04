@@ -77,3 +77,4 @@ export default function ForgeHardwareHeroDemo() {
         account: { label: 'Account', href: '#account' },
         cart: { label: 'Cart', href: '#cart' },
         frostAfter: 12
+      }}
