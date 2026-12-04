@@ -944,3 +944,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
       >
         {PROJECTS.map((project, index) => {
           const isActive = project.id === active
+          const Icon = project.icon
