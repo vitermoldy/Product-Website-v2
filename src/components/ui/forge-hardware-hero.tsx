@@ -64,3 +64,4 @@ export interface ForgeTool {
   category: CategoryId
   /** Link target */
   href: string
+  /** Where the tool sits in the bench photo as [left, top, width, height] in percent; its cut-out is drawn exactly there */
