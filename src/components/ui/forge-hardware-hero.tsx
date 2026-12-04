@@ -2135,3 +2135,5 @@ const Navbar = () => {
 
     const handleResize = () => {
       if (desktop.matches) setMenuOpen(false)
+    }
+
