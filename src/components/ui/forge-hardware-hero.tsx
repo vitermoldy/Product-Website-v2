@@ -540,3 +540,4 @@ const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
     return null
   }
 
+  return shader
