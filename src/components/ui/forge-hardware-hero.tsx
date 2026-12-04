@@ -429,3 +429,4 @@ uniform vec3 uLight;
 uniform float uIntensity;
 uniform float uDust;
 uniform float uGrain;
+uniform float uCursor;
