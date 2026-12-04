@@ -2116,3 +2116,5 @@ const Navbar = () => {
   }, [])
 
   useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > NAV.frostAfter)
+
