@@ -154,3 +154,4 @@ export interface ForgeSplash {
   /** Only show it on the first visit in a browser tab session */
   oncePerSession: boolean
   /** Screens narrower than this width in px skip the splash */
+  skipBelow: number
