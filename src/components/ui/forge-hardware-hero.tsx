@@ -333,3 +333,5 @@ const useMediaQuery = (query: string) => {
     (onChange: () => void) => {
       const list = window.matchMedia(query)
 
+      list.addEventListener('change', onChange)
+
