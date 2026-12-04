@@ -1464,3 +1464,4 @@ const splashTimings = (name: string, splash: { firstStrike: number; strikeEvery:
   return { LETTERS, strikeAt, impactAt, DOT_AT, DOT_IMPACT, HANDOFF_AT }
 }
 
+// Metal cooling: white-hot, orange, the brand accent, then the ink of the finished logo
