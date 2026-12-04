@@ -2938,3 +2938,4 @@ const Forge = ({
   const resolvedSplash: ForgeSplash = { ...DEFAULT_SPLASH, ...splash }
   const resolvedTheme: ForgeTheme = { ...DEFAULT_THEME, ...theme }
 
+  const value: ForgeContextValue = {
