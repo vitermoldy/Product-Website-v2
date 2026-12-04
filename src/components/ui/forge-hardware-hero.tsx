@@ -1489,3 +1489,4 @@ const sparksFor = (seed: number, count: number) =>
     // Rounded, so the server and the browser print the same inline sizes
     const round = (value: number) => Math.round(value * 10) / 10
 
+    return {
