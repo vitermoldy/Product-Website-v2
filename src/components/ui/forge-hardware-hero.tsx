@@ -2558,3 +2558,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   margin-inline: auto;
 }
 
+.fg-root ::selection {
