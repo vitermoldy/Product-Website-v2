@@ -804,3 +804,4 @@ const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
       <m.span key={text} className='inline-block whitespace-nowrap'>
         {text.split('').map((char, index) => (
           <m.span
+            key={`${char}-${index}`}
