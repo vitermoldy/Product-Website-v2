@@ -644,3 +644,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
         rect.left = box.left
         rect.top = box.top
+        rect.width = box.width || 1
