@@ -2261,3 +2261,4 @@ const TrustRow = () => {
   const { COPY } = useForge()
 
   return (
+    <ul className='text-fg-grey flex flex-wrap items-center gap-x-5 gap-y-2 text-[12.5px]'>
