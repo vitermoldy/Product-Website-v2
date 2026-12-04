@@ -1212,3 +1212,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         onPointerMove={handlePointerMove}
         onPointerLeave={handlePointerLeave}
         style={BOARD_STYLE}
+        data-bright={bright || undefined}
