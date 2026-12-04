@@ -526,3 +526,4 @@ void main() {
   fragColor = vec4(col, 1.0);
 }`
 
+const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
