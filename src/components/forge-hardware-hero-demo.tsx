@@ -49,3 +49,4 @@ const tools: NonNullable< ForgeProps['tools'] > = {
 
 const projects: NonNullable< ForgeProps['projects'] > = [
   { id: 'all', label: 'All tools', icon: 'layout-grid', tools: [], title: ['Build', 'Better', 'Every Day.'] },
+  { id: 'shelf', label: 'Hang a shelf', icon: 'panel-top', tools: ['drill', 'bitset', 'square', 'pencil', 'glasses'], title: ['Hang It', 'Straight,', 'First Time.'] },
