@@ -218,3 +218,4 @@ export interface ForgeShader {
 
 export interface ForgeProps {
   /** Wordmark and where it links. Default: empty */
+  brand?: { name: string; href: string }
