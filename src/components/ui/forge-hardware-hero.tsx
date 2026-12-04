@@ -2317,3 +2317,4 @@ const HeroSection = () => {
   }
 
   // Stable across renders, so hovering one tool does not re-render every tool and the kit dock
+  const handleToggle = useCallback((id: ToolId) => {
