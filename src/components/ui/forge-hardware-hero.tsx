@@ -554,3 +554,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
   const canvasRef = useRef< HTMLCanvasElement >(null)
 
   /**
+   * Read by the render loop rather than passed to the setup effect, so a flag settling after hydration
