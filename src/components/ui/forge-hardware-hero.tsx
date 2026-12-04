@@ -2957,3 +2957,4 @@ const Forge = ({
     REDUCED: reducedMotion
   }
 
+  const themeCss = `.fg-root{${Object.entries(resolvedTheme)
