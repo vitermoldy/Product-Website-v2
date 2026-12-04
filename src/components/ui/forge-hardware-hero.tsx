@@ -2740,3 +2740,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     0 0 14px 2px rgba(255, 129, 77, 0.45);
 }
 
+/* The full stop is the brand's ember: it holds a faint glow and flares when the logo is pointed at */
