@@ -2019,3 +2019,4 @@ const SearchField = () => {
       event.preventDefault()
       setOpen(true)
 
+      return
