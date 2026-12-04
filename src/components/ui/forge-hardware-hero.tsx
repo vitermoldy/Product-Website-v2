@@ -1780,3 +1780,4 @@ const ForgeSplash = () => {
                   textShadow: { duration: 1.3, delay: strikeAt(index) + 0.1, times: [0, 0.2, 0.55, 1] }
                 }}
                 className='inline-block origin-bottom'
+              >
