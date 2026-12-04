@@ -2556,3 +2556,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   width: 100%;
   max-width: 1600px;
   margin-inline: auto;
+}
+
