@@ -1486,3 +1486,4 @@ const sparksFor = (seed: number, count: number) =>
     const angle = -Math.PI * (0.1 + 0.8 * rand(seed * 31 + i))
     const speed = 50 + 90 * rand(seed * 17 + i * 3)
 
+    // Rounded, so the server and the browser print the same inline sizes
