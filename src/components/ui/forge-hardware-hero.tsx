@@ -160,3 +160,4 @@ export interface ForgeSplash {
   /** Seconds between strikes */
   strikeEvery: number
   /** Pause on the finished wordmark before it flies to the nav, in seconds */
+  hold: number
