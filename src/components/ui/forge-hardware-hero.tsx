@@ -1925,3 +1925,4 @@ const CategoriesMenu = () => {
   useEffect(() => () => window.clearTimeout(timer.current), [])
 
   /**
+   * A mouse opens and closes it with a short delay, so crossing the menu on the way elsewhere does
