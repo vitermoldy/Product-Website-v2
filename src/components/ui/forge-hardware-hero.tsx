@@ -1971,3 +1971,4 @@ const CategoriesMenu = () => {
         className='fg-focus fg-underline text-fg-ink/75 hover:text-fg-ink aria-expanded:text-fg-ink flex cursor-pointer items-center gap-1 rounded-md py-2 text-[14.5px] font-medium transition-colors'
       >
         Categories
+        <ChevronDown aria-hidden className={cn('size-3.5 transition-transform duration-300', open && 'rotate-180')} />
