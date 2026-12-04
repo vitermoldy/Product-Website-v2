@@ -1344,3 +1344,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
     <div className='fg-dock flex flex-col gap-4 rounded-[20px] p-3 sm:flex-row sm:items-center sm:gap-5 sm:pl-5'>
       <div className='min-w-0 shrink-0'>
         <p className='font-fg-mono text-fg-accent text-[10px] tracking-[0.18em] uppercase'>Your kit</p>
+        {/* Read once per change; the rolling digits below are for the eye only */}
