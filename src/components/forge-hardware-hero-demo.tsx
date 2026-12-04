@@ -7,3 +7,5 @@ import type { ForgeProps } from '@/components/ui/forge-hardware-hero'
  * the tool cut-outs and the fonts as base64; here they are served from public/ (fonts are declared in index.css).
  */
 
+const asset = (file: string) => `${import.meta.env.BASE_URL}forge/${file}`
+
