@@ -2023,3 +2023,5 @@ const SearchField = () => {
     }
 
     if (!query.trim()) event.preventDefault()
+  }
+
