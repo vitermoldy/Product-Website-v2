@@ -2020,3 +2020,5 @@ const SearchField = () => {
       setOpen(true)
 
       return
+    }
+
