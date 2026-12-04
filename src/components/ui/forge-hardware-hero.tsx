@@ -471,3 +471,4 @@ void main() {
   float sway = sin(t * 0.07) * 0.035 + (uMouse.x - 0.5) * 0.08 * uCursor;
   vec2 dir = normalize(vec2(0.62 + sway, -1.0));
   vec2 origin = vec2(size.x * 0.08, size.y + 0.32);
+  vec2 d = p - origin;
