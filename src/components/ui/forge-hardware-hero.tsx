@@ -1740,3 +1740,4 @@ const ForgeSplash = () => {
       />
 
       <m.div
+        style={{ x: shakeX }}
