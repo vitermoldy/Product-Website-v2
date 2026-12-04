@@ -42,3 +42,5 @@ const ICONS: Record< ForgeIconName, LucideIcon > = {
   'panel-top': PanelTop,
   scissors: Scissors,
   library: Library
+}
+
