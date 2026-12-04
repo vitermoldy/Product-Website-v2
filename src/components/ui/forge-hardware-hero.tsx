@@ -924,3 +924,5 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
 
     if (!step) return
 
+    event.preventDefault()
+
