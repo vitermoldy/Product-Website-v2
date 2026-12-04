@@ -1310,3 +1310,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
             </m.p>
           )}
         </AnimatePresence>
+      </div>
