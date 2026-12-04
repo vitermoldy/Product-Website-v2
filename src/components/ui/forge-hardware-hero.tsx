@@ -1896,3 +1896,4 @@ const CategoriesMenu = () => {
   const [open, setOpen] = useState(false)
 
   // Refs
+  const rootRef = useRef< HTMLLIElement >(null)
