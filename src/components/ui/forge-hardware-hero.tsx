@@ -726,3 +726,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       sync()
 
       resizeObserver.observe(canvas)
+      viewObserver.observe(canvas)
