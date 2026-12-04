@@ -1257,3 +1257,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         {/* A band of light passes over the bench whenever the project changes */}
         {!reduceMotion && (
           <AnimatePresence initial={false}>
+            <m.div
