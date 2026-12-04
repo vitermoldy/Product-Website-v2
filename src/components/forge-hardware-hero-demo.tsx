@@ -25,3 +25,4 @@ const TOOL_SRC = {
   glasses: asset('tools/glasses.webp')
 }
 
+const categories: NonNullable< ForgeProps['categories'] > = {
