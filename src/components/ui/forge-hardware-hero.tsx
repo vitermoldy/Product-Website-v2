@@ -2607,3 +2607,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   transform: scaleX(0);
   transform-origin: right;
   transition: transform 0.35s var(--fg-ease);
+}
+
