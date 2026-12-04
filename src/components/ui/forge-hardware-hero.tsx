@@ -83,3 +83,4 @@ export interface ForgeProject {
   title: [string, string, string]
 }
 
+type ResolvedCategory = Omit< ForgeCategory, 'icon' > & { icon: LucideIcon }
