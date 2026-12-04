@@ -1217,3 +1217,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
       >
         {/**
          * The whole bench pulls into focus at once, from a little larger and softer. It starts at a
+         * sliver of opacity rather than none, so the browser can count it as the largest paint early
