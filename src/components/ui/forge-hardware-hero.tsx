@@ -1970,3 +1970,4 @@ const CategoriesMenu = () => {
         onClick={handleClick}
         className='fg-focus fg-underline text-fg-ink/75 hover:text-fg-ink aria-expanded:text-fg-ink flex cursor-pointer items-center gap-1 rounded-md py-2 text-[14.5px] font-medium transition-colors'
       >
+        Categories
