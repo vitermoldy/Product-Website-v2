@@ -9,3 +9,5 @@ import type { ForgeProps } from '@/components/ui/forge-hardware-hero'
 
 const asset = (file: string) => `${import.meta.env.BASE_URL}forge/${file}`
 
+const BOARD_SRC = asset('bench.webp')
+
