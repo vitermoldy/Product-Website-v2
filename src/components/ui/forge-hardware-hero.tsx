@@ -2129,3 +2129,4 @@ const Navbar = () => {
 
     const desktop = window.matchMedia('(min-width: 1024px)')
 
+    const handleKey = (event: KeyboardEvent) => {
