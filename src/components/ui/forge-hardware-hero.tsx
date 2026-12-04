@@ -678,3 +678,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       }
 
       const stop = () => {
+        cancelAnimationFrame(frame)
