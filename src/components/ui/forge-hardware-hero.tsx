@@ -496,3 +496,4 @@ void main() {
   beam = shape * (0.5 + 0.9 * haze) * (0.72 + 0.5 * shafts);
 
   // Dust motes, seen only where the light catches them
+  for (int l = 0; l < 2; l++) {
