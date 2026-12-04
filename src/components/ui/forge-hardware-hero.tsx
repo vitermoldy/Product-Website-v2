@@ -1354,3 +1354,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
             <AnimatePresence mode='popLayout' initial={false}>
               <m.span
                 key={count}
+                initial={{ y: '100%' }}
