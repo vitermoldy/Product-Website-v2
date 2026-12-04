@@ -2540,3 +2540,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   padding-inline: 20px;
 }
 
+@media (min-width: 640px) {
