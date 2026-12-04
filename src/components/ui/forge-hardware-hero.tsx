@@ -1962,3 +1962,4 @@ const CategoriesMenu = () => {
       onPointerEnter={handleEnter}
       onPointerLeave={handleLeave}
       onBlur={handleBlur}
+    >
