@@ -1366,3 +1366,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
           </span>
           &nbsp;{count === 1 ? 'tool' : 'tools'}&nbsp;·&nbsp;
           <span className='text-fg-grey truncate font-normal'>
+            {project.id === 'all' ? 'Your picks' : customised ? 'Customised' : project.label}
