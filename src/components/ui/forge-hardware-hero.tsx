@@ -2235,3 +2235,4 @@ const Navbar = () => {
                   ))}
               </ul>
               <p className='font-fg-mono text-fg-grey mt-4 mb-2 text-[10.5px] tracking-[0.18em] uppercase'>
+                Categories
