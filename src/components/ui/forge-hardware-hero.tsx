@@ -570,3 +570,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
     if (!canvas) return
 
+    const flags = flagsRef
