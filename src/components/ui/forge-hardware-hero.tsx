@@ -1064,3 +1064,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
       onClick={() => onToggle(id)}
       onPointerEnter={() => onActive(id)}
       onPointerLeave={() => onActive(null)}
+      onFocus={() => onActive(id)}
