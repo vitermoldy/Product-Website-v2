@@ -2106,3 +2106,4 @@ const Navbar = () => {
 
     if (!header || !root) return
 
+    const measure = () => root.style.setProperty('--fg-nav-space', `${header.getBoundingClientRect().height}px`)
