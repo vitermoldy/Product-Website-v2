@@ -1192,3 +1192,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
   return (
     <div className='fg-mat relative rounded-[22px] p-2 pt-7 pl-7 sm:p-2.5 sm:pt-8 sm:pl-8'>
       {/* Cutting-mat rulers along the top and left edge */}
+      <div aria-hidden className='fg-ruler-x absolute top-2.5 right-2.5 left-8 h-5 sm:left-[42px]'>
