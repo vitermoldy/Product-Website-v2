@@ -1125,3 +1125,4 @@ type KitBoardProps = {
   project: ProjectId
   kit: ToolId[]
 
+  // A job whose kit is shown while its tab is hovered, before it is chosen
