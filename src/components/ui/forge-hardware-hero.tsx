@@ -1420,3 +1420,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
             <RotateCcw aria-hidden className='size-4' />
           </button>
         )}
+        <button
