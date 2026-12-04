@@ -1102,3 +1102,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
               {inKit ? <Check className='size-3' strokeWidth={3} /> : <Plus className='size-3' strokeWidth={3} />}
             </span>
             <span className='text-fg-ink text-[12.5px] font-semibold'>{tool.name}</span>
+            <span className='font-fg-mono text-fg-grey text-[9.5px] tracking-[0.14em] uppercase'>
