@@ -1204,3 +1204,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           <span key={mark} className='absolute -translate-y-1/2' style={{ top: `${mark}%` }}>
             {mark / 10}
           </span>
+        ))}
