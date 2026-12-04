@@ -634,3 +634,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         gl.uniform2f(uRes, width, height)
       }
 
+      // Re-read on resize, and on the next pointer move after a scroll, so scrolling itself never forces a layout read
