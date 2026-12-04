@@ -104,3 +104,4 @@ export interface ForgeCopy {
   eyebrow: string
   /** Supporting paragraph under the headline */
   subtext: string
+  /** Primary button */
