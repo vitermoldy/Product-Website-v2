@@ -2302,3 +2302,4 @@ const HeroSection = () => {
   const { opened } = useOpening()
 
   // Vars
+  const project = PROJECTS.find(item => item.id === projectId) ?? PROJECTS[0]
