@@ -1933,3 +1933,5 @@ const CategoriesMenu = () => {
 
     window.clearTimeout(timer.current)
     timer.current = window.setTimeout(() => setOpen(true), 90)
+  }
+
