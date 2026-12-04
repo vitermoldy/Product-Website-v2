@@ -99,3 +99,4 @@ export interface ForgeNav {
   frostAfter: number
 }
 
+export interface ForgeCopy {
