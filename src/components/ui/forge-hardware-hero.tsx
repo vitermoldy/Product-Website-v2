@@ -1983,3 +1983,4 @@ const CategoriesMenu = () => {
           >
             <CategoryList onPick={() => setOpen(false)} />
             <a
+              href='#categories'
