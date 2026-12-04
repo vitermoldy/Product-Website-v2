@@ -1042,3 +1042,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
     '--ty': top + height / 2,
 
     /**
+     * Smaller tools stack above larger ones, so a tool lying inside a bigger one's box still takes the
