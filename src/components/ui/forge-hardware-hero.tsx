@@ -1278,3 +1278,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
             reduceMotion={reduceMotion}
             onToggle={onToggle}
             onActive={onActive}
+          />
