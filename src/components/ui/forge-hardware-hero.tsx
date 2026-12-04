@@ -1975,3 +1975,4 @@ const CategoriesMenu = () => {
       </button>
 
       <AnimatePresence>
+        {open && (
