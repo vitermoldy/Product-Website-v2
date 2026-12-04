@@ -204,3 +204,4 @@ export interface ForgeShader {
   light: [number, number, number]
   /** How bright the beam is */
   intensity: number
+  /** How much dust shows in the beam, 0 = none */
