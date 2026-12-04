@@ -18,3 +18,5 @@ Di layar di bawah 1024 px atau dengan "kurangi gerakan" aktif, splash dilewati d
 - Vite + React 19 + TypeScript + Tailwind CSS 4, struktur shadcn (`components.json`, alias `@/` ke `src/`).
 - `src/components/ui/forge-hardware-hero.tsx`: komponen hero, disalin apa adanya dari `Prompt.txt`. Dependensi: `motion` dan `lucide-react`.
 - `src/components/forge-hardware-hero-demo.tsx`: halaman, berisi data toko dari demo prompt (kategori, perkakas, proyek, teks).
+- `public/forge/`: foto meja kerja dan potongan tiap perkakas. `public/fonts/`: subset Archivo dan Geist Mono. Di prompt keduanya ditanam sebagai base64; di sini disimpan sebagai file agar bundle JavaScript tetap kecil.
+
