@@ -2627,3 +2627,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   font-weight: 720;
   font-stretch: 104%;
   line-height: 0.95;
+  letter-spacing: -0.048em;
