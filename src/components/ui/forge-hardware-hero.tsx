@@ -622,3 +622,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
       const resize = () => {
         const scale = Math.min(window.devicePixelRatio, 1.5) * SHADER.resolution
+        const width = Math.max(1, Math.round(canvas.clientWidth * scale))
