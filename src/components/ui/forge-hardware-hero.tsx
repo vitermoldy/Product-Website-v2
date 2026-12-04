@@ -1222,3 +1222,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         {ASSETS.board && (
         <m.img
           initial={
+            INTRO.enabled && !reduceMotion
