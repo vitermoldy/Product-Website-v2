@@ -294,3 +294,4 @@ const DEFAULT_SHADER: ForgeShader = {
   resolution: 0.75
 }
 
+interface ForgeContextValue {
