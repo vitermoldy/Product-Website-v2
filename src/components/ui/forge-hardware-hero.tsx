@@ -483,3 +483,5 @@ void main() {
   // The window's mullion and transom leave soft shadow bars inside the light
   float a = across / width;
   shape *= 1.0 - 0.5 * smoothstep(0.07, 0.0, abs(a));
+  shape *= 1.0 - 0.35 * smoothstep(0.05, 0.0, abs(along - 0.85));
+
