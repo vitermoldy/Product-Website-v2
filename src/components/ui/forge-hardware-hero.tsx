@@ -1058,3 +1058,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
 
   return (
     <button
+      type='button'
