@@ -770,3 +770,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
   return (
     <div aria-hidden className='pointer-events-none absolute inset-0 -z-10 overflow-hidden'>
+      <div className='fg-light-fallback absolute inset-0' />
