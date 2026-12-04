@@ -1245,3 +1245,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         )}
 
         {/* Everything the job doesn't need falls into shadow; the kit is drawn back on top at full light */}
+        <m.div
