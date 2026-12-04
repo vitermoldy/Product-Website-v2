@@ -532,3 +532,5 @@ const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
   if (!shader) return null
 
   gl.shaderSource(shader, source)
+  gl.compileShader(shader)
+
