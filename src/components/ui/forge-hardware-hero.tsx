@@ -2034,3 +2034,4 @@ const SearchField = () => {
     if (event.key !== 'Escape') return
 
     setQuery('')
+    setOpen(false)
