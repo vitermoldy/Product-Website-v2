@@ -1706,3 +1706,4 @@ const ForgeSplash = () => {
 
     return () => {
       cancelled = true
+      timers.forEach(timer => window.clearTimeout(timer))
