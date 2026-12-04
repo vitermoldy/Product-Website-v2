@@ -1751,3 +1751,4 @@ const ForgeSplash = () => {
             aria-hidden
             initial={{ opacity: 0, scaleX: 0.4 }}
             animate={{ opacity: stage === 'forge' ? 1 : 0, scaleX: 1 }}
+            transition={{ duration: 0.6, ease: 'easeOut' }}
