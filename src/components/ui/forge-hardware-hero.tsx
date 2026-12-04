@@ -2731,3 +2731,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     transparent 70%
   );
   filter: blur(2px);
+}
+
