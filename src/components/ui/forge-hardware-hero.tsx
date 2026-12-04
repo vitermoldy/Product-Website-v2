@@ -2296,3 +2296,5 @@ const HeroSection = () => {
 
   // Read through a hydration-safe query: the first client render matches the server, then updates
   const reduceMotion = useReducedPreference()
+  const finePointer = useMediaQuery('(hover: hover) and (pointer: fine)')
+
