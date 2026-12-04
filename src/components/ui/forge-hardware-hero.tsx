@@ -1437,3 +1437,11 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
 }
 
 
+const KitDock = memo(KitDockBase)
+
+
+
+
+
+
+
