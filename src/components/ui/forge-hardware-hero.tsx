@@ -1710,3 +1710,5 @@ const ForgeSplash = () => {
       window.removeEventListener('keydown', handleSkip)
       root?.removeAttribute('data-splash')
     }
+  }, [reduceMotion, openHero, shakeX])
+
