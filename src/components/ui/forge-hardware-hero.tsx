@@ -1403,3 +1403,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
                   <X aria-hidden className='size-2.5' strokeWidth={3} />
                 </span>
               </button>
+            </m.li>
