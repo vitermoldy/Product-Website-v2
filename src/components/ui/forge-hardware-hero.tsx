@@ -976,3 +976,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               <AnimatePresence>
                 {usesTool && (
                   <m.span
+                    aria-hidden
