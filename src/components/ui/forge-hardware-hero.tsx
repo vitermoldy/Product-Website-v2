@@ -393,3 +393,9 @@ const MotionProvider = ({ children }: { children: ReactNode }) => {
       <MotionConfig reducedMotion={reduced ? 'always' : 'user'}>{children}</MotionConfig>
     </LazyMotion>
   )
+}
+
+
+
+
+
