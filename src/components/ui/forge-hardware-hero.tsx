@@ -2286,3 +2286,4 @@ const reveal = (delay: number, go: boolean) => ({
 const HeroSection = () => {
   const { PROJECTS, DEFAULT_PROJECT, INTRO } = useForge()
 
+  // States
