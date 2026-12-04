@@ -1232,3 +1232,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
               : { opacity: 0.01, scale: INTRO.scale, filter: `blur(${INTRO.blur}px)` }
           }
           transition={{ delay: INTRO.delay, duration: reduceMotion ? 0.4 : INTRO.reveal, ease: EASE_OUT }}
+          src={ASSETS.board.large}
