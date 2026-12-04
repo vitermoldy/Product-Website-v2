@@ -2971,3 +2971,4 @@ const Forge = ({
   return (
     <ForgeContext.Provider value={value}>
       <style>{BLOCK_CSS}</style>
+      <style>{themeCss}</style>
