@@ -130,3 +130,4 @@ export interface ForgeBoardImage {
 }
 
 export interface ForgeTheme {
+  /** Page and hero background */
