@@ -2649,3 +2649,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   content: '';
   position: absolute;
   inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.38) 50%, transparent 70%);
