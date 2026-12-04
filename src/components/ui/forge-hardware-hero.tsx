@@ -150,3 +150,4 @@ export interface ForgeTheme {
 
 export interface ForgeSplash {
   /** Show the forging splash before the hero */
+  enabled: boolean
