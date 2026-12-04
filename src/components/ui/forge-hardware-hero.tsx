@@ -2351,3 +2351,4 @@ const HeroSection = () => {
                 project={projectId}
                 kit={preview ? preview.tools : kit}
                 preview={preview}
+                active={active}
