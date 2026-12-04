@@ -1028,3 +1028,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
   const BY_SIZE = [...TOOL_IDS].sort((a, b) => TOOLS[b].box[2] * TOOLS[b].box[3] - TOOLS[a].box[2] * TOOLS[a].box[3])
 
   // Vars
+  const tool = TOOLS[id]
