@@ -1709,3 +1709,4 @@ const ForgeSplash = () => {
       timers.forEach(timer => window.clearTimeout(timer))
       window.removeEventListener('keydown', handleSkip)
       root?.removeAttribute('data-splash')
+    }
