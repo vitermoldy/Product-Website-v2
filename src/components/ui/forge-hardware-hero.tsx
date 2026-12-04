@@ -1347,3 +1347,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
         {/* Read once per change; the rolling digits below are for the eye only */}
         <span className='sr-only' aria-live='polite'>
           {label} in your kit
+        </span>
