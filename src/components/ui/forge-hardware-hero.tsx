@@ -1241,3 +1241,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           fetchPriority='high'
           decoding='async'
           className='fg-bench-photo absolute inset-0 size-full object-cover'
+        />
