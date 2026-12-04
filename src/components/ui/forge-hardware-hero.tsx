@@ -2364,3 +2364,4 @@ const HeroSection = () => {
                 project={project}
                 kit={kit}
                 customised={customised}
+                onRemove={handleRemove}
