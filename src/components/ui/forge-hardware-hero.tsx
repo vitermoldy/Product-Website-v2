@@ -813,3 +813,4 @@ const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
             {char === ' ' ? ' ' : <span className='fg-letter'>{char}</span>}
           </m.span>
         ))}
+      </m.span>
