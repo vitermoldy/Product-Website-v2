@@ -548,3 +548,5 @@ const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
  * a hidden tab, draws one still frame under reduced motion, and leaves the CSS beam behind it on failure
  */
 const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) => {
+  const { INTRO, SHADER } = useForge()
+
