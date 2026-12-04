@@ -95,3 +95,4 @@ export default function ForgeHardwareHeroDemo() {
       boardImage={{
         large: BOARD_SRC,
         small: BOARD_SRC,
+        width: 1600,
