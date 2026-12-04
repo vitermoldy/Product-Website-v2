@@ -1605,3 +1605,4 @@ const ForgeSplash = () => {
 
     let seen = false
 
+    try {
