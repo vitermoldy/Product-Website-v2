@@ -235,3 +235,4 @@ export interface ForgeProps {
   defaultProject?: ProjectId
   /** The bench photo. Omit to render no photo */
   boardImage?: ForgeBoardImage
+  /** Colour roles; any subset overrides the original palette */
