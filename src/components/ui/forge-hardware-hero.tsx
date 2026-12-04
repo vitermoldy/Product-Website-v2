@@ -214,3 +214,5 @@ export interface ForgeShader {
   speed: number
   /** Render size relative to the screen; lower is cheaper and softer */
   resolution: number
+}
+
