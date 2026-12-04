@@ -687,3 +687,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         const { reduceMotion: still, lit: isLit } = flags.current
         const run = isLit && !still && visible && !document.hidden
 
+        if (run && !frame) {
