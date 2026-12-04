@@ -1346,3 +1346,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
         <p className='font-fg-mono text-fg-accent text-[10px] tracking-[0.18em] uppercase'>Your kit</p>
         {/* Read once per change; the rolling digits below are for the eye only */}
         <span className='sr-only' aria-live='polite'>
+          {label} in your kit
