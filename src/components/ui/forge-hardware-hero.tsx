@@ -291,3 +291,4 @@ const DEFAULT_SHADER: ForgeShader = {
   grain: 0.025,
   cursor: 0.35,
   speed: 1,
+  resolution: 0.75
