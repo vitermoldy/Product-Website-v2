@@ -363,3 +363,5 @@ const OpeningContext = createContext< OpeningType >({ opened: true, open: () => 
  * this is the one flag they share
  */
 const OpeningProvider = ({ children }: { children: ReactNode }) => {
+  const { SPLASH } = useForge()
+
