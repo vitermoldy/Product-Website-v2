@@ -1629,3 +1629,4 @@ const ForgeSplash = () => {
 
     let handed = false
 
+    // The wordmark flies to wherever the nav logo really is, so it lands on it at any screen size
