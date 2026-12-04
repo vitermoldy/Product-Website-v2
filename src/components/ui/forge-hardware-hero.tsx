@@ -2076,3 +2076,4 @@ const SearchField = () => {
           onBlur={handleBlur}
           onKeyDown={handleKeyDown}
           className={cn(
+            'fg-search text-fg-ink placeholder:text-fg-grey/80 h-full bg-transparent pr-3 text-[14px] outline-none',
