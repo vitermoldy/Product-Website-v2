@@ -2008,3 +2008,5 @@ const SearchField = () => {
   const buttonRef = useRef< HTMLButtonElement >(null)
 
   // Hooks
+  const reduceMotion = useReducedMotion()
+
