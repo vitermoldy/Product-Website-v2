@@ -914,3 +914,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
   // Vars
   const activeIndex = PROJECTS.findIndex(project => project.id === active)
 
+  // Pointing at the chosen job ends any preview; pointing at another one previews it
