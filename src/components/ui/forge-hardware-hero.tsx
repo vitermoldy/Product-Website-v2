@@ -2457,3 +2457,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   }
   .text-fg-ink\\/80 {
     color: var(--fg-ink);
+    @supports (color: color-mix(in lab, red, red)) {
