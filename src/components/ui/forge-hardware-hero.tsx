@@ -136,3 +136,4 @@ export interface ForgeTheme {
   card: string
   /** Headline and primary text */
   ink: string
+  /** Supporting text */
