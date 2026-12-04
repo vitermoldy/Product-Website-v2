@@ -2821,3 +2821,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* A warm desk lamp that follows the pointer; it lifts the light without washing out the photo */
 .fg-lamp {
   z-index: 10;
+  background: radial-gradient(
