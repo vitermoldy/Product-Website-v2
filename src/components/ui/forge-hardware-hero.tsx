@@ -2294,3 +2294,4 @@ const HeroSection = () => {
 
   // Hooks
 
+  // Read through a hydration-safe query: the first client render matches the server, then updates
