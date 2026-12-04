@@ -1482,3 +1482,4 @@ const rand = (n: number) => {
 }
 
 const sparksFor = (seed: number, count: number) =>
+  Array.from({ length: count }, (_, i) => {
