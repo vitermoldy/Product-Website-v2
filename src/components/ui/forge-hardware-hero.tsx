@@ -739,3 +739,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         document.removeEventListener('visibilitychange', sync)
         window.removeEventListener('scroll', markStale)
         window.removeEventListener('pointermove', handlePointer)
+        gl.deleteVertexArray(vao)
