@@ -919,3 +919,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
     if (event.pointerType === 'mouse') onPeek(id === active ? null : id)
   }
 
+  const handleKeyDown = (event: ReactKeyboardEvent< HTMLDivElement >) => {
