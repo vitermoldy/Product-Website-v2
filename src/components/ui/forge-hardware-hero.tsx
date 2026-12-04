@@ -1943,3 +1943,4 @@ const CategoriesMenu = () => {
   }
 
   // A mouse that hovered it open keeps it open on click; keyboard and touch toggle it
+  const handleClick = (event: ReactMouseEvent) => {
