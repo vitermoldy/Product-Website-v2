@@ -657,3 +657,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
         time += Math.min(now - last, 50) * 0.001 * SHADER.speed
         last = now
+        mouse.x += (target.x - mouse.x) * 0.04
