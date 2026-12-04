@@ -1978,3 +1978,4 @@ const CategoriesMenu = () => {
         {open && (
           <m.div
             id='fg-categories'
+            {...panelMotion}
