@@ -1081,3 +1081,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
         className={cn('pointer-events-none size-full select-none', inKit ? 'fg-lifted' : 'fg-preview')}
       />
 
+      <AnimatePresence>
