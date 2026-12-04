@@ -985,3 +985,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
                       'absolute top-1.5 right-1.5 size-1.5 rounded-full',
                       isActive ? 'bg-fg-on-accent' : 'bg-fg-accent'
                     )}
+                  />
