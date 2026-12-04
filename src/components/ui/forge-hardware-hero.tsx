@@ -1599,3 +1599,4 @@ const ForgeSplash = () => {
     }
 
     const finish = () => {
+      root?.removeAttribute('data-splash')
