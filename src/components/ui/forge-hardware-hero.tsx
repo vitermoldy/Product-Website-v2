@@ -2030,3 +2030,4 @@ const SearchField = () => {
     if (!query) setOpen(false)
   }
 
+  const handleKeyDown = (event: ReactKeyboardEvent< HTMLInputElement >) => {
