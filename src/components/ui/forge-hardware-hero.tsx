@@ -663,3 +663,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         // The beam opens from the moment the hero is lit, not from page load
         if (isLit && openedAt === null) openedAt = time
 
+        const opening = openedAt === null ? 0 : (time - openedAt) / (INTRO.beam * SHADER.speed)
+
