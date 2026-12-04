@@ -2794,3 +2794,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   font-family: var(--font-fg-mono);
   font-size: 9px;
   color: rgba(245, 243, 239, 0.45);
+}
+
