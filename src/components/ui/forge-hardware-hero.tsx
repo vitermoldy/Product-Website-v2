@@ -2222,3 +2222,4 @@ const Navbar = () => {
               <ul className='grid'>
                 {NAV.links
                   .filter(link => !link.menu)
+                  .map(link => (
