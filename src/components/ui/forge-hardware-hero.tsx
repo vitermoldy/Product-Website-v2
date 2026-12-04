@@ -1920,3 +1920,5 @@ const CategoriesMenu = () => {
       window.removeEventListener('keydown', handleKey)
       document.removeEventListener('pointerdown', handlePress)
     }
+  }, [open])
+
