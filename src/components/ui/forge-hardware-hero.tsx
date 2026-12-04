@@ -865,3 +865,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
         className='mt-9 flex flex-wrap items-center gap-2.5 xl:gap-3 lg:[@media(max-height:900px)]:mt-7'
       >
         <a
+          href={COPY.primary.href}
