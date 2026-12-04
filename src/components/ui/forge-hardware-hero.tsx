@@ -638,3 +638,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       let stale = false
 
       const measure = () => {
+        const box = canvas.getBoundingClientRect()
+
