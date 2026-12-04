@@ -2973,3 +2973,4 @@ const Forge = ({
       <style>{BLOCK_CSS}</style>
       <style>{themeCss}</style>
       <MotionProvider>
+        {/* The pre-paint script may mark the root before React hydrates, which is expected */}
