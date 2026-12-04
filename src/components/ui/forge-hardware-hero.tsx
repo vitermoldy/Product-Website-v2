@@ -579,3 +579,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
       if (!gl) return () => {}
 
+      const vertex = compile(gl, gl.VERTEX_SHADER, VERTEX)
