@@ -1850,3 +1850,4 @@ const Logo = () => {
       href={BRAND.href}
       className="fg-focus fg-logo text-fg-ink relative rounded-md text-[25px] leading-none after:absolute after:-inset-x-1 after:-inset-y-[10px] after:content-['']"
     >
+      {BRAND.name}
