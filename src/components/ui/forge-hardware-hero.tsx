@@ -1046,3 +1046,5 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
      * click; the pointed-at tool sits above all of them, so its label is never drawn under a neighbour
      */
     zIndex: active ? 40 : 11 + BY_SIZE.indexOf(id)
+  } as CSSProperties
+
