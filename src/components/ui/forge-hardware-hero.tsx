@@ -2150,3 +2150,4 @@ const Navbar = () => {
     <header ref={headerRef} data-scrolled={scrolled || menuOpen} className='fg-nav sticky top-0 z-40'>
       <m.div
         initial={{ opacity: 0, y: -8 }}
+        animate={{ opacity: 1, y: 0 }}
