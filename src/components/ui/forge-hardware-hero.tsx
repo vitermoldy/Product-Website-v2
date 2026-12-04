@@ -1723,3 +1723,4 @@ const ForgeSplash = () => {
     >
       {/* The dark lifts as the wordmark leaves, uncovering the hero already opening underneath */}
       <m.div
+        aria-hidden
