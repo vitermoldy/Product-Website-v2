@@ -2279,3 +2279,4 @@ const TrustRow = () => {
 // Entrances wait for the splash to hand over; until then they hold their starting pose
 const reveal = (delay: number, go: boolean) => ({
   initial: { opacity: 0, y: 18 },
+  animate: go ? { opacity: 1, y: 0 } : { opacity: 0, y: 18 },
