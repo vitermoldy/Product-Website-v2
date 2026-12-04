@@ -789,3 +789,4 @@ const lineReveal = (index: number, go: boolean) => ({
 })
 
 const fadeUp = (delay: number, go: boolean) => ({
+  initial: { opacity: 0, y: 14 },
