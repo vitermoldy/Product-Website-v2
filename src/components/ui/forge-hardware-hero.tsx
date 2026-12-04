@@ -2283,3 +2283,4 @@ const reveal = (delay: number, go: boolean) => ({
   transition: { delay, duration: 0.7, ease: EASE_OUT }
 })
 
+const HeroSection = () => {
