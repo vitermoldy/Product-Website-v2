@@ -456,3 +456,5 @@ float fbm(vec2 p) {
     a *= 0.5;
   }
   return v;
+}
+
