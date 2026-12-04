@@ -2131,3 +2131,5 @@ const Navbar = () => {
 
     const handleKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') setMenuOpen(false)
+    }
+
