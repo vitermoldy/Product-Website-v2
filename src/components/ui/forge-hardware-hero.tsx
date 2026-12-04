@@ -2980,3 +2980,4 @@ const Forge = ({
           className={cn('fg-root bg-fg-page font-fg-sans text-fg-ink min-h-dvh w-full antialiased', className)}
         >
           <script dangerouslySetInnerHTML={{ __html: noSplashScript }} />
+          <OpeningProvider>
