@@ -1356,3 +1356,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
                 key={count}
                 initial={{ y: '100%' }}
                 animate={{ y: '0%' }}
+                exit={{ y: '-100%' }}
