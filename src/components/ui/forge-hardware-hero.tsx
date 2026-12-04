@@ -697,3 +697,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         if (!run) draw(performance.now())
       }
 
+      const handlePointer = (event: PointerEvent) => {
