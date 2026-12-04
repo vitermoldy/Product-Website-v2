@@ -464,3 +464,4 @@ void main() {
   float unit = min(uRes.x, uRes.y);
   vec2 p = frag / unit;
   vec2 size = uRes / unit;
+  vec2 mouse = uMouse * size;
