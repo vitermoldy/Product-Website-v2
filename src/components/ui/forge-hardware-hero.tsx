@@ -1405,3 +1405,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
               </button>
             </m.li>
           ))}
+        </AnimatePresence>
