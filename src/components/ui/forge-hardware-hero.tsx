@@ -2241,3 +2241,4 @@ const Navbar = () => {
             </div>
           </m.div>
         )}
+      </AnimatePresence>
