@@ -577,3 +577,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
     const setup = () => {
       const gl = canvas.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'low-power' })
 
+      if (!gl) return () => {}
+
