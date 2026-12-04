@@ -279,3 +279,5 @@ const DEFAULT_SPLASH: ForgeSplash = {
   storageKey: 'forge-splash-seen'
 }
 
+const DEFAULT_INTRO: ForgeIntro = { enabled: true, delay: 0.05, reveal: 1.4, scale: 1.08, blur: 14, beam: 1.8 }
+
