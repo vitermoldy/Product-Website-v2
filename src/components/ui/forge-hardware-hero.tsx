@@ -2242,3 +2242,4 @@ const Navbar = () => {
           </m.div>
         )}
       </AnimatePresence>
+    </header>
