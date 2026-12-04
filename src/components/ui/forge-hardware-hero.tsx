@@ -37,3 +37,4 @@ const ICONS: Record< ForgeIconName, LucideIcon > = {
   hammer: Hammer,
   ruler: Ruler,
   wrench: Wrench,
+  glasses: Glasses,
