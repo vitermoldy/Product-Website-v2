@@ -2787,3 +2787,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   background: var(--fg-card);
   border: 1px solid rgba(255, 255, 255, 0.08);
   box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.9);
+}
+
