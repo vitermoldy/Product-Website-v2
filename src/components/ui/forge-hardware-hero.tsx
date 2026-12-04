@@ -2753,3 +2753,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   30% {
     text-shadow:
       0 0 14px rgba(255, 214, 160, 1),
+      0 0 30px rgba(255, 129, 77, 0.9);
