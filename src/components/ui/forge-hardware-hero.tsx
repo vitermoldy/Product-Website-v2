@@ -1414,3 +1414,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
           <button
             type='button'
             onClick={onReset}
+            aria-label={`Reset to the ${project.label} kit`}
