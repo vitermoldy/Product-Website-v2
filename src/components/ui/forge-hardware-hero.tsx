@@ -551,3 +551,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
   const { INTRO, SHADER } = useForge()
 
   // Refs
+  const canvasRef = useRef< HTMLCanvasElement >(null)
+
