@@ -1942,3 +1942,4 @@ const CategoriesMenu = () => {
     timer.current = window.setTimeout(() => setOpen(false), 180)
   }
 
+  // A mouse that hovered it open keeps it open on click; keyboard and touch toggle it
