@@ -826,3 +826,4 @@ type HeroCopyProps = {
   go: boolean
 }
 
+const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
