@@ -2926,3 +2926,4 @@ const Forge = ({
   tools = {},
   projects = [],
   defaultProject,
+  boardImage,
