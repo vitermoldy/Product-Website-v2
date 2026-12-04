@@ -1750,3 +1750,4 @@ const ForgeSplash = () => {
           <m.span
             aria-hidden
             initial={{ opacity: 0, scaleX: 0.4 }}
+            animate={{ opacity: stage === 'forge' ? 1 : 0, scaleX: 1 }}
