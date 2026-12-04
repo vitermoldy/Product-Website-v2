@@ -2327,3 +2327,5 @@ const HeroSection = () => {
 
   const handleReset = useCallback(() => {
     setKit(project.tools)
+  }, [project.tools])
+
