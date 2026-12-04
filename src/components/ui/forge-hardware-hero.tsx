@@ -486,3 +486,4 @@ void main() {
   shape *= 1.0 - 0.35 * smoothstep(0.05, 0.0, abs(along - 0.85));
 
   // Haze, shafts and dust only exist inside the light, so pixels outside it skip that work entirely
+  float beam = 0.0;
