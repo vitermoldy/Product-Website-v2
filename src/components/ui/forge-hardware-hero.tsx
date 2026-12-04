@@ -238,3 +238,4 @@ export interface ForgeProps {
   /** Colour roles; any subset overrides the original palette */
   theme?: Partial< ForgeTheme >
   /** Splash dials; any subset overrides the originals */
+  splash?: Partial< ForgeSplash >
