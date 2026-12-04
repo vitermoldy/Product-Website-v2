@@ -68,3 +68,5 @@ export interface ForgeTool {
   box: [number, number, number, number]
   /** URL of the tool's transparent cut-out, cropped to its box */
   image: string
+}
+
