@@ -1135,3 +1135,5 @@ type KitBoardProps = {
 
   // False while the splash is on; the bench photo comes up whole once it turns true
   opened: boolean
+}
+
