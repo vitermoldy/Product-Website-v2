@@ -683,3 +683,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       }
 
       // Runs only while the hero is lit, on screen and in a visible tab; reduced motion gets one still frame
+      const sync = () => {
