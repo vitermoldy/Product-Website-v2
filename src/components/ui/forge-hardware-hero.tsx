@@ -2162,3 +2162,4 @@ const Navbar = () => {
               link.menu ? (
                 <CategoriesMenu key={link.label} />
               ) : (
+                <li key={link.label}>
