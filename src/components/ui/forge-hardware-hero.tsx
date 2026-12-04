@@ -1903,3 +1903,4 @@ const CategoriesMenu = () => {
     if (!open) return
 
     const handleKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
