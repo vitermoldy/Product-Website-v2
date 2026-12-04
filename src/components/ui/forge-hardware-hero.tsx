@@ -936,3 +936,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
     <div className='flex flex-col gap-2.5 2xl:flex-row 2xl:items-center 2xl:justify-between'>
       <p className='font-fg-mono text-fg-grey shrink-0 text-[10.5px] tracking-[0.2em] uppercase'>{COPY.picker}</p>
       <div
+        role='radiogroup'
