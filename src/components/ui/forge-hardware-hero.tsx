@@ -1018,3 +1018,4 @@ type BoardToolProps = {
 const LIFT_SPRING = { type: 'spring', stiffness: 260, damping: 24, mass: 0.7 } as const
 
 /**
+ * A tool cut out of the board photo and laid exactly over its own pixels. Out of the kit it is
