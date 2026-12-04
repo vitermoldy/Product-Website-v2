@@ -2644,3 +2644,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   margin-bottom: -0.08em;
 }
 
+/* Primary button: a highlight sweeps across the surface on hover */
