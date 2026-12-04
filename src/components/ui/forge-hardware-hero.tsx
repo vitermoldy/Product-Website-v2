@@ -1658,3 +1658,4 @@ const ForgeSplash = () => {
       animate(
         word,
         { x: [0, to.left - from.left], y: [0, to.top - from.top], scale: [1, to.height / from.height] },
+        { duration: SPLASH.flight, ease: [0.7, 0, 0.2, 1] }
