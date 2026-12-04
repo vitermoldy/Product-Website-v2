@@ -2146,3 +2146,4 @@ const Navbar = () => {
     }
   }, [menuOpen])
 
+  return (
