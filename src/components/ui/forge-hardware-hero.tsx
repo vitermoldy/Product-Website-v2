@@ -2580,3 +2580,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* backdrop-filter does not transition, so the colour and border fade while the blur simply switches */
 .fg-nav[data-scrolled='true'] {
   background-color: rgba(20, 20, 20, 0.74);
+  border-color: rgba(255, 255, 255, 0.08);
