@@ -504,3 +504,4 @@ void main() {
     q.x += sin(t * 0.25 + fl * 2.0 + q.y * 0.08) * 0.6;
     vec2 id = floor(q);
     vec2 f = fract(q) - 0.5;
+    float h = hash(id + fl * 13.1);
