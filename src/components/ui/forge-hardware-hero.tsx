@@ -741,3 +741,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         window.removeEventListener('pointermove', handlePointer)
         gl.deleteVertexArray(vao)
         gl.deleteProgram(program)
+        gl.deleteShader(vertex)
