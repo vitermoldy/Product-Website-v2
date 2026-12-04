@@ -650,3 +650,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
       const markStale = () => {
         stale = true
+      }
+
