@@ -1189,3 +1189,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
     moveLamp(BOARD.lampRest.x, BOARD.lampRest.y)
   }
 
+  return (
