@@ -90,3 +90,4 @@ export interface ForgeNav {
   /** Primary links; a link with menu: true opens the Categories dropdown */
   links: Array< { label: string; href: string; menu?: boolean } >
   /** The search form's action and placeholder */
+  search: { action: string; placeholder: string }
