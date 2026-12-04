@@ -16,3 +16,4 @@ const TOOL_SRC = {
   bitset: asset('tools/bitset.webp'),
   auger: asset('tools/auger.webp'),
   square: asset('tools/square.webp'),
+  pencil: asset('tools/pencil.webp'),
