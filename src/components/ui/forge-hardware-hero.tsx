@@ -2051,3 +2051,4 @@ const SearchField = () => {
         animate={{ width: open ? 'auto' : 44 }}
         transition={{ duration: reduceMotion ? 0 : 0.35, ease: EASE_OUT }}
         className={cn(
+          'focus-within:border-fg-accent flex h-11 items-center overflow-hidden rounded-[12px] border transition-colors duration-300',
