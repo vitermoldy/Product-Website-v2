@@ -2353,3 +2353,4 @@ const HeroSection = () => {
                 preview={preview}
                 active={active}
                 finePointer={finePointer}
+                reduceMotion={reduceMotion}
