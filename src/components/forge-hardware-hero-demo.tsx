@@ -58,3 +58,4 @@ const projects: NonNullable< ForgeProps['projects'] > = [
 // The preview renderer photographs the page right after load with ?capture=1; it gets the settled hero (no splash, no entrance)
 const isCapture = () => typeof window !== 'undefined' && /[?&]capture=1/.test(window.location.search)
 
+export default function ForgeHardwareHeroDemo() {
