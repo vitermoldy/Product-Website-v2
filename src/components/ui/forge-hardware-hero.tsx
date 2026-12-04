@@ -145,3 +145,4 @@ export interface ForgeTheme {
   /** Text that sits on the accent */
   onAccent: string
   /** Hairlines and outlines */
+  line: string
