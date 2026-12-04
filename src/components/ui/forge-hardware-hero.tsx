@@ -1002,3 +1002,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
 
 
 
+type BoardToolProps = {
