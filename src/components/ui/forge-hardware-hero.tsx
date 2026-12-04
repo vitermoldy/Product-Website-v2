@@ -2161,3 +2161,4 @@ const Navbar = () => {
             {NAV.links.map(link =>
               link.menu ? (
                 <CategoriesMenu key={link.label} />
+              ) : (
