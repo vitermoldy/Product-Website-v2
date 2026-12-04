@@ -584,3 +584,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       const program = gl.createProgram()
       const vao = gl.createVertexArray()
 
+      if (!vertex || !fragment || !program) return () => {}
+
