@@ -2265,3 +2265,4 @@ const TrustRow = () => {
       {COPY.trust.map((item, index) => {
         const Icon = TRUST_ICONS[index % TRUST_ICONS.length]
 
+        return (
