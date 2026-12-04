@@ -957,3 +957,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               role='radio'
               aria-checked={isActive}
               tabIndex={isActive ? 0 : -1}
+              onClick={() => onPick(project.id)}
