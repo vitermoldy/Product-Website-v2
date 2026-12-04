@@ -1194,3 +1194,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
       {/* Cutting-mat rulers along the top and left edge */}
       <div aria-hidden className='fg-ruler-x absolute top-2.5 right-2.5 left-8 h-5 sm:left-[42px]'>
         {RULER_MARKS.map(mark => (
+          <span key={mark} className='absolute -translate-x-1/2' style={{ left: `${mark}%` }}>
