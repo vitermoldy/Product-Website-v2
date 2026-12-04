@@ -275,3 +275,4 @@ const DEFAULT_SPLASH: ForgeSplash = {
   strikeEvery: 0.17,
   hold: 0.5,
   flight: 0.9,
+  sparks: 9,
