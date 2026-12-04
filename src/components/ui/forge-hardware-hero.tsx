@@ -2007,3 +2007,4 @@ const SearchField = () => {
   const inputRef = useRef< HTMLInputElement >(null)
   const buttonRef = useRef< HTMLButtonElement >(null)
 
+  // Hooks
