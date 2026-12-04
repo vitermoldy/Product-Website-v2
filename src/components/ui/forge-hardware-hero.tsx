@@ -1548,3 +1548,4 @@ const Sparks = ({ seed, count, at, go }: { seed: number; count: number; at: numb
   return (
     <span aria-hidden className='pointer-events-none absolute bottom-[0.1em] left-1/2 size-0'>
       {sparksFor(seed, count).map((spark, index) => (
+        <Spark key={index} spark={spark} at={at} go={go} />
