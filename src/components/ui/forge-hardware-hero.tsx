@@ -2212,3 +2212,4 @@ const Navbar = () => {
         {menuOpen && (
           <m.div
             id='fg-menu'
+            initial={{ height: 0, opacity: 0 }}
