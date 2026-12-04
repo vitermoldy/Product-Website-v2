@@ -304,3 +304,4 @@ interface ForgeContextValue {
   TOOL_IDS: ToolId[]
   toolImage: (id: ToolId) => string
   PROJECTS: ResolvedProject[]
+  DEFAULT_PROJECT: ProjectId
