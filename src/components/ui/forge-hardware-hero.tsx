@@ -1505,3 +1505,4 @@ type SparkType = ReturnType< typeof sparksFor >[number]
  * first keyframe (invisible) until its delay has passed
  */
 const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean }) => {
+  // Refs
