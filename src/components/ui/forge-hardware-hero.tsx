@@ -2041,3 +2041,4 @@ const SearchField = () => {
   return (
     <form
       role='search'
+      action={NAV.search.action}
