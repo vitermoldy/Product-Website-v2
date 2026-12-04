@@ -1935,3 +1935,4 @@ const CategoriesMenu = () => {
     timer.current = window.setTimeout(() => setOpen(true), 90)
   }
 
+  const handleLeave = (event: ReactPointerEvent) => {
