@@ -1156,3 +1156,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
   const frameRef = useRef(0)
   const lampRef = useRef({ x: BOARD.lampRest.x, y: BOARD.lampRest.y })
 
+  // Vars
+
