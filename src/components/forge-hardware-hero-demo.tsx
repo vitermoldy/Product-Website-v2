@@ -59,3 +59,5 @@ const projects: NonNullable< ForgeProps['projects'] > = [
 const isCapture = () => typeof window !== 'undefined' && /[?&]capture=1/.test(window.location.search)
 
 export default function ForgeHardwareHeroDemo() {
+  const [capture] = useState(isCapture)
+
