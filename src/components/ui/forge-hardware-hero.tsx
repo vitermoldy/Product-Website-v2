@@ -1825,3 +1825,4 @@ const ForgeSplash = () => {
           {COPY.eyebrow}
         </m.p>
       </m.div>
+    </div>
