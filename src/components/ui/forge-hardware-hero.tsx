@@ -284,3 +284,4 @@ const DEFAULT_INTRO: ForgeIntro = { enabled: true, delay: 0.05, reveal: 1.4, sca
 const DEFAULT_BOARD: ForgeBoardOptions = { dim: 0.8, lift: 6, liftScale: 1.018, shadowReach: 30, lampRest: { x: 22, y: 12 } }
 
 const DEFAULT_SHADER: ForgeShader = {
+  base: [0.078, 0.078, 0.078],
