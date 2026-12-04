@@ -598,3 +598,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       gl.bindVertexArray(vao)
 
       const at = (name: string) => gl.getUniformLocation(program, name)
+      const uRes = at('uRes')
