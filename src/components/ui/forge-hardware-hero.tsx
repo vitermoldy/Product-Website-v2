@@ -2211,3 +2211,4 @@ const Navbar = () => {
       <AnimatePresence>
         {menuOpen && (
           <m.div
+            id='fg-menu'
