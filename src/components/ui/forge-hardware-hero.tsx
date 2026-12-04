@@ -1462,3 +1462,5 @@ const splashTimings = (name: string, splash: { firstStrike: number; strikeEvery:
   const HANDOFF_AT = DOT_IMPACT + splash.hold
 
   return { LETTERS, strikeAt, impactAt, DOT_AT, DOT_IMPACT, HANDOFF_AT }
+}
+
