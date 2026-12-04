@@ -1170,3 +1170,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
     if (frameRef.current) return
 
     frameRef.current = requestAnimationFrame(() => {
+      frameRef.current = 0
