@@ -90,3 +90,4 @@ export default function ForgeHardwareHeroDemo() {
       categories={categories}
       categoryOrder={['power', 'hand', 'measuring', 'clamps', 'safety']}
       tools={tools}
+      projects={projects}
