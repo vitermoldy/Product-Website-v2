@@ -867,3 +867,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
         <a
           href={COPY.primary.href}
           className='fg-focus fg-sheen group bg-fg-accent text-fg-on-accent hover:bg-fg-accent-deep relative inline-flex h-[52px] items-center gap-2.5 overflow-hidden rounded-[16px] pr-4 pl-5 text-[15px] font-semibold transition-[background-color,translate,box-shadow] duration-300 ease-(--fg-ease) hover:-translate-y-0.5 hover:shadow-[0_14px_30px_-14px_rgba(255,129,77,0.7)] motion-reduce:hover:translate-y-0 xl:pr-5 xl:pl-6'
+        >
