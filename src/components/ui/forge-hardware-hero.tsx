@@ -1803,3 +1803,4 @@ const ForgeSplash = () => {
               animate={go ? { opacity: 1, y: ['-1.6em', '0em', '-0.06em', '0em'] } : { opacity: 0 }}
               transition={{
                 opacity: { duration: 0.05, delay: DOT_AT },
+                y: { duration: DOT_DROP + 0.2, delay: DOT_AT, times: [0, 0.7, 0.85, 1], ease: 'easeIn' }
