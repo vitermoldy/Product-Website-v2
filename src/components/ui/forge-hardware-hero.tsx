@@ -1956,3 +1956,4 @@ const CategoriesMenu = () => {
   }
 
   return (
+    <li
