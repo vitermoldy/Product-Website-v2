@@ -1745,3 +1745,4 @@ const ForgeSplash = () => {
         transition={{ duration: 0.2 }}
         className='relative flex flex-col items-center'
       >
+        <div ref={wordRef} className='fg-logo fg-splash-word text-fg-ink relative flex origin-top-left leading-none'>
