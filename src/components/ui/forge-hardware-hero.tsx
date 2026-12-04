@@ -2325,3 +2325,4 @@ const HeroSection = () => {
     setKit(current => current.filter(item => item !== id))
   }, [])
 
+  const handleReset = useCallback(() => {
