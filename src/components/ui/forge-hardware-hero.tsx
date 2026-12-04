@@ -871,3 +871,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
           <span className='relative'>{COPY.primary.label}</span>
           <ArrowRight
             aria-hidden
+            className='relative size-[18px] transition-transform duration-300 ease-(--fg-ease) group-hover:translate-x-[5px]'
