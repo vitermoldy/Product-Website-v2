@@ -203,3 +203,4 @@ export interface ForgeShader {
   /** Colour of the sunlight, sRGB 0-1 */
   light: [number, number, number]
   /** How bright the beam is */
+  intensity: number
