@@ -267,3 +267,4 @@ const DEFAULT_THEME: ForgeTheme = {
   line: 'rgba(255, 255, 255, 0.18)'
 }
 
+const DEFAULT_SPLASH: ForgeSplash = {
