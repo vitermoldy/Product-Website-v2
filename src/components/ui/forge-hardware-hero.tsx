@@ -170,3 +170,4 @@ export interface ForgeSplash {
 }
 
 export interface ForgeIntro {
+  /** Play the bench-photo intro */
