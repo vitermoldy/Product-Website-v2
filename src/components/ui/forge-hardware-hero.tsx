@@ -1393,3 +1393,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
                 <img
                   src={toolImage(id)}
                   alt=''
+                  width={24}
