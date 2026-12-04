@@ -1950,3 +1950,4 @@ const CategoriesMenu = () => {
     else setOpen(value => !value)
   }
 
+  // Tabbing out of the menu closes it
