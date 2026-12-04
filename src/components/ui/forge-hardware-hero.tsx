@@ -1927,3 +1927,4 @@ const CategoriesMenu = () => {
   /**
    * A mouse opens and closes it with a short delay, so crossing the menu on the way elsewhere does
    * nothing; touch ignores these, since a tap fires a pointer leave straight after it lands
+   */
