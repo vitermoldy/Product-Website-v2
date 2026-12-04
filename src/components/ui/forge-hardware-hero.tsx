@@ -2855,3 +2855,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   filter: brightness(0.92) saturate(0.9);
 }
 
+/* On the fully lit bench a hovered tool keeps the photo's own light, so it does not darken under the pointer */
