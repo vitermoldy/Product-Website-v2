@@ -1732,3 +1732,4 @@ const ForgeSplash = () => {
 
       {/* Heat that builds with every strike and dies with the hand-off */}
       <m.div
+        aria-hidden
