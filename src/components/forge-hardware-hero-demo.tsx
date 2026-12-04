@@ -17,3 +17,4 @@ const TOOL_SRC = {
   auger: asset('tools/auger.webp'),
   square: asset('tools/square.webp'),
   pencil: asset('tools/pencil.webp'),
+  handsaw: asset('tools/handsaw.webp'),
