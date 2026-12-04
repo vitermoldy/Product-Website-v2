@@ -1589,3 +1589,5 @@ const ForgeSplash = () => {
     // Once the hero has been handed over, the splash never starts again, whatever re-runs this effect
     if (openedRef.current) return
 
+    let cancelled = false
+
