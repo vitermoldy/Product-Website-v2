@@ -786,3 +786,5 @@ const lineReveal = (index: number, go: boolean) => ({
   initial: { y: '108%' },
   animate: { y: go ? '0%' : '108%' },
   transition: { delay: 0.2 + index * 0.12, duration: 0.8, ease: EASE_OUT }
+})
+
