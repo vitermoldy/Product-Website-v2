@@ -199,3 +199,4 @@ export interface ForgeBoardOptions {
 
 export interface ForgeShader {
   /** Page colour behind the light, sRGB 0-1 (must match theme.page) */
+  base: [number, number, number]
