@@ -14,3 +14,4 @@ export default defineConfig({
   preview: { port: 4201 },
   plugins: [react(), tailwindcss()],
   resolve: {
+    alias: { '@': root + 'src' },
