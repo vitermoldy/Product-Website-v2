@@ -1524,3 +1524,4 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
         { opacity: 0, transform: `translate(${spark.x}px, ${spark.y + spark.fall}px)`, offset: 1 }
       ],
       { duration: spark.duration * 1000, delay: at * 1000, fill: 'both' }
+    )
