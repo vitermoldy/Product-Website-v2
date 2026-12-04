@@ -407,3 +407,4 @@ type WorkshopLightProps = {
   lit: boolean
 }
 
+// One triangle that covers the screen, built from the vertex index, so no buffers are needed
