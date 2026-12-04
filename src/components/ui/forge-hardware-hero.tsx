@@ -1699,3 +1699,5 @@ const ForgeSplash = () => {
       setStage('skip')
       open()
       later(0.35, finish)
+    }
+
