@@ -474,3 +474,4 @@ void main() {
   vec2 d = p - origin;
   float along = dot(d, dir);
   float across = dot(d, vec2(-dir.y, dir.x));
+  float width = 0.2 + along * 0.24;
