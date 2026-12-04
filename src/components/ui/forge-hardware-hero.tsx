@@ -481,3 +481,4 @@ void main() {
   float shape = smoothstep(reach, reach * 0.3, abs(across)) * smoothstep(0.0, 0.35, along) * exp(-along * 0.5) * open;
 
   // The window's mullion and transom leave soft shadow bars inside the light
+  float a = across / width;
