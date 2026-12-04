@@ -2708,3 +2708,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   animation: fg-splash-failsafe 0.4s ease 7s forwards;
 }
 
+@keyframes fg-splash-failsafe {
