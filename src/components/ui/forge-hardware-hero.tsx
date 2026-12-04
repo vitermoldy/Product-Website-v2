@@ -356,3 +356,5 @@ type OpeningType = {
   open: () => void
 }
 
+const OpeningContext = createContext< OpeningType >({ opened: true, open: () => {} })
+
