@@ -227,3 +227,4 @@ export interface ForgeProps {
   categories?: Record< CategoryId, ForgeCategory >
   /** The order the Categories dropdown lists them in. Default: none */
   categoryOrder?: CategoryId[]
+  /** The tools lying on the bench, by id. Default: none */
