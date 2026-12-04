@@ -1880,3 +1880,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
                 <span className='text-fg-grey block truncate text-[12.5px]'>{category.blurb}</span>
               </span>
               <ArrowRight
+                aria-hidden
