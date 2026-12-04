@@ -1340,3 +1340,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
   const count = kit.length
   const label = `${count} ${count === 1 ? 'tool' : 'tools'}`
 
+  return (
