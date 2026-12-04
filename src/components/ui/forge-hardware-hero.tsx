@@ -2600,3 +2600,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   content: '';
   position: absolute;
   left: 0;
+  right: 0;
