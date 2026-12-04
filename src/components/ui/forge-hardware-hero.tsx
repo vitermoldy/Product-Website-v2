@@ -2345,3 +2345,4 @@ const HeroSection = () => {
           <div className='flex w-full min-w-0 flex-col gap-3.5 lg:ml-auto lg:max-w-[calc((100svh-var(--fg-nav-space)-262px)*1.5+38px)] 2xl:max-w-[calc((100svh-var(--fg-nav-space)-232px)*1.5+38px)]'>
             <m.div {...reveal(0.35, opened)}>
               <ProjectPicker active={projectId} tool={active} onPick={handlePick} onPeek={setPeek} />
+            </m.div>
