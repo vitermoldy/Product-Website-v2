@@ -1527,3 +1527,4 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
     )
   }, [go, spark, at])
 
+  // Only a real unmount stops it, so a skip leaves the spark to fade with the splash around it
