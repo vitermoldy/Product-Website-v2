@@ -2333,3 +2333,4 @@ const HeroSection = () => {
     <section aria-label='Build your kit' className='fg-hero relative isolate'>
       <WorkshopLight reduceMotion={reduceMotion} finePointer={finePointer} lit={opened} />
       <div className='fg-inset'>
+        <div className='fg-container grid grid-cols-[minmax(0,1fr)] gap-10 pt-[calc(var(--fg-nav-space)+28px)] pb-10 lg:min-h-[100svh] lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1.55fr)] lg:items-center lg:gap-12 lg:pt-[calc(var(--fg-nav-space)+12px)] lg:pb-8 xl:gap-16'>
