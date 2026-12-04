@@ -2035,3 +2035,4 @@ const SearchField = () => {
 
     setQuery('')
     setOpen(false)
+    buttonRef.current?.focus()
