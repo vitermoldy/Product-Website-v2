@@ -1349,3 +1349,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
           {label} in your kit
         </span>
         <p aria-hidden className='text-fg-ink mt-1 flex items-center text-[15px] font-semibold'>
+          {/* The count rolls like a tally counter as tools come and go */}
