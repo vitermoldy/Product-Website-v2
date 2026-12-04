@@ -1823,3 +1823,4 @@ const ForgeSplash = () => {
           className='font-fg-mono text-fg-grey absolute top-[calc(100%+28px)] text-[11px] whitespace-nowrap uppercase'
         >
           {COPY.eyebrow}
+        </m.p>
