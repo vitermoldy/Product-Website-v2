@@ -1048,3 +1048,5 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
     zIndex: active ? 40 : 11 + BY_SIZE.indexOf(id)
   } as CSSProperties
 
+  const lifted = inKit && !reduceMotion
+
