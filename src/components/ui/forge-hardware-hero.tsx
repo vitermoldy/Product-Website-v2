@@ -344,3 +344,4 @@ const useMediaQuery = (query: string) => {
     subscribe,
     () => window.matchMedia(query).matches,
     () => false
+  )
