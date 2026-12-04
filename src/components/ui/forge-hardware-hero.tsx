@@ -1475,3 +1475,4 @@ const GLOW = [
 ]
 
 // Same sparks on every load: a seeded hash instead of Math.random, which would also break hydration
+const rand = (n: number) => {
