@@ -784,3 +784,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 // Each headline line rises out of its own mask, 0.12s after the one above
 const lineReveal = (index: number, go: boolean) => ({
   initial: { y: '108%' },
+  animate: { y: go ? '0%' : '108%' },
