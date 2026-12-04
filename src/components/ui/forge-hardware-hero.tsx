@@ -46,3 +46,4 @@ const ICONS: Record< ForgeIconName, LucideIcon > = {
 
 const resolveIcon = (icon: ForgeIconName | LucideIcon): LucideIcon => (typeof icon === 'string' ? ICONS[icon] : icon)
 
+export interface ForgeCategory {
