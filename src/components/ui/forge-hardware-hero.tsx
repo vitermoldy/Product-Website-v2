@@ -1427,3 +1427,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
         >
           <span className='relative'>Add {label} to cart</span>
           <ArrowRight
+            aria-hidden
