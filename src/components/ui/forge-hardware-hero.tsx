@@ -2255,3 +2255,5 @@ const Navbar = () => {
 
 
 
+const TRUST_ICONS = [BadgeCheck, ShieldCheck, Headphones]
+
