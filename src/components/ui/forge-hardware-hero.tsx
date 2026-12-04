@@ -608,3 +608,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       gl.uniform3fv(at('uLight'), SHADER.light)
       gl.uniform1f(at('uIntensity'), SHADER.intensity)
       gl.uniform1f(at('uDust'), SHADER.dust)
+      gl.uniform1f(at('uGrain'), SHADER.grain)
+
