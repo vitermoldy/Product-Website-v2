@@ -2749,3 +2749,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   animation: fg-ember 0.9s var(--fg-ease);
 }
 
+@keyframes fg-ember {
