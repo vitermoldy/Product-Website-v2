@@ -2112,3 +2112,4 @@ const Navbar = () => {
     observer.observe(header)
     document.fonts.ready.then(measure)
 
+    return () => observer.disconnect()
