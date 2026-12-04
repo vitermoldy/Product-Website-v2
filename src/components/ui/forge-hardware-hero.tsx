@@ -729,3 +729,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       viewObserver.observe(canvas)
       document.addEventListener('visibilitychange', sync)
       window.addEventListener('scroll', markStale, { passive: true })
+      window.addEventListener('pointermove', handlePointer, { passive: true })
+
