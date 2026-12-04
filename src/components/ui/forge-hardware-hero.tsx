@@ -1337,3 +1337,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
   const { TOOLS, toolImage } = useForge()
 
   // Vars
+  const count = kit.length
