@@ -1259,3 +1259,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           <AnimatePresence initial={false}>
             <m.div
               key={project}
+              aria-hidden
