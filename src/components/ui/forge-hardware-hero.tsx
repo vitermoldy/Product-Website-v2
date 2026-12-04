@@ -1592,3 +1592,5 @@ const ForgeSplash = () => {
     let cancelled = false
 
     const open = () => {
+      if (openedRef.current) return
+
