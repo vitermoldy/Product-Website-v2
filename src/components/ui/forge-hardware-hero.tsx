@@ -1755,3 +1755,4 @@ const ForgeSplash = () => {
             className='absolute inset-x-[-6%] bottom-[0.02em] h-px bg-white/15'
           />
 
+          {LETTERS.map((letter, index) => (
