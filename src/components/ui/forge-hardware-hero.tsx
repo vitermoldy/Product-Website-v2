@@ -2868,3 +2868,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.7);
 }
 
+.fg-sweep {
