@@ -1146,3 +1146,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
   const ORDER = [...TOOL_IDS].sort((a, b) => TOOLS[a].box[1] - TOOLS[b].box[1] || TOOLS[a].box[0] - TOOLS[b].box[0])
 
   const BOARD_STYLE = {
+    '--lx': BOARD.lampRest.x,
