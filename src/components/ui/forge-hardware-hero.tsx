@@ -101,3 +101,4 @@ export interface ForgeNav {
 
 export interface ForgeCopy {
   /** Small line above the headline (also under the splash wordmark) */
+  eyebrow: string
