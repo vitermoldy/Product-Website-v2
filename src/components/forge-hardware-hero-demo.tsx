@@ -20,3 +20,4 @@ const TOOL_SRC = {
   handsaw: asset('tools/handsaw.webp'),
   springclamp: asset('tools/springclamp.webp'),
   hammer: asset('tools/hammer.webp'),
+  barclamp: asset('tools/barclamp.webp'),
