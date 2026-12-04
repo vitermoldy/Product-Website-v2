@@ -2925,3 +2925,4 @@ const Forge = ({
   categoryOrder = [],
   tools = {},
   projects = [],
+  defaultProject,
