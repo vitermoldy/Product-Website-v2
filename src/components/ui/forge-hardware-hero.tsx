@@ -1465,3 +1465,5 @@ const splashTimings = (name: string, splash: { firstStrike: number; strikeEvery:
 }
 
 // Metal cooling: white-hot, orange, the brand accent, then the ink of the finished logo
+const COOLING = ['#FFF6DD', '#FFC285', '#FF814D', '#F5F3EF']
+
