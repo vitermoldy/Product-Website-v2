@@ -2179,3 +2179,4 @@ const Navbar = () => {
             <a
               href={NAV.account.href}
               aria-label={NAV.account.label}
+              className='fg-focus text-fg-ink/80 hover:text-fg-ink hidden size-11 place-items-center rounded-[12px] transition-colors sm:grid'
