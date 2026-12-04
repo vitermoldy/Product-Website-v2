@@ -2370,3 +2370,4 @@ const HeroSection = () => {
             </m.div>
           </div>
 
+          <div className='lg:hidden'>
