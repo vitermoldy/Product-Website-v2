@@ -17,3 +17,5 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import type { CSSProperties, FocusEvent, FormEvent, KeyboardEvent as ReactKeyboardEvent, MouseEvent as ReactMouseEvent, PointerEvent as ReactPointerEvent, ReactNode } from 'react'
 import { animate, AnimatePresence, domMax, LazyMotion, m, MotionConfig, useMotionValue, useReducedMotion } from 'motion/react'
 import { ArrowRight, BadgeCheck, Drill, Glasses, Hammer, LayoutGrid, Library, PanelTop, Ruler, Scissors, Wrench, ChevronDown, Eye, Headphones, Menu, MousePointerClick, Search, ShieldCheck, ShoppingCart, User, X, Check, Plus, RotateCcw } from 'lucide-react'
+import type { LucideIcon } from 'lucide-react'
+
