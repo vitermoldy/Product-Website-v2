@@ -365,3 +365,4 @@ const OpeningContext = createContext< OpeningType >({ opened: true, open: () => 
 const OpeningProvider = ({ children }: { children: ReactNode }) => {
   const { SPLASH } = useForge()
 
+  // States
