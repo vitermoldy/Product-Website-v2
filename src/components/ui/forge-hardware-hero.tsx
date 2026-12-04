@@ -2571,3 +2571,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* ---------- Navigation ---------- */
 
 .fg-nav {
+  border-bottom: 1px solid transparent;
