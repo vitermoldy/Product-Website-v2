@@ -1613,3 +1613,4 @@ const ForgeSplash = () => {
 
     // Small screens are marked before the first paint (see index.tsx); the query covers client navigation
     const skipped =
+      (root?.hasAttribute('data-nosplash') ?? false) ||
