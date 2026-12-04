@@ -1100,3 +1100,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
               )}
             >
               {inKit ? <Check className='size-3' strokeWidth={3} /> : <Plus className='size-3' strokeWidth={3} />}
+            </span>
