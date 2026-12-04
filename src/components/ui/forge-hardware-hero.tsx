@@ -1307,3 +1307,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
             >
               <MousePointerClick aria-hidden className='size-3.5' />
               {COPY.hint}
+            </m.p>
