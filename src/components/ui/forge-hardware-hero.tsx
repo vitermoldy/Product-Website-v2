@@ -1050,3 +1050,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
 
   const lifted = inKit && !reduceMotion
 
+  // The kit lifts one tool after another rather than all at once
