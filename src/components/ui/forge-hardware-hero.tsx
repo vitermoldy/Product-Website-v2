@@ -1867,3 +1867,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
 
         return (
           <li key={id}>
+            <a
