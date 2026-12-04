@@ -1591,3 +1591,4 @@ const ForgeSplash = () => {
 
     let cancelled = false
 
+    const open = () => {
