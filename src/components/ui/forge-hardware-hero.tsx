@@ -2342,3 +2342,4 @@ const HeroSection = () => {
           </div>
 
           {/* On wide but short screens the board is sized from the height, so the whole bench always fits one screen */}
+          <div className='flex w-full min-w-0 flex-col gap-3.5 lg:ml-auto lg:max-w-[calc((100svh-var(--fg-nav-space)-262px)*1.5+38px)] 2xl:max-w-[calc((100svh-var(--fg-nav-space)-232px)*1.5+38px)]'>
