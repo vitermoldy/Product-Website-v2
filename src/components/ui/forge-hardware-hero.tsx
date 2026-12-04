@@ -547,3 +547,4 @@ const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
  * Raw WebGL2 rather than three: one full-screen pass needs no scene graph. It pauses off screen and in
  * a hidden tab, draws one still frame under reduced motion, and leaves the CSS beam behind it on failure
  */
+const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) => {
