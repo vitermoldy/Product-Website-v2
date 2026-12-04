@@ -273,3 +273,4 @@ const DEFAULT_SPLASH: ForgeSplash = {
   skipBelow: 1024,
   firstStrike: 0.3,
   strikeEvery: 0.17,
+  hold: 0.5,
