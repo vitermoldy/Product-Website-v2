@@ -1876,3 +1876,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
                 <Icon aria-hidden className='size-[17px]' strokeWidth={1.75} />
               </span>
               <span className='min-w-0 flex-1'>
+                <span className='text-fg-ink block text-[14px] font-medium'>{category.label}</span>
