@@ -2360,3 +2360,4 @@ const HeroSection = () => {
               />
             </m.div>
             <m.div {...reveal(INTRO.enabled ? INTRO.delay + INTRO.reveal * 0.6 : 0.7, opened)}>
+              <KitDock
