@@ -594,3 +594,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         return () => {}
       }
 
+      gl.useProgram(program)
