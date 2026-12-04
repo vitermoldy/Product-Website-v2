@@ -1897,3 +1897,5 @@ const CategoriesMenu = () => {
 
   // Refs
   const rootRef = useRef< HTMLLIElement >(null)
+  const timer = useRef(0)
+
