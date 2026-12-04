@@ -2664,3 +2664,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   display: inline-block;
   transition:
     translate 0.7s cubic-bezier(0.34, 1.56, 0.64, 1),
+    scale 0.7s cubic-bezier(0.34, 1.56, 0.64, 1),
