@@ -1045,3 +1045,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
      * Smaller tools stack above larger ones, so a tool lying inside a bigger one's box still takes the
      * click; the pointed-at tool sits above all of them, so its label is never drawn under a neighbour
      */
+    zIndex: active ? 40 : 11 + BY_SIZE.indexOf(id)
