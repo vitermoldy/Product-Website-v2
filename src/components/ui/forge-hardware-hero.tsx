@@ -1577,3 +1577,4 @@ const ForgeSplash = () => {
   // The hero opens underneath the moment the wordmark starts its flight
   const { open: openHero } = useOpening()
 
+  // Vars
