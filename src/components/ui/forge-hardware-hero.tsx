@@ -1715,3 +1715,4 @@ const ForgeSplash = () => {
   if (stage === 'done') return null
 
   return (
+    <div
