@@ -2109,3 +2109,4 @@ const Navbar = () => {
     const measure = () => root.style.setProperty('--fg-nav-space', `${header.getBoundingClientRect().height}px`)
     const observer = new ResizeObserver(measure)
 
+    observer.observe(header)
