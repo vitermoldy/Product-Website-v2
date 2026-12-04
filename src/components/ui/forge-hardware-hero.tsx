@@ -475,3 +475,4 @@ void main() {
   float along = dot(d, dir);
   float across = dot(d, vec2(-dir.y, dir.x));
   float width = 0.2 + along * 0.24;
+  // On load the shutters open: the beam starts as a sliver and widens to full, brightening as it goes
