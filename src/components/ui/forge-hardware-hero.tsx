@@ -2097,3 +2097,5 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false)
 
   // Refs
+  const headerRef = useRef< HTMLElement >(null)
+
