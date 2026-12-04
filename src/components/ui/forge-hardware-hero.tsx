@@ -1030,3 +1030,5 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
   // Vars
   const tool = TOOLS[id]
   const [left, top, width, height] = tool.box
+  const labelBelow = top < 14
+
