@@ -950,3 +950,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
           return (
             <button
               key={project.id}
+              ref={node => {
