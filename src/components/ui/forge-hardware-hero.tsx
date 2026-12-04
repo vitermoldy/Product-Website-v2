@@ -2966,3 +2966,5 @@ const Forge = ({
    * the hero straight away instead of a dark screen waiting for the app's JavaScript
    */
   const noSplashScript = `
+  try{var r=document.currentScript.parentElement;if(matchMedia('(max-width: ${resolvedSplash.skipBelow - 0.02}px), (prefers-reduced-motion: reduce)').matches)r.setAttribute('data-nosplash','')}catch(e){}`
+
