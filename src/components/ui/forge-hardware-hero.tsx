@@ -2962,3 +2962,4 @@ const Forge = ({
     .join('')}}`
 
   /**
+   * Runs before the first paint where scripts execute: small screens and reduced-motion visitors skip the splash, so they see
