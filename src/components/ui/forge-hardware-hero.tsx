@@ -1404,3 +1404,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
                 </span>
               </button>
             </m.li>
+          ))}
