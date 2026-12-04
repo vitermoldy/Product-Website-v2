@@ -2144,3 +2144,5 @@ const Navbar = () => {
       window.removeEventListener('keydown', handleKey)
       desktop.removeEventListener('change', handleResize)
     }
+  }, [menuOpen])
+
