@@ -1024,3 +1024,4 @@ const LIFT_SPRING = { type: 'spring', stiffness: 260, damping: 24, mass: 0.7 } a
 const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onActive }: BoardToolProps) => {
   const { CATEGORIES, TOOLS, TOOL_IDS, toolImage, BOARD } = useForge()
 
+  // Largest tool first: a tool's place in this list is how far up the stack it sits
