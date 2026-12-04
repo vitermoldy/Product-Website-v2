@@ -2137,3 +2137,4 @@ const Navbar = () => {
       if (desktop.matches) setMenuOpen(false)
     }
 
+    window.addEventListener('keydown', handleKey)
