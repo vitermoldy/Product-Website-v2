@@ -1966,3 +1966,4 @@ const CategoriesMenu = () => {
       <button
         type='button'
         aria-expanded={open}
+        aria-controls={open ? 'fg-categories' : undefined}
