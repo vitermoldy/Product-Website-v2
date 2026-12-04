@@ -2939,3 +2939,4 @@ const Forge = ({
   const resolvedTheme: ForgeTheme = { ...DEFAULT_THEME, ...theme }
 
   const value: ForgeContextValue = {
+    BRAND: brand,
