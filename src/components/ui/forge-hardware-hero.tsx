@@ -1640,3 +1640,4 @@ const ForgeSplash = () => {
       setStage('handoff')
       open()
 
+      try {
