@@ -582,3 +582,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       const vertex = compile(gl, gl.VERTEX_SHADER, VERTEX)
       const fragment = compile(gl, gl.FRAGMENT_SHADER, FRAGMENT)
       const program = gl.createProgram()
+      const vao = gl.createVertexArray()
+
