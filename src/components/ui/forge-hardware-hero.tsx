@@ -1652,3 +1652,4 @@ const ForgeSplash = () => {
         return
       }
 
+      const from = word.getBoundingClientRect()
