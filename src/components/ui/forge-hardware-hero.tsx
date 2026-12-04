@@ -137,3 +137,4 @@ export interface ForgeTheme {
   /** Headline and primary text */
   ink: string
   /** Supporting text */
+  grey: string
