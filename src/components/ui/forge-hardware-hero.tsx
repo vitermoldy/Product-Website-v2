@@ -967,3 +967,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               {isActive && (
                 <m.span
                   layoutId='fg-picker-pill'
+                  transition={{ type: 'spring', stiffness: 380, damping: 32 }}
