@@ -1763,3 +1763,4 @@ const ForgeSplash = () => {
                   go
                     ? {
                         opacity: 1,
+                        y: ['-0.32em', '0em', '0em'],
