@@ -1309,3 +1309,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
               {COPY.hint}
             </m.p>
           )}
+        </AnimatePresence>
