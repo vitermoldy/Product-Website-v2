@@ -827,3 +827,5 @@ type HeroCopyProps = {
 }
 
 const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
+  const { COPY } = useForge()
+
