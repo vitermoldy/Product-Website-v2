@@ -632,3 +632,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         }
 
         gl.uniform2f(uRes, width, height)
+      }
+
