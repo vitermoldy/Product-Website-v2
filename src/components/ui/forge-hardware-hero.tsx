@@ -794,3 +794,4 @@ const fadeUp = (delay: number, go: boolean) => ({
   transition: { delay, duration: 0.6, ease: EASE_OUT }
 })
 
+/**
