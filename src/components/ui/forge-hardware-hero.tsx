@@ -1386,3 +1386,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
               <button
                 type='button'
                 onClick={() => onRemove(id)}
+                aria-label={`Remove ${TOOLS[id].name} from your kit`}
