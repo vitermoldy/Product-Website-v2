@@ -2217,3 +2217,4 @@ const Navbar = () => {
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.32, ease: EASE_OUT }}
             className='fg-inset overflow-hidden lg:hidden'
+          >
