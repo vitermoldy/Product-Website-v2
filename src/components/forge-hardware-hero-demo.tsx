@@ -88,3 +88,4 @@ export default function ForgeHardwareHeroDemo() {
         trust: ['Trusted brands', 'Secure checkout', 'Expert support']
       }}
       categories={categories}
+      categoryOrder={['power', 'hand', 'measuring', 'clamps', 'safety']}
