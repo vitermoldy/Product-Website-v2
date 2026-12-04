@@ -1229,3 +1229,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           animate={
             opened || !INTRO.enabled
               ? { opacity: 1, scale: 1, filter: 'blur(0px)' }
+              : { opacity: 0.01, scale: INTRO.scale, filter: `blur(${INTRO.blur}px)` }
