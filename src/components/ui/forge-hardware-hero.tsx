@@ -1746,3 +1746,4 @@ const ForgeSplash = () => {
         className='relative flex flex-col items-center'
       >
         <div ref={wordRef} className='fg-logo fg-splash-word text-fg-ink relative flex origin-top-left leading-none'>
+          {/* The anvil: a faint line the letters are struck against */}
