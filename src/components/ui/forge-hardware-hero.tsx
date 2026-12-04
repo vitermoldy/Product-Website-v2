@@ -960,3 +960,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               onClick={() => onPick(project.id)}
               onPointerEnter={event => handlePointerEnter(event, project.id)}
               className={cn(
+                'fg-focus relative flex h-11 flex-1 shrink-0 cursor-pointer items-center justify-center gap-2 rounded-[10px] px-3.5 text-[13px] font-medium whitespace-nowrap transition-colors duration-300',
