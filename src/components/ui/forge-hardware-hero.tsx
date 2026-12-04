@@ -225,3 +225,4 @@ export interface ForgeProps {
   copy?: ForgeCopy
   /** Categories by id, listed in the Categories dropdown in categoryOrder. Default: none */
   categories?: Record< CategoryId, ForgeCategory >
+  /** The order the Categories dropdown lists them in. Default: none */
