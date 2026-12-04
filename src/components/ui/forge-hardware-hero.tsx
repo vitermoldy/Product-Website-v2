@@ -2292,3 +2292,5 @@ const HeroSection = () => {
   const [active, setActive] = useState< ToolId | null >(null)
   const [peek, setPeek] = useState< ProjectId | null >(null)
 
+  // Hooks
+
