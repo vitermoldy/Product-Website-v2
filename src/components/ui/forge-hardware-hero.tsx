@@ -2719,3 +2719,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   font-size: clamp(76px, 13vw, 190px);
 }
 
+.fg-splash-heat {
