@@ -1215,3 +1215,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         data-bright={bright || undefined}
         className='fg-board relative isolate aspect-[1600/1066] w-full overflow-hidden rounded-[14px]'
       >
+        {/**
