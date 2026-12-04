@@ -1210,3 +1210,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
       <div
         ref={boardRef}
         onPointerMove={handlePointerMove}
+        onPointerLeave={handlePointerLeave}
