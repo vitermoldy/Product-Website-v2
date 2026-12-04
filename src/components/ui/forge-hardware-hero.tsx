@@ -2304,3 +2304,5 @@ const HeroSection = () => {
   // Vars
   const project = PROJECTS.find(item => item.id === projectId) ?? PROJECTS[0]
   const customised = kit.length !== project.tools.length || kit.some(id => !project.tools.includes(id))
+  const preview = peek ? (PROJECTS.find(item => item.id === peek) ?? null) : null
+
