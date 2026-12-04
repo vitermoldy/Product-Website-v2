@@ -477,3 +477,4 @@ void main() {
   float width = 0.2 + along * 0.24;
   // On load the shutters open: the beam starts as a sliver and widens to full, brightening as it goes
   float open = smoothstep(0.0, 1.0, uReveal);
+  float reach = width * mix(0.04, 1.0, open);
