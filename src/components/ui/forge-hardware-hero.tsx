@@ -311,3 +311,5 @@ interface ForgeContextValue {
   SPLASH: ForgeSplash
   SHADER: ForgeShader
   REDUCED: boolean | undefined
+}
+
