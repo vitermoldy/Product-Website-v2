@@ -1911,3 +1911,5 @@ const CategoriesMenu = () => {
 
     const handlePress = (event: PointerEvent) => {
       if (!rootRef.current?.contains(event.target as Node)) setOpen(false)
+    }
+
