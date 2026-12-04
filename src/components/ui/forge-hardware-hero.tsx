@@ -116,3 +116,4 @@ export interface ForgeCopy {
   trust: string[]
 }
 
+export interface ForgeBoardImage {
