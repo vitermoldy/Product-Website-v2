@@ -487,3 +487,5 @@ void main() {
 
   // Haze, shafts and dust only exist inside the light, so pixels outside it skip that work entirely
   float beam = 0.0;
+  float dust = 0.0;
+
