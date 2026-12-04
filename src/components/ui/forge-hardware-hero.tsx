@@ -2230,3 +2230,4 @@ const Navbar = () => {
                         className='fg-focus text-fg-ink flex min-h-12 items-center rounded-md text-[17px] font-medium'
                       >
                         {link.label}
+                      </a>
