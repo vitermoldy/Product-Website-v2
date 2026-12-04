@@ -2862,3 +2862,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 
 .fg-tag {
   background: rgba(20, 19, 18, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.12);
