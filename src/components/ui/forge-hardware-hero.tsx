@@ -1334,3 +1334,5 @@ type KitDockProps = {
  * counting along. No prices, because the block has none it could vouch for
  */
 const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockProps) => {
+  const { TOOLS, toolImage } = useForge()
+
