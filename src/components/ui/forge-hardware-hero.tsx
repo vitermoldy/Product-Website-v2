@@ -111,3 +111,4 @@ export interface ForgeCopy {
   /** Label above the project tabs */
   picker: string
   /** Hint shown over the bench photo */
+  hint: string
