@@ -1581,3 +1581,4 @@ const ForgeSplash = () => {
   const { LETTERS, strikeAt, impactAt, DOT_AT, DOT_IMPACT, HANDOFF_AT } = splashTimings(BRAND.name, SPLASH)
   const go = stage === 'forge' || stage === 'handoff'
 
+  useEffect(() => {
