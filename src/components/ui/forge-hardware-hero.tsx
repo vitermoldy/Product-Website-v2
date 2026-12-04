@@ -489,3 +489,4 @@ void main() {
   float beam = 0.0;
   float dust = 0.0;
 
+  if (shape > 0.001) {
