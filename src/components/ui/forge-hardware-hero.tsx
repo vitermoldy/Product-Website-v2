@@ -1391,3 +1391,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
                 className="fg-focus group relative grid size-9 cursor-pointer place-items-center rounded-[10px] bg-white/[0.06] transition-colors after:absolute after:-inset-1 after:content-[''] hover:bg-white/[0.12]"
               >
                 <img
+                  src={toolImage(id)}
