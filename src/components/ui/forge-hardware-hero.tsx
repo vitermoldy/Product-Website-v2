@@ -1800,3 +1800,4 @@ const ForgeSplash = () => {
           <span className='relative inline-block'>
             <m.span
               initial={{ opacity: 0 }}
+              animate={go ? { opacity: 1, y: ['-1.6em', '0em', '-0.06em', '0em'] } : { opacity: 0 }}
