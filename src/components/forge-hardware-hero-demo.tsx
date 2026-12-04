@@ -78,3 +78,4 @@ export default function ForgeHardwareHeroDemo() {
         cart: { label: 'Cart', href: '#cart' },
         frostAfter: 12
       }}
+      copy={{
