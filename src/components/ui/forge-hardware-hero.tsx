@@ -1455,3 +1455,4 @@ const DOT_DROP = 0.48
 
 const splashTimings = (name: string, splash: { firstStrike: number; strikeEvery: number; hold: number }) => {
   const LETTERS = name.split('')
+  const strikeAt = (index: number) => splash.firstStrike + index * splash.strikeEvery
