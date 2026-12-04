@@ -309,3 +309,4 @@ interface ForgeContextValue {
   BOARD: ForgeBoardOptions
   INTRO: ForgeIntro
   SPLASH: ForgeSplash
+  SHADER: ForgeShader
