@@ -1799,3 +1799,4 @@ const ForgeSplash = () => {
           {/* The full stop falls last, molten, and stays lit as the brand's ember */}
           <span className='relative inline-block'>
             <m.span
+              initial={{ opacity: 0 }}
