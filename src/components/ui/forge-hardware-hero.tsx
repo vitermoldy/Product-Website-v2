@@ -2958,3 +2958,4 @@ const Forge = ({
   }
 
   const themeCss = `.fg-root{${Object.entries(resolvedTheme)
+    .map(([role, color]) => `--fg-${role}:${color};`)
