@@ -112,3 +112,4 @@ export interface ForgeCopy {
   picker: string
   /** Hint shown over the bench photo */
   hint: string
+  /** Trust row items (rendered with a check, shield and headset icon in turn) */
