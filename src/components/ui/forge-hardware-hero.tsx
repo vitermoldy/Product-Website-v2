@@ -874,3 +874,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
             className='relative size-[18px] transition-transform duration-300 ease-(--fg-ease) group-hover:translate-x-[5px]'
           />
         </a>
+        <a
