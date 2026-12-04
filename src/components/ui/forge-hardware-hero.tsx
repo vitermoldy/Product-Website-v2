@@ -1902,3 +1902,4 @@ const CategoriesMenu = () => {
   useEffect(() => {
     if (!open) return
 
+    const handleKey = (event: KeyboardEvent) => {
