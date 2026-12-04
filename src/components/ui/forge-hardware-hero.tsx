@@ -2952,3 +2952,4 @@ const Forge = ({
     ASSETS: { board: boardImage },
     BOARD: { ...DEFAULT_BOARD, ...boardOptions, lampRest: { ...DEFAULT_BOARD.lampRest, ...boardOptions?.lampRest } },
     INTRO: { ...DEFAULT_INTRO, ...intro },
+    SPLASH: resolvedSplash,
