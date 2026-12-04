@@ -520,3 +520,4 @@ void main() {
   vec3 col = uBase + uLight * (beam * uIntensity + dust * uDust * 0.5 + glow * 0.05);
 
   // Corners fall off, and grain breaks up banding in the near-black
+  col *= mix(0.72, 1.0, smoothstep(1.25, 0.35, length((uv - 0.5) * vec2(1.2, 1.0))));
