@@ -958,3 +958,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               aria-checked={isActive}
               tabIndex={isActive ? 0 : -1}
               onClick={() => onPick(project.id)}
+              onPointerEnter={event => handlePointerEnter(event, project.id)}
