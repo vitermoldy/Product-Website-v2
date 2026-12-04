@@ -1816,3 +1816,4 @@ const ForgeSplash = () => {
         <m.p
           initial={{ opacity: 0, letterSpacing: '0.5em' }}
           animate={{
+            opacity: stage === 'forge' ? 1 : 0,
