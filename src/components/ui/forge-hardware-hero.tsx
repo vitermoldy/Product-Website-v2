@@ -2578,3 +2578,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 /* backdrop-filter does not transition, so the colour and border fade while the blur simply switches */
+.fg-nav[data-scrolled='true'] {
