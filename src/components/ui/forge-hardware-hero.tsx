@@ -122,3 +122,4 @@ export interface ForgeBoardImage {
   /** Small bench photo URL (960px wide) */
   small: string
   /** Intrinsic width of the large photo in px, used for its aspect ratio */
+  width: number
