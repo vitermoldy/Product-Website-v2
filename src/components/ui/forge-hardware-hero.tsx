@@ -133,3 +133,4 @@ export interface ForgeTheme {
   /** Page and hero background */
   page: string
   /** Raised surfaces: the kit dock, tool labels, the board frame */
+  card: string
