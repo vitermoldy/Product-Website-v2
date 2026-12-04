@@ -850,3 +850,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
               <RollingLine text={line} delay={index * 0.09} />
             </m.span>
           </span>
+        ))}
