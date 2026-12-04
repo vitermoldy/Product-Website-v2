@@ -2070,3 +2070,4 @@ const SearchField = () => {
           value={query}
           tabIndex={open ? 0 : -1}
           aria-hidden={!open}
+          aria-label='Search products'
