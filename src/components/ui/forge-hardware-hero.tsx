@@ -298,3 +298,4 @@ interface ForgeContextValue {
   BRAND: { name: string; href: string }
   NAV: ForgeNav
   COPY: ForgeCopy
+  CATEGORIES: Record< CategoryId, ResolvedCategory >
