@@ -2307,3 +2307,5 @@ const HeroSection = () => {
   const preview = peek ? (PROJECTS.find(item => item.id === peek) ?? null) : null
 
   const handlePick = (id: ProjectId) => {
+    const next = PROJECTS.find(item => item.id === id)
+
