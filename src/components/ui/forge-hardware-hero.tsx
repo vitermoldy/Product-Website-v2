@@ -1664,3 +1664,4 @@ const ForgeSplash = () => {
 
     // A hammer blow jolts the whole frame by a couple of pixels
     const jolt = (strength: number) => {
+      animate(shakeX, [0, -strength, strength * 0.6, 0], { duration: 0.16 })
