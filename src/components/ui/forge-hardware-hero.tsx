@@ -2987,3 +2987,4 @@ const Forge = ({
             {resolvedSplash.enabled && <ForgeSplash />}
           </OpeningProvider>
         </div>
+      </MotionProvider>
