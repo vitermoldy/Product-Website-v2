@@ -1753,3 +1753,5 @@ const ForgeSplash = () => {
             animate={{ opacity: stage === 'forge' ? 1 : 0, scaleX: 1 }}
             transition={{ duration: 0.6, ease: 'easeOut' }}
             className='absolute inset-x-[-6%] bottom-[0.02em] h-px bg-white/15'
+          />
+
