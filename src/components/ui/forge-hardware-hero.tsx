@@ -2058,3 +2058,4 @@ const SearchField = () => {
         <button
           ref={buttonRef}
           type='submit'
+          aria-label={open ? 'Search' : 'Open search'}
