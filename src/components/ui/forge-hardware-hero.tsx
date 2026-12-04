@@ -1180,3 +1180,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
   const handlePointerMove = (event: ReactPointerEvent< HTMLDivElement >) => {
     if (!finePointer || reduceMotion) return
 
+    const rect = event.currentTarget.getBoundingClientRect()
+
