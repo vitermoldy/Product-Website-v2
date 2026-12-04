@@ -161,3 +161,4 @@ export interface ForgeSplash {
   strikeEvery: number
   /** Pause on the finished wordmark before it flies to the nav, in seconds */
   hold: number
+  /** Length of the wordmark's flight to the nav, in seconds */
