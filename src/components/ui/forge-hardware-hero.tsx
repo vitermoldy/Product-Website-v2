@@ -1742,3 +1742,4 @@ const ForgeSplash = () => {
       <m.div
         style={{ x: shakeX }}
         animate={{ opacity: stage === 'skip' ? 0 : 1 }}
+        transition={{ duration: 0.2 }}
