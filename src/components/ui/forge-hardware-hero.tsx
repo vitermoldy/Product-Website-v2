@@ -2660,3 +2660,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 /* Headline letters: a hover drives the letter down like a nail and it springs back slowly */
+.fg-letter {
