@@ -2429,3 +2429,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     padding-top: calc(var(--fg-nav-space) + 28px);
   }
   .font-fg-mono {
+    font-family: 'Geist Mono', ui-monospace, 'SFMono-Regular', monospace;
