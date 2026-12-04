@@ -507,3 +507,4 @@ void main() {
     float h = hash(id + fl * 13.1);
     vec2 offset = vec2(hash(id + 3.1), hash(id + 7.7)) - 0.5;
     float r = length(f - offset * 0.7);
+    float twinkle = 0.55 + 0.45 * sin(t * (0.8 + h * 2.0) + h * 30.0);
