@@ -2100,3 +2100,4 @@ const Navbar = () => {
   const headerRef = useRef< HTMLElement >(null)
 
   // The hero tucks under the bar by exactly its height, so the real height is written where the hero reads it
+  useEffect(() => {
