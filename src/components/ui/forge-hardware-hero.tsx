@@ -534,3 +534,4 @@ const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
   gl.shaderSource(shader, source)
   gl.compileShader(shader)
 
+  if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
