@@ -418,3 +418,4 @@ void main() {
  * Window light in a dark workshop. Coordinates are scaled by the shorter side, so the beam keeps its
  * shape on a wide desktop and a tall phone alike; the beam always enters from above the top-left
  */
+const FRAGMENT = `#version 300 es
