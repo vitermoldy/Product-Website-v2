@@ -2509,3 +2509,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     color: var(--fg-ink);
   }
   @media (width >= 64rem) {
+    .lg\\:max-w-\\[calc\\(\\(100svh-var\\(--fg-nav-space\\)-262px\\)\\*1\\.5\\+38px\\)\\] {
