@@ -498,3 +498,4 @@ void main() {
   // Dust motes, seen only where the light catches them
   for (int l = 0; l < 2; l++) {
     float fl = float(l);
+    float scale = 22.0 + fl * 16.0;
