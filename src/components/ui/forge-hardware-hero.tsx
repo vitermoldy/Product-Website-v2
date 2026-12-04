@@ -1517,3 +1517,4 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
     const easing = 'ease-out'
 
     animationRef.current = node.animate(
+      [
