@@ -1895,3 +1895,4 @@ const CategoriesMenu = () => {
   // States
   const [open, setOpen] = useState(false)
 
+  // Refs
