@@ -372,3 +372,4 @@ const OpeningProvider = ({ children }: { children: ReactNode }) => {
   const open = useCallback(() => setOpened(true), [])
   const value = useMemo(() => ({ opened, open }), [opened, open])
 
+  return <OpeningContext.Provider value={value}>{children}</OpeningContext.Provider>
