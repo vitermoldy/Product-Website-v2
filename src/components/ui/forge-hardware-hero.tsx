@@ -260,3 +260,4 @@ const DEFAULT_THEME: ForgeTheme = {
   page: '#141414',
   card: '#1D1C1B',
   ink: '#F5F3EF',
+  grey: '#AAA7A3',
