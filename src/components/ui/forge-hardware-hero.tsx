@@ -1159,3 +1159,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
   // Vars
 
   // Under All tools the photo stays in full light until something is picked; then it dims like any job
+  const bright = (preview ? preview.id : project) === 'all' && kit.length === 0
+
