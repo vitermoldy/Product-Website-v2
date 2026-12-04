@@ -773,3 +773,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       <div className='fg-light-fallback absolute inset-0' />
       <canvas ref={canvasRef} className='fg-light-canvas absolute inset-0 size-full' />
     </div>
+  )
