@@ -2845,3 +2845,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-lifted {
   filter: drop-shadow(
       calc((var(--tx) - var(--lx)) * var(--fg-reach)) calc((var(--ty) - var(--ly)) * var(--fg-reach) + 6px) 10px
+        rgba(0, 0, 0, 0.78)
