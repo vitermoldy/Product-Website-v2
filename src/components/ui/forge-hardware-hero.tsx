@@ -237,3 +237,4 @@ export interface ForgeProps {
   boardImage?: ForgeBoardImage
   /** Colour roles; any subset overrides the original palette */
   theme?: Partial< ForgeTheme >
+  /** Splash dials; any subset overrides the originals */
