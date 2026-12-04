@@ -12,3 +12,4 @@ const asset = (file: string) => `${import.meta.env.BASE_URL}forge/${file}`
 const BOARD_SRC = asset('bench.webp')
 
 const TOOL_SRC = {
+  drill: asset('tools/drill.webp'),
