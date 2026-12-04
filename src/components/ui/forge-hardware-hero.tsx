@@ -2825,3 +2825,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     circle at calc(var(--lx) * 1%) calc(var(--ly) * 1%),
     rgba(255, 226, 190, 0.22) 0%,
     rgba(255, 226, 190, 0.08) 22%,
+    transparent 48%
