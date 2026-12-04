@@ -185,3 +185,4 @@ export interface ForgeIntro {
 }
 
 export interface ForgeBoardOptions {
+  /** How dark the tools you do not need go, 0 = untouched, 1 = black */
