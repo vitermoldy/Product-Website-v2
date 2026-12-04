@@ -508,3 +508,4 @@ void main() {
     vec2 offset = vec2(hash(id + 3.1), hash(id + 7.7)) - 0.5;
     float r = length(f - offset * 0.7);
     float twinkle = 0.55 + 0.45 * sin(t * (0.8 + h * 2.0) + h * 30.0);
+    dust += step(0.86, h) * smoothstep(mix(0.05, 0.12, h), 0.0, r) * twinkle * (1.0 - fl * 0.35);
