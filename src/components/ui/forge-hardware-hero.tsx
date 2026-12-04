@@ -197,3 +197,4 @@ export interface ForgeBoardOptions {
   lampRest: { x: number; y: number }
 }
 
+export interface ForgeShader {
