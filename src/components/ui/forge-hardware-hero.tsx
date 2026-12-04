@@ -1196,3 +1196,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         {RULER_MARKS.map(mark => (
           <span key={mark} className='absolute -translate-x-1/2' style={{ left: `${mark}%` }}>
             {mark / 10}
+          </span>
