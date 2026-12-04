@@ -281,3 +281,5 @@ const DEFAULT_SPLASH: ForgeSplash = {
 
 const DEFAULT_INTRO: ForgeIntro = { enabled: true, delay: 0.05, reveal: 1.4, scale: 1.08, blur: 14, beam: 1.8 }
 
+const DEFAULT_BOARD: ForgeBoardOptions = { dim: 0.8, lift: 6, liftScale: 1.018, shadowReach: 30, lampRest: { x: 22, y: 12 } }
+
