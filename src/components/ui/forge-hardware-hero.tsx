@@ -2629,3 +2629,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   line-height: 0.95;
   letter-spacing: -0.048em;
   white-space: nowrap;
+}
+
