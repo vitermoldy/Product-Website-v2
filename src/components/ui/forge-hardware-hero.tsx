@@ -62,3 +62,4 @@ export interface ForgeTool {
   name: string
   /** Id of the category the tool belongs to */
   category: CategoryId
+  /** Link target */
