@@ -537,3 +537,4 @@ const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
   if (!gl.getShaderParameter(shader, gl.COMPILE_STATUS)) {
     gl.deleteShader(shader)
 
+    return null
