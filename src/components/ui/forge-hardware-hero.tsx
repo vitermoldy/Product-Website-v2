@@ -1252,3 +1252,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           transition={{ duration: 0.5, ease: EASE_OUT }}
           className='absolute inset-0 bg-[#0b0a09]'
         />
+        <div aria-hidden className='fg-lamp pointer-events-none absolute inset-0' />
+
