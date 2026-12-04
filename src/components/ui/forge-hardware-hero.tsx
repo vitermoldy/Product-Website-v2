@@ -2954,3 +2954,4 @@ const Forge = ({
     INTRO: { ...DEFAULT_INTRO, ...intro },
     SPLASH: resolvedSplash,
     SHADER: { ...DEFAULT_SHADER, ...shader },
+    REDUCED: reducedMotion
