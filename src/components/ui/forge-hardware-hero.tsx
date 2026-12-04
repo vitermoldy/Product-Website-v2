@@ -386,3 +386,5 @@ const useOpening = () => useContext(OpeningContext)
  */
 const MotionProvider = ({ children }: { children: ReactNode }) => {
   const { REDUCED } = useForge()
+  const reduced = REDUCED === true
+
