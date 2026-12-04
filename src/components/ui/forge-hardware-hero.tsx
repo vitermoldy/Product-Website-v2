@@ -2900,3 +2900,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .fg-sheen::after {
