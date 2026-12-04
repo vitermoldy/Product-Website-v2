@@ -463,3 +463,4 @@ void main() {
   vec2 uv = frag / uRes;
   float unit = min(uRes.x, uRes.y);
   vec2 p = frag / unit;
+  vec2 size = uRes / unit;
