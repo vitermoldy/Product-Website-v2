@@ -1965,3 +1965,4 @@ const CategoriesMenu = () => {
     >
       <button
         type='button'
+        aria-expanded={open}
