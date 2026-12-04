@@ -1917,3 +1917,4 @@ const CategoriesMenu = () => {
     document.addEventListener('pointerdown', handlePress)
 
     return () => {
+      window.removeEventListener('keydown', handleKey)
