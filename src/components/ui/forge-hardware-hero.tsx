@@ -2382,3 +2382,4 @@ const HeroSection = () => {
 
 // The visitor's reduced-motion setting, unless the reducedMotion prop forces it
 const useReducedPreference = () => {
+  const { REDUCED } = useForge()
