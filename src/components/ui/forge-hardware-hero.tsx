@@ -2080,3 +2080,4 @@ const SearchField = () => {
             open ? 'w-[112px] sm:w-[200px] xl:w-[230px]' : 'w-0'
           )}
         />
+      </m.div>
