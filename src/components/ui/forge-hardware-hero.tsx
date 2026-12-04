@@ -1288,3 +1288,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -4 }}
               transition={{ duration: 0.2, ease: EASE_OUT }}
+              className='font-fg-mono bg-fg-ink text-fg-page pointer-events-none absolute top-3 right-3 z-30 flex items-center gap-2 rounded-full px-3 py-1.5 text-[10px] tracking-[0.14em] uppercase'
