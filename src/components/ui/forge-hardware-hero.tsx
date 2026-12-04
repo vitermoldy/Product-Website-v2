@@ -2350,3 +2350,4 @@ const HeroSection = () => {
               <KitBoard
                 project={projectId}
                 kit={preview ? preview.tools : kit}
+                preview={preview}
