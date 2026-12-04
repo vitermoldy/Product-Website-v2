@@ -2054,3 +2054,4 @@ const SearchField = () => {
           'focus-within:border-fg-accent flex h-11 items-center overflow-hidden rounded-[12px] border transition-colors duration-300',
           open ? 'border-fg-line bg-[rgba(30,29,28,0.6)]' : 'border-transparent'
         )}
+      >
