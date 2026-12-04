@@ -781,3 +781,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
 
 
+// Each headline line rises out of its own mask, 0.12s after the one above
