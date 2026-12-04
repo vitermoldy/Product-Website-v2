@@ -1625,3 +1625,5 @@ const ForgeSplash = () => {
       return () => timers.forEach(timer => window.clearTimeout(timer))
     }
 
+    root?.setAttribute('data-splash', 'on')
+
