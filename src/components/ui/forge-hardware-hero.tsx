@@ -2992,3 +2992,4 @@ const Forge = ({
   )
 }
 
+export { Forge }
