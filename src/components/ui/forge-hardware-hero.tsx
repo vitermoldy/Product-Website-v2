@@ -39,3 +39,4 @@ const ICONS: Record< ForgeIconName, LucideIcon > = {
   wrench: Wrench,
   glasses: Glasses,
   'layout-grid': LayoutGrid,
+  'panel-top': PanelTop,
