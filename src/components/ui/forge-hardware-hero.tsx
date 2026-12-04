@@ -1847,3 +1847,4 @@ const Logo = () => {
 
   return (
     <a
+      href={BRAND.href}
