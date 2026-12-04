@@ -1656,3 +1656,4 @@ const ForgeSplash = () => {
       const to = logo.getBoundingClientRect()
 
       animate(
+        word,
