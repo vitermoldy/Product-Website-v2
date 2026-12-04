@@ -68,3 +68,4 @@ export default function ForgeHardwareHeroDemo() {
       nav={{
         links: [
           { label: 'Shop', href: '#shop' },
+          { label: 'Categories', href: '#categories', menu: true },
