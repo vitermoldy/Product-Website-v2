@@ -621,3 +621,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       let openedAt: number | null = null
 
       const resize = () => {
+        const scale = Math.min(window.devicePixelRatio, 1.5) * SHADER.resolution
