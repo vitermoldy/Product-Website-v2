@@ -2815,3 +2815,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 .fg-board {
+  background: #2a2119;
