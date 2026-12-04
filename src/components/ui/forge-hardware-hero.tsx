@@ -806,3 +806,4 @@ const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
           <m.span
             key={`${char}-${index}`}
             initial={{ y: '110%' }}
+            animate={{ y: '0%', transition: { delay: delay + index * 0.03, duration: 0.5, ease: EASE_OUT } }}
