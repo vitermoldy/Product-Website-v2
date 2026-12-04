@@ -2203,3 +2203,4 @@ const Navbar = () => {
               className='fg-focus border-fg-line text-fg-ink ml-1 grid size-11 cursor-pointer place-items-center rounded-[12px] border lg:hidden'
             >
               {menuOpen ? <X aria-hidden className='size-5' /> : <Menu aria-hidden className='size-5' />}
+            </button>
