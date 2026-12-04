@@ -249,3 +249,5 @@ export interface ForgeProps {
   reducedMotion?: boolean
   /** Extra classes for the root element */
   className?: string
+}
+
