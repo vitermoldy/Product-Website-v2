@@ -1688,3 +1688,4 @@ const ForgeSplash = () => {
     document.fonts.ready.then(() => !cancelled && start())
     later(0.7, start)
 
+    // Any key or click skips: the splash simply fades, since a half-struck word should not fly anywhere
