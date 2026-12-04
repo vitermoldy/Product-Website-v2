@@ -2432,3 +2432,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     font-family: 'Geist Mono', ui-monospace, 'SFMono-Regular', monospace;
   }
   .font-fg-sans {
+    font-family: 'Archivo', ui-sans-serif, system-ui, sans-serif;
