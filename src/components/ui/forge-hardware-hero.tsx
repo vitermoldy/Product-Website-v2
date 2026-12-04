@@ -2526,3 +2526,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* ---------- Shared alignment ---------- */
 
 .fg-root {
+  --fg-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
