@@ -1653,3 +1653,5 @@ const ForgeSplash = () => {
       }
 
       const from = word.getBoundingClientRect()
+      const to = logo.getBoundingClientRect()
+
