@@ -1,2 +1,4 @@
 # Product-Website-v2
 
+Forge: hero toko perkakas. Dibuka dengan splash wordmark "Forge" yang ditempa, latar cahaya jendela dari WebGL, lalu foto meja kerja berisi perkakas yang tersusun rapi. Pilih proyek ("Hang a shelf", "Glue-up & clamp", "Cut to size", "First tool kit") dan perkakas yang dibutuhkan terangkat dari meja, judul ikut berganti, dan kit di bawahnya menghitung jumlahnya. Klik perkakas mana pun untuk menambah atau mengeluarkannya dari kit.
+
