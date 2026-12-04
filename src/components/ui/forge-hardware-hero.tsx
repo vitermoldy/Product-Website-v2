@@ -1702,3 +1702,5 @@ const ForgeSplash = () => {
     }
 
     skipRef.current = handleSkip
+    window.addEventListener('keydown', handleSkip, { once: true })
+
