@@ -2638,3 +2638,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 /* The mask is padded so descenders and the line's own rise are not clipped */
+.fg-mask {
