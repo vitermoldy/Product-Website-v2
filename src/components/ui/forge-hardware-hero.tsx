@@ -2897,3 +2897,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-search::-webkit-search-cancel-button {
   -webkit-appearance: none;
   appearance: none;
+}
+
