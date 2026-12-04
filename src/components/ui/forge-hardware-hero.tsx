@@ -800,3 +800,4 @@ const fadeUp = (delay: number, go: boolean) => ({
  */
 const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
   return (
+    <AnimatePresence mode='wait' initial={false}>
