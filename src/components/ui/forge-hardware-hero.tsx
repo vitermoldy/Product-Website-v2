@@ -942,3 +942,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
         onPointerLeave={() => onPeek(null)}
         className='fg-picker flex [scrollbar-width:none] gap-1 overflow-x-auto rounded-[14px] p-1'
       >
+        {PROJECTS.map((project, index) => {
