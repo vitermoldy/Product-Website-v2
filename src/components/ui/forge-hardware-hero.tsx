@@ -1348,3 +1348,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
         <span className='sr-only' aria-live='polite'>
           {label} in your kit
         </span>
+        <p aria-hidden className='text-fg-ink mt-1 flex items-center text-[15px] font-semibold'>
