@@ -70,3 +70,4 @@ export interface ForgeTool {
   image: string
 }
 
+export interface ForgeProject {
