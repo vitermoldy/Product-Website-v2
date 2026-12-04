@@ -146,3 +146,5 @@ export interface ForgeTheme {
   onAccent: string
   /** Hairlines and outlines */
   line: string
+}
+
