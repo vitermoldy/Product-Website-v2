@@ -513,3 +513,4 @@ void main() {
   dust *= smoothstep(0.02, 0.35, shape);
   }
 
+  // A faint warm glow follows the pointer, like a work lamp being moved
