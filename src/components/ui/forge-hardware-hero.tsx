@@ -2981,3 +2981,4 @@ const Forge = ({
         >
           <script dangerouslySetInnerHTML={{ __html: noSplashScript }} />
           <OpeningProvider>
+            <Navbar />
