@@ -1863,3 +1863,5 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
     <ul className='grid gap-0.5'>
       {CATEGORY_ORDER.map(id => {
         const category = CATEGORIES[id]
+        const Icon = category.icon
+
