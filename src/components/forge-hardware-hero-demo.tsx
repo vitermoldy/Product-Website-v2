@@ -26,3 +26,4 @@ const TOOL_SRC = {
 }
 
 const categories: NonNullable< ForgeProps['categories'] > = {
+  power: { label: 'Power Tools', icon: 'drill', href: '#power-tools', blurb: 'Drills, drivers, bits and accessories.' },
