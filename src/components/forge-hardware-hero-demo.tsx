@@ -93,3 +93,4 @@ export default function ForgeHardwareHeroDemo() {
       projects={projects}
       defaultProject='all'
       boardImage={{
+        large: BOARD_SRC,
