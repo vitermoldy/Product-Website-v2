@@ -1869,3 +1869,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
           <li key={id}>
             <a
               href={category.href}
+              onClick={onPick}
