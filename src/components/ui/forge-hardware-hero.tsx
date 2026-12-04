@@ -1361,3 +1361,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
                 className='block'
               >
                 {count}
+              </m.span>
