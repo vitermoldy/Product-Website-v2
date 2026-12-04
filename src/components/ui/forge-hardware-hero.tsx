@@ -1539,3 +1539,4 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
     <span
       ref={sparkRef}
       style={{ opacity: 0, width: spark.size, height: spark.size }}
+      className='fg-spark absolute rounded-full'
