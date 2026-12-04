@@ -1739,3 +1739,4 @@ const ForgeSplash = () => {
         className='fg-splash-heat absolute size-[70vmin] rounded-full'
       />
 
+      <m.div
