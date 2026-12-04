@@ -15,3 +15,4 @@ Di layar di bawah 1024 px atau dengan "kurangi gerakan" aktif, splash dilewati d
 
 ## Struktur
 
+- Vite + React 19 + TypeScript + Tailwind CSS 4, struktur shadcn (`components.json`, alias `@/` ke `src/`).
