@@ -955,3 +955,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               }}
               type='button'
               role='radio'
+              aria-checked={isActive}
