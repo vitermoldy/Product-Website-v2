@@ -2110,3 +2110,5 @@ const Navbar = () => {
     const observer = new ResizeObserver(measure)
 
     observer.observe(header)
+    document.fonts.ready.then(measure)
+
