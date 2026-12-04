@@ -156,3 +156,4 @@ export interface ForgeSplash {
   /** Screens narrower than this width in px skip the splash */
   skipBelow: number
   /** Seconds before the first strike */
+  firstStrike: number
