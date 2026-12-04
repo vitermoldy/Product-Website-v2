@@ -248,3 +248,4 @@ export interface ForgeProps {
   /** Forces reduced motion on or off; by default the visitor's prefers-reduced-motion setting is used */
   reducedMotion?: boolean
   /** Extra classes for the root element */
+  className?: string
