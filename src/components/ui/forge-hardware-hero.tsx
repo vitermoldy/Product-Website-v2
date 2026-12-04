@@ -1677,3 +1677,4 @@ const ForgeSplash = () => {
     // Wait for the brand font, so the letters are struck in Archivo rather than swapped in mid-strike
     let started = false
 
+    const start = () => {
