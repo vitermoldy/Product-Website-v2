@@ -2048,3 +2048,4 @@ const SearchField = () => {
     >
       <m.div
         initial={false}
+        animate={{ width: open ? 'auto' : 44 }}
