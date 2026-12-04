@@ -2104,3 +2104,5 @@ const Navbar = () => {
     const header = headerRef.current
     const root = header?.closest< HTMLElement >('.fg-root')
 
+    if (!header || !root) return
+
