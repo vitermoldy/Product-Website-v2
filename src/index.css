@@ -1,3 +1,4 @@
 @import 'tailwindcss';
 
 /* The fonts the prompt's demo embedded as base64: glyph subsets of Archivo (variable, wdth + wght) and Geist Mono.
+   The subsets only cover A–Z, a–z, digits and the punctuation the copy uses. */
