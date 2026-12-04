@@ -751,3 +751,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       event.preventDefault()
       teardown()
       teardown = () => {}
+    }
+
