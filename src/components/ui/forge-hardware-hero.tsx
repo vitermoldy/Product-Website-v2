@@ -2225,3 +2225,4 @@ const Navbar = () => {
                   .map(link => (
                     <li key={link.label}>
                       <a
+                        href={link.href}
