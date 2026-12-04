@@ -2656,3 +2656,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 
 .fg-sheen:hover::after {
   transform: translateX(120%);
+  transition: transform 0.7s var(--fg-ease);
