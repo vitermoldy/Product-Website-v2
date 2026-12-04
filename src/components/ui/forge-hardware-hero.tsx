@@ -2715,3 +2715,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   }
 }
 
+.fg-splash-word {
