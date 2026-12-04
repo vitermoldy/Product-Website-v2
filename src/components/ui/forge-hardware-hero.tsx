@@ -2052,3 +2052,4 @@ const SearchField = () => {
         transition={{ duration: reduceMotion ? 0 : 0.35, ease: EASE_OUT }}
         className={cn(
           'focus-within:border-fg-accent flex h-11 items-center overflow-hidden rounded-[12px] border transition-colors duration-300',
+          open ? 'border-fg-line bg-[rgba(30,29,28,0.6)]' : 'border-transparent'
