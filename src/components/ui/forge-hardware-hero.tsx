@@ -1996,3 +1996,4 @@ const CategoriesMenu = () => {
   )
 }
 
+const SearchField = () => {
