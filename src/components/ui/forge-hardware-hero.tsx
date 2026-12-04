@@ -211,3 +211,4 @@ export interface ForgeShader {
   /** How far the light leans with the cursor, 0 = off */
   cursor: number
   /** Overall animation speed, 1 = as designed */
+  speed: number
