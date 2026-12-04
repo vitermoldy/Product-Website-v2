@@ -977,3 +977,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
                 {usesTool && (
                   <m.span
                     aria-hidden
+                    initial={{ scale: 0 }}
