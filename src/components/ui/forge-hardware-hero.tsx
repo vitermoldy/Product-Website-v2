@@ -832,3 +832,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
   // Vars
   const lastLine = lines.length - 1
 
+  return (
