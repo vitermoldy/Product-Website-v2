@@ -2935,3 +2935,4 @@ const Forge = ({
   reducedMotion,
   className
 }: ForgeProps) => {
+  const resolvedSplash: ForgeSplash = { ...DEFAULT_SPLASH, ...splash }
