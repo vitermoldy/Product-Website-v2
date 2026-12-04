@@ -2079,3 +2079,4 @@ const SearchField = () => {
             'fg-search text-fg-ink placeholder:text-fg-grey/80 h-full bg-transparent pr-3 text-[14px] outline-none',
             open ? 'w-[112px] sm:w-[200px] xl:w-[230px]' : 'w-0'
           )}
+        />
