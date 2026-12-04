@@ -246,3 +246,4 @@ export interface ForgeProps {
   /** WebGL backdrop dials; any subset overrides the originals */
   shader?: Partial< ForgeShader >
   /** Forces reduced motion on or off; by default the visitor's prefers-reduced-motion setting is used */
+  reducedMotion?: boolean
