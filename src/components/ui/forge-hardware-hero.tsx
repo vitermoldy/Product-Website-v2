@@ -2789,3 +2789,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.9);
 }
 
+.fg-ruler-x,
