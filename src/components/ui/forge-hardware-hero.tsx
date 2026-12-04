@@ -670,3 +670,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         gl.uniform1f(uCursor, fine && !still ? SHADER.cursor : 0)
         gl.uniform2f(uMouse, mouse.x, mouse.y)
         gl.drawArrays(gl.TRIANGLES, 0, 3)
+      }
+
