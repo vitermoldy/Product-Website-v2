@@ -1009,3 +1009,4 @@ type BoardToolProps = {
 
   // Position in the kit, so the tools lift one after another rather than all at once
   order: number
+  reduceMotion: boolean
