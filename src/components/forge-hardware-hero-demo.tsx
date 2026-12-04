@@ -35,3 +35,4 @@ const categories: NonNullable< ForgeProps['categories'] > = {
 
 const tools: NonNullable< ForgeProps['tools'] > = {
   drill: { name: 'Cordless Drill', category: 'power', href: '#cordless-drill', box: [69.312, 37.242, 26.937, 41.276], image: TOOL_SRC.drill },
+  bitset: { name: 'Driver Bit Set', category: 'power', href: '#driver-bits', box: [57.438, 52.158, 14.312, 25.235], image: TOOL_SRC.bitset },
