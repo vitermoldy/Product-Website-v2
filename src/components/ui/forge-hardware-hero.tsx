@@ -2385,3 +2385,4 @@ const useReducedPreference = () => {
   const { REDUCED } = useForge()
   const system = useMediaQuery('(prefers-reduced-motion: reduce)')
 
+  return REDUCED ?? system
