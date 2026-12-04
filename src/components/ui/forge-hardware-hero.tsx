@@ -694,3 +694,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
           stop()
         }
 
+        if (!run) draw(performance.now())
