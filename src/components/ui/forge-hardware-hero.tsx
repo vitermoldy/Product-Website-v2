@@ -1423,3 +1423,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
         <button
           type='button'
           disabled={count === 0}
+          className='fg-focus fg-sheen group bg-fg-accent text-fg-on-accent hover:bg-fg-accent-deep relative inline-flex h-11 flex-1 cursor-pointer items-center justify-center gap-2 overflow-hidden rounded-[12px] px-5 text-[14px] font-semibold transition-colors duration-300 disabled:pointer-events-none disabled:opacity-40 sm:flex-none'
