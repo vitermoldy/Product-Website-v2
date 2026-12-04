@@ -2206,3 +2206,5 @@ const Navbar = () => {
             </button>
           </div>
         </nav>
+      </m.div>
+
