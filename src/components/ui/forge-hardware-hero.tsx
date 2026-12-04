@@ -1852,3 +1852,4 @@ const Logo = () => {
     >
       {BRAND.name}
       <span className='fg-ember text-fg-accent inline-block'>.</span>
+    </a>
