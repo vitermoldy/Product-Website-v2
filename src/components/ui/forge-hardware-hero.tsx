@@ -2060,3 +2060,4 @@ const SearchField = () => {
           type='submit'
           aria-label={open ? 'Search' : 'Open search'}
           className='fg-focus text-fg-ink/80 hover:text-fg-ink grid size-11 shrink-0 cursor-pointer place-items-center rounded-[12px] transition-colors'
+        >
