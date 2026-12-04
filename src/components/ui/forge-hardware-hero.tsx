@@ -2618,3 +2618,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* ---------- Hero ---------- */
 
 /* The hero slides up under the transparent bar, so the scene reaches the very top of the screen */
+.fg-hero {
