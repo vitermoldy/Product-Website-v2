@@ -810,3 +810,4 @@ const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
             exit={{ y: '-110%', transition: { delay: index * 0.02, duration: 0.26, ease: [0.55, 0, 1, 0.45] } }}
             className='inline-block'
           >
+            {char === ' ' ? ' ' : <span className='fg-letter'>{char}</span>}
