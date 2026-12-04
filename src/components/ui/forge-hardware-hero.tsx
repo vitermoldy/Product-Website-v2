@@ -2160,3 +2160,4 @@ const Navbar = () => {
           <ul className='absolute left-1/2 hidden -translate-x-1/2 items-center gap-8 lg:flex'>
             {NAV.links.map(link =>
               link.menu ? (
+                <CategoriesMenu key={link.label} />
