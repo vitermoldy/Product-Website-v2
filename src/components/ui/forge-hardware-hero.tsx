@@ -117,3 +117,4 @@ export interface ForgeCopy {
 }
 
 export interface ForgeBoardImage {
+  /** Large bench photo URL (used from 960px up) */
