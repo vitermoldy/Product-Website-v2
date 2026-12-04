@@ -1057,3 +1057,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
   const transition = { opacity: { duration: 0.35, delay, ease: EASE_OUT }, default: { ...LIFT_SPRING, delay } }
 
   return (
+    <button
