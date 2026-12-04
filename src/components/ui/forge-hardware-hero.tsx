@@ -851,3 +851,5 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
             </m.span>
           </span>
         ))}
+      </h1>
+
