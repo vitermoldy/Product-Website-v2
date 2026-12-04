@@ -2397,3 +2397,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 /* The utilities the block's @theme generated (bg-fg-page, text-fg-ink, border-fg-line, font-fg-sans, ...), defined here because the host's Tailwind does not know these tokens */
+@layer utilities {
