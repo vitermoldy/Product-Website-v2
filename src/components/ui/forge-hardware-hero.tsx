@@ -1886,3 +1886,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
             </a>
           </li>
         )
+      })}
