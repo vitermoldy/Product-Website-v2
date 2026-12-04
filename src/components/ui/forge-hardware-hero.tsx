@@ -233,3 +233,4 @@ export interface ForgeProps {
   projects?: ForgeProject[]
   /** Id of the job the hero opens on. Default: the first project */
   defaultProject?: ProjectId
+  /** The bench photo. Omit to render no photo */
