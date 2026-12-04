@@ -2367,3 +2367,4 @@ const HeroSection = () => {
                 onRemove={handleRemove}
                 onReset={handleReset}
               />
+            </m.div>
