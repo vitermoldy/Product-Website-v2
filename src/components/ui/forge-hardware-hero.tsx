@@ -2737,3 +2737,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   background: #ffd9a0;
   box-shadow:
     0 0 6px 1px rgba(255, 170, 90, 0.9),
+    0 0 14px 2px rgba(255, 129, 77, 0.45);
