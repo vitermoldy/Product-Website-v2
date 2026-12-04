@@ -986,3 +986,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
                       isActive ? 'bg-fg-on-accent' : 'bg-fg-accent'
                     )}
                   />
+                )}
