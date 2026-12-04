@@ -2174,3 +2174,4 @@ const Navbar = () => {
             )}
           </ul>
 
+          <div className='ml-auto flex items-center gap-1'>
