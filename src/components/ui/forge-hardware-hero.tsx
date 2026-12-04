@@ -2888,3 +2888,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-panel {
   background: rgba(24, 23, 22, 0.94);
   border: 1px solid var(--fg-line);
+  -webkit-backdrop-filter: blur(16px);
