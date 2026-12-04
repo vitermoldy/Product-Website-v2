@@ -2374,3 +2374,4 @@ const HeroSection = () => {
             <TrustRow />
           </div>
         </div>
+      </div>
