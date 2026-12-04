@@ -1788,3 +1788,4 @@ const ForgeSplash = () => {
               <m.span
                 aria-hidden
                 initial={{ opacity: 0 }}
+                animate={go ? { opacity: [0, 1, 0] } : { opacity: 0 }}
