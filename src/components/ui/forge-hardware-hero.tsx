@@ -1572,3 +1572,5 @@ const ForgeSplash = () => {
   const skipRef = useRef<() => void>(() => {})
 
   // Hooks
+  const reduceMotion = useReducedPreference()
+
