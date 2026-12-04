@@ -560,3 +560,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
   const flagsRef = useRef({ reduceMotion, finePointer, lit })
   const syncRef = useRef<() => void>(() => {})
 
+  useEffect(() => {
