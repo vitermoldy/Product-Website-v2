@@ -28,3 +28,4 @@
 @layer base {
   html,
   body {
+    margin: 0;
