@@ -2270,3 +2270,4 @@ const TrustRow = () => {
             <Icon aria-hidden className='text-fg-accent size-[15px]' strokeWidth={1.75} />
             {item}
           </li>
+        )
