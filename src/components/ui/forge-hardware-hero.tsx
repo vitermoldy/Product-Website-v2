@@ -2066,3 +2066,4 @@ const SearchField = () => {
         <input
           ref={inputRef}
           type='search'
+          name='q'
