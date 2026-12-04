@@ -2933,3 +2933,4 @@ const Forge = ({
   boardOptions,
   shader,
   reducedMotion,
+  className
