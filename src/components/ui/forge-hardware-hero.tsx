@@ -302,3 +302,4 @@ interface ForgeContextValue {
   CATEGORY_ORDER: CategoryId[]
   TOOLS: Record< ToolId, ForgeTool >
   TOOL_IDS: ToolId[]
+  toolImage: (id: ToolId) => string
