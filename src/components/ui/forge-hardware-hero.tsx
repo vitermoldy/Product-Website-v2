@@ -2498,3 +2498,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
         background-color: color-mix(in oklab, var(--fg-ink) 6%, transparent);
       }
     }
+    .hover\\:text-fg-ink:hover {
