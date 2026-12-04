@@ -272,3 +272,4 @@ const DEFAULT_SPLASH: ForgeSplash = {
   oncePerSession: false,
   skipBelow: 1024,
   firstStrike: 0.3,
+  strikeEvery: 0.17,
