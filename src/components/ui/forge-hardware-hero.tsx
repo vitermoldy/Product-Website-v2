@@ -2168,3 +2168,4 @@ const Navbar = () => {
                     className='fg-focus fg-underline text-fg-ink/75 hover:text-fg-ink block rounded-md py-2 text-[14.5px] font-medium transition-colors'
                   >
                     {link.label}
+                  </a>
