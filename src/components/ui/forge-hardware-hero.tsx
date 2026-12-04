@@ -1060,3 +1060,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
     <button
       type='button'
       aria-pressed={inKit}
+      aria-label={tool.name}
