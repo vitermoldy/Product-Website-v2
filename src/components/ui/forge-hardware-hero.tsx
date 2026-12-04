@@ -1396,3 +1396,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
                   width={24}
                   height={24}
                   loading='lazy'
+                  decoding='async'
