@@ -805,3 +805,4 @@ const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
         {text.split('').map((char, index) => (
           <m.span
             key={`${char}-${index}`}
+            initial={{ y: '110%' }}
