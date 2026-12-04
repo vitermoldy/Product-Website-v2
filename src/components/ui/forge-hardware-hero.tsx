@@ -440,3 +440,4 @@ float hash(vec2 p) {
   return fract(p.x * p.y);
 }
 
+float noise(vec2 p) {
