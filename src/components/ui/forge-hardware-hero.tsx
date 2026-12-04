@@ -2240,3 +2240,4 @@ const Navbar = () => {
               <CategoryList onPick={() => setMenuOpen(false)} />
             </div>
           </m.div>
+        )}
