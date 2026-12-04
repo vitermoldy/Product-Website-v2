@@ -2936,3 +2936,5 @@ const Forge = ({
   className
 }: ForgeProps) => {
   const resolvedSplash: ForgeSplash = { ...DEFAULT_SPLASH, ...splash }
+  const resolvedTheme: ForgeTheme = { ...DEFAULT_THEME, ...theme }
+
