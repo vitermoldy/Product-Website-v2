@@ -2155,3 +2155,5 @@ const Navbar = () => {
         className='fg-inset'
       >
         <nav aria-label='Main' className='fg-container relative flex h-[76px] items-center gap-6'>
+          <Logo />
+
