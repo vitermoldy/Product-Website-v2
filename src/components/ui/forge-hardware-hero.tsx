@@ -2239,3 +2239,4 @@ const Navbar = () => {
               </p>
               <CategoryList onPick={() => setMenuOpen(false)} />
             </div>
+          </m.div>
