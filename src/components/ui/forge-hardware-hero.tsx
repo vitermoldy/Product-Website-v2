@@ -2425,3 +2425,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   .bg-fg-page {
     background-color: var(--fg-page);
   }
+  .pt-\\[calc\\(var\\(--fg-nav-space\\)\\+28px\\)\\] {
