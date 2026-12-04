@@ -1293,3 +1293,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
               <Eye aria-hidden className='size-3.5' />
               Preview · {preview.label} · {preview.tools.length} tools
             </m.p>
+          )}
