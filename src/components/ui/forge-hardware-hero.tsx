@@ -306,3 +306,4 @@ interface ForgeContextValue {
   PROJECTS: ResolvedProject[]
   DEFAULT_PROJECT: ProjectId
   ASSETS: { board: ForgeBoardImage | undefined }
+  BOARD: ForgeBoardOptions
