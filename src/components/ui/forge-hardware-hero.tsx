@@ -643,3 +643,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         stale = false
 
         rect.left = box.left
+        rect.top = box.top
