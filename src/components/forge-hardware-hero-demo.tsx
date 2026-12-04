@@ -63,3 +63,4 @@ export default function ForgeHardwareHeroDemo() {
 
   return (
     <Forge
+      reducedMotion={capture ? true : undefined}
