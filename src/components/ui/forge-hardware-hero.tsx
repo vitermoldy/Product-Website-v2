@@ -2177,3 +2177,4 @@ const Navbar = () => {
           <div className='ml-auto flex items-center gap-1'>
             <SearchField />
             <a
+              href={NAV.account.href}
