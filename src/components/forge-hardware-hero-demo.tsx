@@ -55,3 +55,4 @@ const projects: NonNullable< ForgeProps['projects'] > = [
   { id: 'starter', label: 'First tool kit', icon: 'library', tools: ['hammer', 'drill', 'bitset', 'handsaw', 'square', 'pencil', 'glasses'], title: ['Your First', 'Toolkit,', 'Sorted.'] }
 ]
 
+// The preview renderer photographs the page right after load with ?capture=1; it gets the settled hero (no splash, no entrance)
