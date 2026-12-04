@@ -80,3 +80,4 @@ export default function ForgeHardwareHeroDemo() {
       }}
       copy={{
         eyebrow: 'Tools for real progress',
+        subtext: 'Quality tools, trusted brands, and everything you need to bring your ideas to life — at home or on the job.',
