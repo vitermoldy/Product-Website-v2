@@ -2221,3 +2221,4 @@ const Navbar = () => {
             <div className='fg-container border-fg-line border-t pt-3 pb-6'>
               <ul className='grid'>
                 {NAV.links
+                  .filter(link => !link.menu)
