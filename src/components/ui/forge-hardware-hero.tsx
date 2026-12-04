@@ -1627,3 +1627,5 @@ const ForgeSplash = () => {
 
     root?.setAttribute('data-splash', 'on')
 
+    let handed = false
+
