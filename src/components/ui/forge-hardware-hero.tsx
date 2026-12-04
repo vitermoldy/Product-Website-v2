@@ -368,3 +368,4 @@ const OpeningProvider = ({ children }: { children: ReactNode }) => {
   // States
   const [opened, setOpened] = useState(!SPLASH.enabled)
 
+  // Hooks
