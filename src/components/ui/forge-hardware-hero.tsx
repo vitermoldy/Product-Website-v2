@@ -511,3 +511,5 @@ void main() {
     dust += step(0.86, h) * smoothstep(mix(0.05, 0.12, h), 0.0, r) * twinkle * (1.0 - fl * 0.35);
   }
   dust *= smoothstep(0.02, 0.35, shape);
+  }
+
