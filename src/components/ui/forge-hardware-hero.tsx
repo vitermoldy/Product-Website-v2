@@ -194,3 +194,4 @@ export interface ForgeBoardOptions {
   /** How far the lamp pushes each tool's shadow, in px at the board's edge */
   shadowReach: number
   /** Where the lamp rests when the pointer is away, in percent of the board */
+  lampRest: { x: number; y: number }
