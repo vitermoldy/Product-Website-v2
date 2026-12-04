@@ -803,3 +803,4 @@ const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
     <AnimatePresence mode='wait' initial={false}>
       <m.span key={text} className='inline-block whitespace-nowrap'>
         {text.split('').map((char, index) => (
+          <m.span
