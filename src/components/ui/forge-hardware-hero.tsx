@@ -206,3 +206,4 @@ export interface ForgeShader {
   intensity: number
   /** How much dust shows in the beam, 0 = none */
   dust: number
+  /** Film grain strength */
