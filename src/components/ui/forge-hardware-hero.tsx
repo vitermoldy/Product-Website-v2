@@ -1336,3 +1336,4 @@ type KitDockProps = {
 const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockProps) => {
   const { TOOLS, toolImage } = useForge()
 
+  // Vars
