@@ -2486,3 +2486,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     }
     .hover\\:bg-fg-accent-deep:hover {
       background-color: var(--fg-accentDeep);
+    }
