@@ -76,3 +76,4 @@ export interface ForgeProject {
   /** Label of the tab */
   label: string
   /** Built-in icon name, or an icon component, for the tab */
+  icon: ForgeIconName | LucideIcon
