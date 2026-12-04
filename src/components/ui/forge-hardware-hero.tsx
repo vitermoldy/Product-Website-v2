@@ -2450,3 +2450,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     }
   }
   .text-fg-ink\\/75 {
+    color: var(--fg-ink);
