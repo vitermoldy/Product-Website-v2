@@ -52,3 +52,4 @@ const projects: NonNullable< ForgeProps['projects'] > = [
   { id: 'shelf', label: 'Hang a shelf', icon: 'panel-top', tools: ['drill', 'bitset', 'square', 'pencil', 'glasses'], title: ['Hang It', 'Straight,', 'First Time.'] },
   { id: 'clamp', label: 'Glue-up & clamp', icon: 'wrench', tools: ['barclamp', 'fclamp', 'springclamp', 'hammer', 'square'], title: ['Joints', 'That Hold', 'For Good.'] },
   { id: 'cut', label: 'Cut to size', icon: 'scissors', tools: ['handsaw', 'square', 'pencil', 'springclamp', 'glasses'], title: ['Measure', 'Twice,', 'Cut Once.'] },
+  { id: 'starter', label: 'First tool kit', icon: 'library', tools: ['hammer', 'drill', 'bitset', 'handsaw', 'square', 'pencil', 'glasses'], title: ['Your First', 'Toolkit,', 'Sorted.'] }
