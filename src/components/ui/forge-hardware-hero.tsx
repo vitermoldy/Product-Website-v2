@@ -1185,3 +1185,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
     moveLamp(((event.clientX - rect.left) / rect.width) * 100, ((event.clientY - rect.top) / rect.height) * 100)
   }
 
+  const handlePointerLeave = () => {
