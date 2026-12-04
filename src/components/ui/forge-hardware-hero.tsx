@@ -1932,3 +1932,4 @@ const CategoriesMenu = () => {
     if (event.pointerType !== 'mouse') return
 
     window.clearTimeout(timer.current)
+    timer.current = window.setTimeout(() => setOpen(true), 90)
