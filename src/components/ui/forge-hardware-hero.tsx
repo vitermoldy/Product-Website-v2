@@ -1103,3 +1103,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
             </span>
             <span className='text-fg-ink text-[12.5px] font-semibold'>{tool.name}</span>
             <span className='font-fg-mono text-fg-grey text-[9.5px] tracking-[0.14em] uppercase'>
+              {inKit ? 'In kit' : CATEGORIES[tool.category].label}
