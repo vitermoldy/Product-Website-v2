@@ -2912,3 +2912,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* On a phone an open search needs the room, so the logo steps aside until it closes */
 @media (max-width: 639.98px) {
   .fg-nav:has(.fg-search-form[data-open]) .fg-logo {
+    display: none;
