@@ -1924,3 +1924,4 @@ const CategoriesMenu = () => {
 
   useEffect(() => () => window.clearTimeout(timer.current), [])
 
+  /**
