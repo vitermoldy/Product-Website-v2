@@ -2199,3 +2199,4 @@ const Navbar = () => {
               aria-expanded={menuOpen}
               aria-controls={menuOpen ? 'fg-menu' : undefined}
               aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+              onClick={() => setMenuOpen(value => !value)}
