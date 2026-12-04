@@ -2017,3 +2017,5 @@ const SearchField = () => {
   const handleSubmit = (event: FormEvent< HTMLFormElement >) => {
     if (!open) {
       event.preventDefault()
+      setOpen(true)
+
