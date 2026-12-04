@@ -1165,3 +1165,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
 
   // The lamp is written once per frame at most, however fast the pointer events arrive
   const moveLamp = (x: number, y: number) => {
+    lampRef.current = { x, y }
+
