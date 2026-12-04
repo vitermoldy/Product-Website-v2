@@ -941,3 +941,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
         onKeyDown={handleKeyDown}
         onPointerLeave={() => onPeek(null)}
         className='fg-picker flex [scrollbar-width:none] gap-1 overflow-x-auto rounded-[14px] p-1'
+      >
