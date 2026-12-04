@@ -1418,3 +1418,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
             className='fg-focus text-fg-grey hover:text-fg-ink grid size-11 cursor-pointer place-items-center rounded-[12px] transition-colors'
           >
             <RotateCcw aria-hidden className='size-4' />
+          </button>
