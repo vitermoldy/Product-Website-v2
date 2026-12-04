@@ -2050,3 +2050,4 @@ const SearchField = () => {
         initial={false}
         animate={{ width: open ? 'auto' : 44 }}
         transition={{ duration: reduceMotion ? 0 : 0.35, ease: EASE_OUT }}
+        className={cn(
