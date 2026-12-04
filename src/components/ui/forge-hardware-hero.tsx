@@ -419,3 +419,5 @@ void main() {
  * shape on a wide desktop and a tall phone alike; the beam always enters from above the top-left
  */
 const FRAGMENT = `#version 300 es
+precision highp float;
+
