@@ -1151,3 +1151,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
     '--fg-reach': `${BOARD.shadowReach / 100}px`
   } as CSSProperties
 
+  // Refs
