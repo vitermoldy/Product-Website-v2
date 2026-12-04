@@ -761,3 +761,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
     canvas.addEventListener('webglcontextlost', handleLost)
     canvas.addEventListener('webglcontextrestored', handleRestored)
 
+    return () => {
