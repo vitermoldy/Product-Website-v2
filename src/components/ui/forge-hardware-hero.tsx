@@ -2154,3 +2154,4 @@ const Navbar = () => {
         transition={{ duration: 0.6, ease: EASE_OUT }}
         className='fg-inset'
       >
+        <nav aria-label='Main' className='fg-container relative flex h-[76px] items-center gap-6'>
