@@ -590,3 +590,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       gl.attachShader(program, fragment)
       gl.linkProgram(program)
 
+      if (!gl.getProgramParameter(program, gl.LINK_STATUS)) {
