@@ -1982,3 +1982,4 @@ const CategoriesMenu = () => {
             className='fg-panel absolute top-full left-1/2 z-50 mt-3 w-[340px] origin-top -translate-x-1/2 rounded-[18px] p-2'
           >
             <CategoryList onPick={() => setOpen(false)} />
+            <a
