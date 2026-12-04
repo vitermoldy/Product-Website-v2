@@ -134,3 +134,4 @@ export interface ForgeTheme {
   page: string
   /** Raised surfaces: the kit dock, tool labels, the board frame */
   card: string
+  /** Headline and primary text */
