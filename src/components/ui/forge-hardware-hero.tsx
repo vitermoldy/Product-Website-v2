@@ -1644,3 +1644,5 @@ const ForgeSplash = () => {
         sessionStorage.setItem(SPLASH.storageKey, '1')
       } catch {
         // Storage can be blocked; the splash just shows again next time
+      }
+
