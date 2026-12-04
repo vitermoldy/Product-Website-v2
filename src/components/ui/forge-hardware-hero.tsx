@@ -53,3 +53,4 @@ export interface ForgeCategory {
   icon: ForgeIconName | LucideIcon
   /** Link target */
   href: string
+  /** One-line description in the Categories menu */
