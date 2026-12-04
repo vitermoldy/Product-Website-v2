@@ -2470,3 +2470,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   .ease-\\(--fg-ease\\) {
     --tw-ease: var(--fg-ease);
     transition-timing-function: var(--fg-ease);
+  }
