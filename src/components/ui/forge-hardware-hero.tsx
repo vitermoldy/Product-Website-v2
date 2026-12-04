@@ -180,3 +180,4 @@ export interface ForgeIntro {
   scale: number
   /** Starting blur of the bench photo in px */
   blur: number
+  /** Seconds the window light takes to open */
