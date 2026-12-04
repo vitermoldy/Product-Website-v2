@@ -253,3 +253,4 @@ export interface ForgeProps {
 
 /* ----------------------------- Defaults ----------------------------- */
 
+// The house curve for every entrance and hover
