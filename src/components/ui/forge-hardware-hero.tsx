@@ -1743,3 +1743,4 @@ const ForgeSplash = () => {
         style={{ x: shakeX }}
         animate={{ opacity: stage === 'skip' ? 0 : 1 }}
         transition={{ duration: 0.2 }}
+        className='relative flex flex-col items-center'
