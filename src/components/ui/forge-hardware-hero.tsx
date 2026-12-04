@@ -261,3 +261,4 @@ const DEFAULT_THEME: ForgeTheme = {
   card: '#1D1C1B',
   ink: '#F5F3EF',
   grey: '#AAA7A3',
+  accent: '#FF814D',
