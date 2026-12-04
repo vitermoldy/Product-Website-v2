@@ -945,3 +945,5 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
         {PROJECTS.map((project, index) => {
           const isActive = project.id === active
           const Icon = project.icon
+          const usesTool = Boolean(tool) && project.id !== 'all' && project.tools.includes(tool as ToolId)
+
