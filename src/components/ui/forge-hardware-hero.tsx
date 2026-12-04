@@ -799,3 +799,4 @@ const fadeUp = (delay: number, go: boolean) => ({
  * in. Each letter is also its own hover target, knocked down like a nail being driven
  */
 const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
+  return (
