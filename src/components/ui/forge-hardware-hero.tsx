@@ -179,3 +179,4 @@ export interface ForgeIntro {
   /** Starting scale of the bench photo */
   scale: number
   /** Starting blur of the bench photo in px */
+  blur: number
