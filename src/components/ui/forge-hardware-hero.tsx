@@ -1583,3 +1583,4 @@ const ForgeSplash = () => {
 
   useEffect(() => {
     const root = rootRef.current?.closest< HTMLElement >('.fg-root')
+    const timers: number[] = []
