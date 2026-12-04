@@ -1871,3 +1871,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
               href={category.href}
               onClick={onPick}
               className='fg-focus group hover:bg-fg-ink/[0.06] flex items-center gap-3 rounded-[12px] p-2 transition-colors'
+            >
