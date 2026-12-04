@@ -148,3 +148,4 @@ export interface ForgeTheme {
   line: string
 }
 
+export interface ForgeSplash {
