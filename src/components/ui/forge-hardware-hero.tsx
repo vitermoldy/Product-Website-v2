@@ -1094,3 +1094,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
             )}
           >
             <span
+              className={cn(
