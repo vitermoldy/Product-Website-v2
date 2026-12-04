@@ -2057,3 +2057,4 @@ const SearchField = () => {
       >
         <button
           ref={buttonRef}
+          type='submit'
