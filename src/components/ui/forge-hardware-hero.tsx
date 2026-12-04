@@ -2280,3 +2280,4 @@ const TrustRow = () => {
 const reveal = (delay: number, go: boolean) => ({
   initial: { opacity: 0, y: 18 },
   animate: go ? { opacity: 1, y: 0 } : { opacity: 0, y: 18 },
+  transition: { delay, duration: 0.7, ease: EASE_OUT }
