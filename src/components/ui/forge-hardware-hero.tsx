@@ -1906,3 +1906,4 @@ const CategoriesMenu = () => {
       if (event.key === 'Escape') {
         setOpen(false)
         rootRef.current?.querySelector('button')?.focus()
+      }
