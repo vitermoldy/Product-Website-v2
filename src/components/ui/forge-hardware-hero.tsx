@@ -2703,3 +2703,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   opacity: 0;
 }
 
+/* If the app never hydrates, the splash still lifts itself so the page is never left covered */
