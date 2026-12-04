@@ -2834,3 +2834,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   z-index: 11;
 }
 
+.fg-tool:focus-visible {
