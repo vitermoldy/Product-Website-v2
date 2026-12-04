@@ -390,3 +390,4 @@ const MotionProvider = ({ children }: { children: ReactNode }) => {
 
   return (
     <LazyMotion features={domMax}>
+      <MotionConfig reducedMotion={reduced ? 'always' : 'user'}>{children}</MotionConfig>
