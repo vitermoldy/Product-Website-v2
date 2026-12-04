@@ -2329,3 +2329,4 @@ const HeroSection = () => {
     setKit(project.tools)
   }, [project.tools])
 
+  return (
