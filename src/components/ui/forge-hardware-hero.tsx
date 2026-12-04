@@ -34,3 +34,4 @@ export type ForgeIconName = 'drill' | 'hammer' | 'ruler' | 'wrench' | 'glasses' 
 
 const ICONS: Record< ForgeIconName, LucideIcon > = {
   drill: Drill,
+  hammer: Hammer,
