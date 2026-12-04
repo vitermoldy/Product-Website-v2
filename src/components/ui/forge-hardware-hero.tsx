@@ -2582,3 +2582,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   background-color: rgba(20, 20, 20, 0.74);
   border-color: rgba(255, 255, 255, 0.08);
   -webkit-backdrop-filter: blur(14px) saturate(140%);
+  backdrop-filter: blur(14px) saturate(140%);
