@@ -5,3 +5,5 @@ import type { ForgeProps } from '@/components/ui/forge-hardware-hero'
 /**
  * The page: the Forge hero with the original shop from the prompt's demo. The prompt embedded the bench photo,
  * the tool cut-outs and the fonts as base64; here they are served from public/ (fonts are declared in index.css).
+ */
+
