@@ -1039,3 +1039,5 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
     width: `${width}%`,
     height: `${height}%`,
     '--tx': left + width / 2,
+    '--ty': top + height / 2,
+
