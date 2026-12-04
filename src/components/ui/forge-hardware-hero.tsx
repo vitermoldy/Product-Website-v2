@@ -988,3 +988,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
                   />
                 )}
               </AnimatePresence>
+            </button>
