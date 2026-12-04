@@ -2698,3 +2698,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   transform: none !important;
 }
 
+/* The nav logo waits hidden while the splash wordmark flies in to take its place */
