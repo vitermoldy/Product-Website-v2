@@ -1789,3 +1789,4 @@ const ForgeSplash = () => {
                 aria-hidden
                 initial={{ opacity: 0 }}
                 animate={go ? { opacity: [0, 1, 0] } : { opacity: 0 }}
+                transition={{ duration: 0.5, delay: impactAt(index), times: [0, 0.15, 1] }}
