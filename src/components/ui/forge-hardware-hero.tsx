@@ -1099,3 +1099,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
                 inKit ? 'bg-fg-accent text-fg-on-accent' : 'text-fg-ink bg-white/12'
               )}
             >
+              {inKit ? <Check className='size-3' strokeWidth={3} /> : <Plus className='size-3' strokeWidth={3} />}
