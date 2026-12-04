@@ -2646,3 +2646,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 
 /* Primary button: a highlight sweeps across the surface on hover */
 .fg-sheen::after {
+  content: '';
