@@ -288,3 +288,4 @@ const DEFAULT_SHADER: ForgeShader = {
   light: [1, 0.74, 0.52],
   intensity: 0.17,
   dust: 0.55,
+  grain: 0.025,
