@@ -2514,3 +2514,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     }
     .lg\\:pt-\\[calc\\(var\\(--fg-nav-space\\)\\+12px\\)\\] {
       padding-top: calc(var(--fg-nav-space) + 12px);
+    }
