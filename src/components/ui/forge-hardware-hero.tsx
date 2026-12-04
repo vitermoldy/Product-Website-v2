@@ -2038,3 +2038,4 @@ const SearchField = () => {
     buttonRef.current?.focus()
   }
 
+  return (
