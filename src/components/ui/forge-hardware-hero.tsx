@@ -2934,3 +2934,4 @@ const Forge = ({
   shader,
   reducedMotion,
   className
+}: ForgeProps) => {
