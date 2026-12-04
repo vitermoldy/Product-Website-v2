@@ -2072,3 +2072,4 @@ const SearchField = () => {
           aria-hidden={!open}
           aria-label='Search products'
           placeholder={NAV.search.placeholder}
+          onChange={event => setQuery(event.target.value)}
