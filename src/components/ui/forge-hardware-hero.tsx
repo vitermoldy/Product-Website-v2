@@ -1717,3 +1717,4 @@ const ForgeSplash = () => {
   return (
     <div
       ref={rootRef}
+      aria-hidden
