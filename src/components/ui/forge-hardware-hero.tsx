@@ -1769,3 +1769,4 @@ const ForgeSplash = () => {
                         color: COOLING,
                         textShadow: GLOW
                       }
+                    : { opacity: 0 }
