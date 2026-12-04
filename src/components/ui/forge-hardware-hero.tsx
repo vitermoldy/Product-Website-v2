@@ -2609,3 +2609,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   transition: transform 0.35s var(--fg-ease);
 }
 
+.fg-underline:hover::after,
