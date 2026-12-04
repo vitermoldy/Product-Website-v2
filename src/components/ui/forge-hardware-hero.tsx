@@ -820,3 +820,5 @@ const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
 
 type HeroCopyProps = {
   // The three title lines for the chosen job; the last is set in the accent
+  lines: string[]
+
