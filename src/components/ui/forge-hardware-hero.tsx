@@ -236,3 +236,4 @@ export interface ForgeProps {
   /** The bench photo. Omit to render no photo */
   boardImage?: ForgeBoardImage
   /** Colour roles; any subset overrides the original palette */
+  theme?: Partial< ForgeTheme >
