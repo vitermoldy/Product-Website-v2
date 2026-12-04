@@ -500,3 +500,4 @@ void main() {
     float fl = float(l);
     float scale = 22.0 + fl * 16.0;
     vec2 q = p * scale;
+    q.y -= t * (0.35 + fl * 0.2);
