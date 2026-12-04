@@ -1596,3 +1596,5 @@ const ForgeSplash = () => {
 
       openedRef.current = true
       openHero()
+    }
+
