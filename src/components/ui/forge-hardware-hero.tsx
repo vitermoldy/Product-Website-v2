@@ -265,3 +265,5 @@ const DEFAULT_THEME: ForgeTheme = {
   accentDeep: '#F26A33',
   onAccent: '#141414',
   line: 'rgba(255, 255, 255, 0.18)'
+}
+
