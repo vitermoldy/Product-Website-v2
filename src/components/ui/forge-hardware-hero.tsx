@@ -2022,3 +2022,4 @@ const SearchField = () => {
       return
     }
 
+    if (!query.trim()) event.preventDefault()
