@@ -1496,3 +1496,5 @@ const sparksFor = (seed: number, count: number) =>
       size: round(2 + 2.5 * rand(seed * 5 + i)),
       duration: round(0.55 + 0.35 * rand(seed * 13 + i * 5))
     }
+  })
+
