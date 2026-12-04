@@ -1707,3 +1707,4 @@ const ForgeSplash = () => {
     return () => {
       cancelled = true
       timers.forEach(timer => window.clearTimeout(timer))
+      window.removeEventListener('keydown', handleSkip)
