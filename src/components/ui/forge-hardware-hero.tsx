@@ -757,3 +757,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       teardown = setup()
     }
 
+    teardown = setup()
