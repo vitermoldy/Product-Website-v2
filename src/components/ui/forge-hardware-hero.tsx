@@ -1693,3 +1693,4 @@ const ForgeSplash = () => {
       if (handed) return
 
       handed = true
+      started = true
