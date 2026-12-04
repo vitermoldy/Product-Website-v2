@@ -1725,3 +1725,4 @@ const ForgeSplash = () => {
       <m.div
         aria-hidden
         initial={{ opacity: 1 }}
+        animate={{ opacity: stage === 'handoff' || stage === 'skip' ? 0 : 1 }}
