@@ -1106,3 +1106,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
               {inKit ? 'In kit' : CATEGORIES[tool.category].label}
             </span>
           </m.span>
+        )}
