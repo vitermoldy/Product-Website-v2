@@ -1909,3 +1909,4 @@ const CategoriesMenu = () => {
       }
     }
 
+    const handlePress = (event: PointerEvent) => {
