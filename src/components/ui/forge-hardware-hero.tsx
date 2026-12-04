@@ -1542,3 +1542,5 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
       className='fg-spark absolute rounded-full'
     />
   )
+}
+
