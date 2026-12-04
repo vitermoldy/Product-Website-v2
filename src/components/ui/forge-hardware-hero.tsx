@@ -2130,3 +2130,4 @@ const Navbar = () => {
     const desktop = window.matchMedia('(min-width: 1024px)')
 
     const handleKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMenuOpen(false)
