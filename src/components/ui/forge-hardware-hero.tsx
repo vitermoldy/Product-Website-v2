@@ -2452,3 +2452,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   .text-fg-ink\\/75 {
     color: var(--fg-ink);
     @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--fg-ink) 75%, transparent);
