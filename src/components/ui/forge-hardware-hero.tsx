@@ -2226,3 +2226,4 @@ const Navbar = () => {
                     <li key={link.label}>
                       <a
                         href={link.href}
+                        onClick={() => setMenuOpen(false)}
