@@ -2929,3 +2929,4 @@ const Forge = ({
   boardImage,
   theme,
   splash,
+  intro,
