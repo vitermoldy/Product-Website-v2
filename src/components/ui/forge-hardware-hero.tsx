@@ -1220,3 +1220,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
          * sliver of opacity rather than none, so the browser can count it as the largest paint early
          */}
         {ASSETS.board && (
+        <m.img
