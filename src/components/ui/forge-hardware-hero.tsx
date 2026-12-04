@@ -49,3 +49,4 @@ const resolveIcon = (icon: ForgeIconName | LucideIcon): LucideIcon => (typeof ic
 export interface ForgeCategory {
   /** Label shown in the menu and on a tool's label */
   label: string
+  /** Built-in icon name, or an icon component such as one from lucide-react */
