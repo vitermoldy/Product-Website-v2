@@ -1622,3 +1622,4 @@ const ForgeSplash = () => {
         finish()
       })
 
+      return () => timers.forEach(timer => window.clearTimeout(timer))
