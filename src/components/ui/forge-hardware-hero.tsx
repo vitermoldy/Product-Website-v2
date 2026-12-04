@@ -2585,3 +2585,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   backdrop-filter: blur(14px) saturate(140%);
 }
 
+.fg-logo {
