@@ -1063,3 +1063,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
       aria-label={tool.name}
       onClick={() => onToggle(id)}
       onPointerEnter={() => onActive(id)}
+      onPointerLeave={() => onActive(null)}
