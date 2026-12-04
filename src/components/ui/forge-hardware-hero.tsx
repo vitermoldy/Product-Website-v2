@@ -1587,3 +1587,5 @@ const ForgeSplash = () => {
     const later = (seconds: number, run: () => void) => timers.push(window.setTimeout(run, seconds * 1000))
 
     // Once the hero has been handed over, the splash never starts again, whatever re-runs this effect
+    if (openedRef.current) return
+
