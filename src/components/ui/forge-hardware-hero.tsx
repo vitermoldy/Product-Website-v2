@@ -44,3 +44,5 @@ const ICONS: Record< ForgeIconName, LucideIcon > = {
   library: Library
 }
 
+const resolveIcon = (icon: ForgeIconName | LucideIcon): LucideIcon => (typeof icon === 'string' ? ICONS[icon] : icon)
+
