@@ -2993,3 +2993,4 @@ const Forge = ({
 }
 
 export { Forge }
+export default Forge
