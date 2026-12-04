@@ -1383,3 +1383,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
               transition={{ duration: 0.3, ease: EASE_OUT }}
               className='shrink-0'
             >
+              <button
