@@ -1510,3 +1510,5 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
   const animationRef = useRef< Animation | null >(null)
 
   useEffect(() => {
+    const node = sparkRef.current
+
