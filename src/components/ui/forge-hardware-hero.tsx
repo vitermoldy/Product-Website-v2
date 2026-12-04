@@ -1957,3 +1957,4 @@ const CategoriesMenu = () => {
 
   return (
     <li
+      ref={rootRef}
