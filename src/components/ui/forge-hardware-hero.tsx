@@ -2363,3 +2363,4 @@ const HeroSection = () => {
               <KitDock
                 project={project}
                 kit={kit}
+                customised={customised}
