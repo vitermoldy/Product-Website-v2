@@ -833,3 +833,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
   const lastLine = lines.length - 1
 
   return (
+    <div className='relative max-w-[600px]'>
