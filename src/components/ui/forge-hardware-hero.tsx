@@ -2893,3 +2893,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.7);
 }
 
+/* The native clear button clashes with the bar; Escape clears the field instead */
