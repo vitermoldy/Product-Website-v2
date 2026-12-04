@@ -809,3 +809,4 @@ const RollingLine = ({ text, delay }: { text: string; delay: number }) => {
             animate={{ y: '0%', transition: { delay: delay + index * 0.03, duration: 0.5, ease: EASE_OUT } }}
             exit={{ y: '-110%', transition: { delay: index * 0.02, duration: 0.26, ease: [0.55, 0, 1, 0.45] } }}
             className='inline-block'
+          >
