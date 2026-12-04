@@ -2086,3 +2086,4 @@ const SearchField = () => {
 }
 
 /**
+ * Page-level and sticky, outside the hero panel; the hero slides up underneath it so the bar can sit
