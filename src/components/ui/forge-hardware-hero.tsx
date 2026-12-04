@@ -1546,3 +1546,4 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
 
 const Sparks = ({ seed, count, at, go }: { seed: number; count: number; at: number; go: boolean }) => {
   return (
+    <span aria-hidden className='pointer-events-none absolute bottom-[0.1em] left-1/2 size-0'>
