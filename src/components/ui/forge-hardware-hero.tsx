@@ -139,3 +139,4 @@ export interface ForgeTheme {
   /** Supporting text */
   grey: string
   /** Brand accent: last headline line, primary button, active states */
+  accent: string
