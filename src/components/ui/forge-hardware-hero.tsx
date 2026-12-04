@@ -588,3 +588,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
       gl.attachShader(program, vertex)
       gl.attachShader(program, fragment)
+      gl.linkProgram(program)
+
