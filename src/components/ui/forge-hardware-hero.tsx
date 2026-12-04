@@ -1574,3 +1574,4 @@ const ForgeSplash = () => {
   // Hooks
   const reduceMotion = useReducedPreference()
 
+  // The hero opens underneath the moment the wordmark starts its flight
