@@ -1958,3 +1958,4 @@ const CategoriesMenu = () => {
   return (
     <li
       ref={rootRef}
+      className='relative'
