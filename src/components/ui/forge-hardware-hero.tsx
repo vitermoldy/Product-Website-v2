@@ -2093,3 +2093,4 @@ const Navbar = () => {
   const { NAV } = useForge()
 
   // States
+  const [scrolled, setScrolled] = useState(false)
