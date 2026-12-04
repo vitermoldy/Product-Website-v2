@@ -2672,3 +2672,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
   .fg-letter:hover {
     translate: 0 0.07em;
+    scale: 1.04 0.9;
