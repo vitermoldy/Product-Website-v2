@@ -743,3 +743,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         gl.deleteProgram(program)
         gl.deleteShader(vertex)
         gl.deleteShader(fragment)
+      }
