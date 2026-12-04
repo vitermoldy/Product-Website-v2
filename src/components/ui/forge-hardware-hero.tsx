@@ -216,3 +216,4 @@ export interface ForgeShader {
   resolution: number
 }
 
+export interface ForgeProps {
