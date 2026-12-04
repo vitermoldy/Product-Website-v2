@@ -1525,3 +1525,5 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
       ],
       { duration: spark.duration * 1000, delay: at * 1000, fill: 'both' }
     )
+  }, [go, spark, at])
+
