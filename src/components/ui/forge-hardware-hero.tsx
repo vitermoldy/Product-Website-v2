@@ -2931,3 +2931,4 @@ const Forge = ({
   splash,
   intro,
   boardOptions,
+  shader,
