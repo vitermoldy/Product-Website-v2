@@ -1955,3 +1955,4 @@ const CategoriesMenu = () => {
     if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpen(false)
   }
 
+  return (
