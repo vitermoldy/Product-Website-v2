@@ -1771,3 +1771,4 @@ const ForgeSplash = () => {
                       }
                     : { opacity: 0 }
                 }
+                transition={{
