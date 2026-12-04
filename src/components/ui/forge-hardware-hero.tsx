@@ -292,3 +292,5 @@ const DEFAULT_SHADER: ForgeShader = {
   cursor: 0.35,
   speed: 1,
   resolution: 0.75
+}
+
