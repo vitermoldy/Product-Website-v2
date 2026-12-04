@@ -863,3 +863,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
       <m.div
         {...fadeUp(1.02, go)}
         className='mt-9 flex flex-wrap items-center gap-2.5 xl:gap-3 lg:[@media(max-height:900px)]:mt-7'
+      >
