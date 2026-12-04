@@ -1481,3 +1481,4 @@ const rand = (n: number) => {
   return x - Math.floor(x)
 }
 
+const sparksFor = (seed: number, count: number) =>
