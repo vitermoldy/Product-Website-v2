@@ -1758,3 +1758,4 @@ const ForgeSplash = () => {
           {LETTERS.map((letter, index) => (
             <span key={index} className='relative inline-block'>
               <m.span
+                initial={{ opacity: 0 }}
