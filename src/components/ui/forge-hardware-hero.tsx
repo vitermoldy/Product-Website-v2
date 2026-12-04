@@ -240,3 +240,4 @@ export interface ForgeProps {
   /** Splash dials; any subset overrides the originals */
   splash?: Partial< ForgeSplash >
   /** Bench intro dials; any subset overrides the originals */
+  intro?: Partial< ForgeIntro >
