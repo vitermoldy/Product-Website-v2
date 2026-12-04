@@ -2299,3 +2299,5 @@ const HeroSection = () => {
   const finePointer = useMediaQuery('(hover: hover) and (pointer: fine)')
 
   // False while the splash is forging the logo; everything in the hero starts when it hands over
+  const { opened } = useOpening()
+
