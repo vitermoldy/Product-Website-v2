@@ -2669,3 +2669,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   transform-origin: 50% 100%;
 }
 
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
