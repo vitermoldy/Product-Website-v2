@@ -9,3 +9,5 @@ npm install
 npm run dev      # http://localhost:5201
 npm run build    # typecheck + build ke dist/
 npm run preview  # http://localhost:4201, menyajikan dist/
+```
+
