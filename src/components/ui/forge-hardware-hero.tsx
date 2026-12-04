@@ -2741,3 +2741,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 /* The full stop is the brand's ember: it holds a faint glow and flares when the logo is pointed at */
+.fg-ember {
