@@ -930,3 +930,5 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
 
     onPick(PROJECTS[next].id)
     buttonRefs.current[next]?.focus()
+  }
+
