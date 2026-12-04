@@ -39,3 +39,4 @@ const tools: NonNullable< ForgeProps['tools'] > = {
   auger: { name: 'Auger Bit', category: 'power', href: '#auger-bit', box: [50.813, 41.276, 2.562, 36.961], image: TOOL_SRC.auger },
   square: { name: 'Try Square', category: 'measuring', href: '#try-square', box: [28.188, 59.193, 21.312, 40.15], image: TOOL_SRC.square },
   pencil: { name: "Carpenter's Pencil", category: 'measuring', href: '#pencil', box: [77.5, 27.767, 16.688, 3.565], image: TOOL_SRC.pencil },
+  handsaw: { name: 'Hand Saw', category: 'hand', href: '#hand-saw', box: [43.625, 4.972, 50.438, 21.107], image: TOOL_SRC.handsaw },
