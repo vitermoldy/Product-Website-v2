@@ -415,3 +415,4 @@ void main() {
 }`
 
 /**
+ * Window light in a dark workshop. Coordinates are scaled by the shorter side, so the beam keeps its
