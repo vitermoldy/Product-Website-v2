@@ -882,3 +882,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
         </a>
       </m.div>
     </div>
+  )
