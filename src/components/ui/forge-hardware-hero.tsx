@@ -20,3 +20,5 @@ import { ArrowRight, BadgeCheck, Drill, Glasses, Hammer, LayoutGrid, Library, Pa
 import type { LucideIcon } from 'lucide-react'
 
 // Joins the truthy class names; the block's classes are passed through untouched
+const cn = (...classes: Array< string | false | null | undefined >) => classes.filter(Boolean).join(' ')
+
