@@ -653,3 +653,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       }
 
       const draw = (now: number) => {
+        const { reduceMotion: still, finePointer: fine, lit: isLit } = flags.current
+
