@@ -2676,3 +2676,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     color: var(--fg-accent);
     transition:
       translate 0.07s ease-in,
+      scale 0.07s ease-in,
