@@ -491,3 +491,4 @@ void main() {
 
   if (shape > 0.001) {
   // Drifting haze and long shafts give the light some body
+  float haze = fbm(p * vec2(2.2, 3.0) + vec2(t * 0.03, -t * 0.045));
