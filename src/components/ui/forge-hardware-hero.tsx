@@ -1718,3 +1718,4 @@ const ForgeSplash = () => {
     <div
       ref={rootRef}
       aria-hidden
+      onPointerDown={() => skipRef.current()}
