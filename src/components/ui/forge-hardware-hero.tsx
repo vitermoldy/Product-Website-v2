@@ -2113,3 +2113,5 @@ const Navbar = () => {
     document.fonts.ready.then(measure)
 
     return () => observer.disconnect()
+  }, [])
+
