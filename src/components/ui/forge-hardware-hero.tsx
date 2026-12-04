@@ -1947,3 +1947,4 @@ const CategoriesMenu = () => {
     window.clearTimeout(timer.current)
 
     if (event.detail > 0 && matchMedia('(hover: hover)').matches) setOpen(true)
+    else setOpen(value => !value)
