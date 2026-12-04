@@ -2339,3 +2339,5 @@ const HeroSection = () => {
             <m.div {...reveal(1.15, opened)} className='mt-12 hidden lg:block lg:[@media(max-height:900px)]:mt-9'>
               <TrustRow />
             </m.div>
+          </div>
+
