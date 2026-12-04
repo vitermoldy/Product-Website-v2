@@ -1012,3 +1012,6 @@ type BoardToolProps = {
   reduceMotion: boolean
   onToggle: (id: ToolId) => void
   onActive: (id: ToolId | null) => void
+}
+
+
