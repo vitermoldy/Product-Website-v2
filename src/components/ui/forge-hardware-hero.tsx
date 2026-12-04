@@ -2197,3 +2197,4 @@ const Navbar = () => {
             <button
               type='button'
               aria-expanded={menuOpen}
+              aria-controls={menuOpen ? 'fg-menu' : undefined}
