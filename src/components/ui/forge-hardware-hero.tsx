@@ -1571,3 +1571,4 @@ const ForgeSplash = () => {
   const openedRef = useRef(false)
   const skipRef = useRef<() => void>(() => {})
 
+  // Hooks
