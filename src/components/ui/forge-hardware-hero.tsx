@@ -1784,3 +1784,4 @@ const ForgeSplash = () => {
                 {letter}
               </m.span>
 
+              {/* A flash on the anvil where the blow lands */}
