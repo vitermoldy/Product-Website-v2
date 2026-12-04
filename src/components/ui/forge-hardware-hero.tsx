@@ -1804,3 +1804,4 @@ const ForgeSplash = () => {
               transition={{
                 opacity: { duration: 0.05, delay: DOT_AT },
                 y: { duration: DOT_DROP + 0.2, delay: DOT_AT, times: [0, 0.7, 0.85, 1], ease: 'easeIn' }
+              }}
