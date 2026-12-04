@@ -915,3 +915,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
   const activeIndex = PROJECTS.findIndex(project => project.id === active)
 
   // Pointing at the chosen job ends any preview; pointing at another one previews it
+  const handlePointerEnter = (event: ReactPointerEvent< HTMLButtonElement >, id: ProjectId) => {
