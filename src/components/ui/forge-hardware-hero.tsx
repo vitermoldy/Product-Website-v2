@@ -1559,3 +1559,5 @@ const Sparks = ({ seed, count, at, go }: { seed: number; count: number; at: numb
  * finished wordmark flies into the nav and becomes the logo there
  */
 const ForgeSplash = () => {
+  const { BRAND, COPY, SPLASH } = useForge()
+
