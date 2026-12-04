@@ -2138,3 +2138,5 @@ const Navbar = () => {
     }
 
     window.addEventListener('keydown', handleKey)
+    desktop.addEventListener('change', handleResize)
+
