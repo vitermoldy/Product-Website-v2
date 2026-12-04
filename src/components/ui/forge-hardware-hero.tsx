@@ -711,3 +711,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         measure()
 
         if (!frame) draw(performance.now())
+      })
+
