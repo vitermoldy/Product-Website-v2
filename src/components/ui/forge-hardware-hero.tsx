@@ -2426,3 +2426,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     background-color: var(--fg-page);
   }
   .pt-\\[calc\\(var\\(--fg-nav-space\\)\\+28px\\)\\] {
+    padding-top: calc(var(--fg-nav-space) + 28px);
