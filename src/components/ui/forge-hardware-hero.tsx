@@ -1807,3 +1807,4 @@ const ForgeSplash = () => {
               }}
               className='fg-ember text-fg-accent inline-block'
             >
+              .
