@@ -2312,3 +2312,4 @@ const HeroSection = () => {
     if (!next) return
 
     setProjectId(id)
+    setKit(next.tools)
