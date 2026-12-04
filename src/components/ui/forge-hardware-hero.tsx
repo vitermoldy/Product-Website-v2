@@ -1616,3 +1616,4 @@ const ForgeSplash = () => {
       (root?.hasAttribute('data-nosplash') ?? false) ||
       window.matchMedia(`(max-width: ${SPLASH.skipBelow - 0.02}px)`).matches
 
+    if (reduceMotion || seen || skipped) {
