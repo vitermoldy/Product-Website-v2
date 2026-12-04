@@ -2243,3 +2243,4 @@ const Navbar = () => {
         )}
       </AnimatePresence>
     </header>
+  )
