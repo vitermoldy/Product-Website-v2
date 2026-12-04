@@ -965,3 +965,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               )}
             >
               {isActive && (
+                <m.span
