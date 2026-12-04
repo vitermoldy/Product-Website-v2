@@ -315,3 +315,4 @@ interface ForgeContextValue {
 
 const ForgeContext = createContext< ForgeContextValue | null >(null)
 
+const useForge = () => {
