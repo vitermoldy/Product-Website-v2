@@ -2400,3 +2400,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 @layer utilities {
   .border-fg-ink\\/45 {
     border-color: var(--fg-ink);
+    @supports (color: color-mix(in lab, red, red)) {
