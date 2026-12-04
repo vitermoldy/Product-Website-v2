@@ -1806,3 +1806,4 @@ const ForgeSplash = () => {
                 y: { duration: DOT_DROP + 0.2, delay: DOT_AT, times: [0, 0.7, 0.85, 1], ease: 'easeIn' }
               }}
               className='fg-ember text-fg-accent inline-block'
+            >
