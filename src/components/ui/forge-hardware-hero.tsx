@@ -52,3 +52,4 @@ export interface ForgeCategory {
   /** Built-in icon name, or an icon component such as one from lucide-react */
   icon: ForgeIconName | LucideIcon
   /** Link target */
+  href: string
