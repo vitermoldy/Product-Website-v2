@@ -2187,3 +2187,4 @@ const Navbar = () => {
               href={NAV.cart.href}
               aria-label={NAV.cart.label}
               className='fg-focus group text-fg-ink/80 hover:text-fg-ink grid size-11 place-items-center rounded-[12px] transition-colors'
+            >
