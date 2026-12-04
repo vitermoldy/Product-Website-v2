@@ -973,3 +973,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               )}
               <Icon aria-hidden className='relative size-4' strokeWidth={1.9} />
               <span className='relative'>{project.label}</span>
+              <AnimatePresence>
