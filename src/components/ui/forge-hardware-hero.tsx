@@ -141,3 +141,4 @@ export interface ForgeTheme {
   /** Brand accent: last headline line, primary button, active states */
   accent: string
   /** Primary button on hover */
+  accentDeep: string
