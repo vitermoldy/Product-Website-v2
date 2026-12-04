@@ -114,3 +114,5 @@ export interface ForgeCopy {
   hint: string
   /** Trust row items (rendered with a check, shield and headset icon in turn) */
   trust: string[]
+}
+
