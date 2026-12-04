@@ -2287,3 +2287,4 @@ const HeroSection = () => {
   const { PROJECTS, DEFAULT_PROJECT, INTRO } = useForge()
 
   // States
+  const [projectId, setProjectId] = useState< ProjectId >(DEFAULT_PROJECT)
