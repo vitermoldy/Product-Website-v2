@@ -224,3 +224,4 @@ export interface ForgeProps {
   /** Hero copy. Default: empty */
   copy?: ForgeCopy
   /** Categories by id, listed in the Categories dropdown in categoryOrder. Default: none */
+  categories?: Record< CategoryId, ForgeCategory >
