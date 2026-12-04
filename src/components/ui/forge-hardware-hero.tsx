@@ -652,3 +652,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         stale = true
       }
 
+      const draw = (now: number) => {
