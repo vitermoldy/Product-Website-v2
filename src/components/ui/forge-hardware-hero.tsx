@@ -2183,3 +2183,4 @@ const Navbar = () => {
             >
               <User aria-hidden className='size-[19px]' strokeWidth={1.75} />
             </a>
+            <a
