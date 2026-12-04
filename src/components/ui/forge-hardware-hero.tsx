@@ -1451,3 +1451,5 @@ type Stage = 'dark' | 'forge' | 'handoff' | 'skip' | 'done'
 const STRIKE = 0.42
 
 // The full stop falls after the last letter and lands as the ember
+const DOT_DROP = 0.48
+
