@@ -2012,3 +2012,5 @@ const SearchField = () => {
 
   useEffect(() => {
     if (open) inputRef.current?.focus()
+  }, [open])
+
