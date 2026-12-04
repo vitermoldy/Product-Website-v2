@@ -1086,3 +1086,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
           <m.span
             initial={{ opacity: 0, y: labelBelow ? -4 : 4 }}
             animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0 }}
