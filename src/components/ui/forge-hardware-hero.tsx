@@ -1330,3 +1330,4 @@ type KitDockProps = {
 }
 
 /**
+ * The kit as a shopping list: what the board lifted, editable from here too, with the cart button
