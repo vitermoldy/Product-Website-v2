@@ -5,3 +5,4 @@ Forge: hero toko perkakas. Dibuka dengan splash wordmark "Forge" yang ditempa, l
 ## Menjalankan
 
 ```bash
+npm install
