@@ -1562,3 +1562,5 @@ const ForgeSplash = () => {
   const { BRAND, COPY, SPLASH } = useForge()
 
   // States
+  const [stage, setStage] = useState< Stage >('dark')
+
