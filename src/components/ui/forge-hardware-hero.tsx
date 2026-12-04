@@ -1122,3 +1122,4 @@ const BoardTool = memo(BoardToolBase)
 
 
 type KitBoardProps = {
+  project: ProjectId
