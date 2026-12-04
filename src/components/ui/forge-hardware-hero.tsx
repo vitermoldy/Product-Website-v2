@@ -1341,3 +1341,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
   const label = `${count} ${count === 1 ? 'tool' : 'tools'}`
 
   return (
+    <div className='fg-dock flex flex-col gap-4 rounded-[20px] p-3 sm:flex-row sm:items-center sm:gap-5 sm:pl-5'>
