@@ -120,3 +120,4 @@ export interface ForgeBoardImage {
   /** Large bench photo URL (used from 960px up) */
   large: string
   /** Small bench photo URL (960px wide) */
+  small: string
