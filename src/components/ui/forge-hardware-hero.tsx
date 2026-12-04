@@ -300,3 +300,4 @@ interface ForgeContextValue {
   COPY: ForgeCopy
   CATEGORIES: Record< CategoryId, ResolvedCategory >
   CATEGORY_ORDER: CategoryId[]
+  TOOLS: Record< ToolId, ForgeTool >
