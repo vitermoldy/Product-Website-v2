@@ -26,3 +26,4 @@ const cn = (...classes: Array< string | false | null | undefined >) => classes.f
 
 type CategoryId = string
 type ToolId = string
+type ProjectId = string
