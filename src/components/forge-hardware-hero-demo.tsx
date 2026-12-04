@@ -67,3 +67,4 @@ export default function ForgeHardwareHeroDemo() {
       brand={{ name: 'Forge', href: '#' }}
       nav={{
         links: [
+          { label: 'Shop', href: '#shop' },
