@@ -1842,3 +1842,4 @@ const panelMotion = {
 }
 
 // The hit area grows through a pseudo-element, so the box the splash flies into keeps the text's size
+const Logo = () => {
