@@ -461,3 +461,4 @@ float fbm(vec2 p) {
 void main() {
   vec2 frag = gl_FragCoord.xy;
   vec2 uv = frag / uRes;
+  float unit = min(uRes.x, uRes.y);
