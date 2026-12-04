@@ -715,3 +715,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
       const viewObserver = new IntersectionObserver(([entry]) => {
         visible = entry.isIntersecting
+        sync()
