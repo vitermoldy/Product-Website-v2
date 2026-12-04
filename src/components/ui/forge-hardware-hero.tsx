@@ -1376,3 +1376,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
           {kit.map(id => (
             <m.li
               key={id}
+              layout
