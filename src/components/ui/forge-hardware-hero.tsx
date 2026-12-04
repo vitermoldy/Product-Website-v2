@@ -2358,3 +2358,4 @@ const HeroSection = () => {
                 onActive={setActive}
                 opened={opened}
               />
+            </m.div>
