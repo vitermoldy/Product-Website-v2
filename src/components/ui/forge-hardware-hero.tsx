@@ -195,3 +195,5 @@ export interface ForgeBoardOptions {
   shadowReach: number
   /** Where the lamp rests when the pointer is away, in percent of the board */
   lampRest: { x: number; y: number }
+}
+
