@@ -389,3 +389,4 @@ const MotionProvider = ({ children }: { children: ReactNode }) => {
   const reduced = REDUCED === true
 
   return (
+    <LazyMotion features={domMax}>
