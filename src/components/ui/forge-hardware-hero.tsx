@@ -1329,3 +1329,4 @@ type KitDockProps = {
   onReset: () => void
 }
 
+/**
