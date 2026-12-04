@@ -1129,3 +1129,4 @@ type KitBoardProps = {
   preview: ProjectType | null
   active: ToolId | null
   finePointer: boolean
+  reduceMotion: boolean
