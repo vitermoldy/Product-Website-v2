@@ -1369,3 +1369,5 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
             {project.id === 'all' ? 'Your picks' : customised ? 'Customised' : project.label}
           </span>
         </p>
+      </div>
+
