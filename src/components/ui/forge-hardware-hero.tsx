@@ -1171,3 +1171,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
 
     frameRef.current = requestAnimationFrame(() => {
       frameRef.current = 0
+      boardRef.current?.style.setProperty('--lx', String(lampRef.current.x))
