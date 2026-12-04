@@ -222,3 +222,4 @@ export interface ForgeProps {
   /** Navigation. Default: no links */
   nav?: ForgeNav
   /** Hero copy. Default: empty */
+  copy?: ForgeCopy
