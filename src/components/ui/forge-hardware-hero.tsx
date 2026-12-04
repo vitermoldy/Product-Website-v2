@@ -91,3 +91,4 @@ export interface ForgeNav {
   links: Array< { label: string; href: string; menu?: boolean } >
   /** The search form's action and placeholder */
   search: { action: string; placeholder: string }
+  /** Account icon link */
