@@ -1893,3 +1893,5 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
 
 const CategoriesMenu = () => {
   // States
+  const [open, setOpen] = useState(false)
+
