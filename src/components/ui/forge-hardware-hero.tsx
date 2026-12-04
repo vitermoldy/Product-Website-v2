@@ -735,3 +735,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         stop()
         syncRef.current = () => {}
         resizeObserver.disconnect()
+        viewObserver.disconnect()
