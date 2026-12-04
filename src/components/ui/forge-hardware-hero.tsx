@@ -189,3 +189,4 @@ export interface ForgeBoardOptions {
   dim: number
   /** How far a kit tool lifts off the board, in px */
   lift: number
+  /** How much a lifted tool grows */
