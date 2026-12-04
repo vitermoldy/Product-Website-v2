@@ -2428,3 +2428,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   .pt-\\[calc\\(var\\(--fg-nav-space\\)\\+28px\\)\\] {
     padding-top: calc(var(--fg-nav-space) + 28px);
   }
+  .font-fg-mono {
