@@ -54,3 +54,4 @@ export interface ForgeCategory {
   /** Link target */
   href: string
   /** One-line description in the Categories menu */
+  blurb: string
