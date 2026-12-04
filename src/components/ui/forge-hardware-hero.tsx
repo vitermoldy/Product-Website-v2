@@ -1646,3 +1646,4 @@ const ForgeSplash = () => {
         // Storage can be blocked; the splash just shows again next time
       }
 
+      if (!word || !logo) {
