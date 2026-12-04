@@ -2025,3 +2025,4 @@ const SearchField = () => {
     if (!query.trim()) event.preventDefault()
   }
 
+  // An empty field folds away when focus leaves it; a typed query stays visible
