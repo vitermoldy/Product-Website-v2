@@ -1689,3 +1689,4 @@ const ForgeSplash = () => {
     later(0.7, start)
 
     // Any key or click skips: the splash simply fades, since a half-struck word should not fly anywhere
+    const handleSkip = () => {
