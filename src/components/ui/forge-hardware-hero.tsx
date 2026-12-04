@@ -1022,3 +1022,5 @@ const LIFT_SPRING = { type: 'spring', stiffness: 260, damping: 24, mass: 0.7 } a
  * invisible and the dimmed photo shows through; in the kit it lifts off the bench under the lamp
  */
 const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onActive }: BoardToolProps) => {
+  const { CATEGORIES, TOOLS, TOOL_IDS, toolImage, BOARD } = useForge()
+
