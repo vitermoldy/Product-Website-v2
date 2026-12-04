@@ -263,3 +263,4 @@ const DEFAULT_THEME: ForgeTheme = {
   grey: '#AAA7A3',
   accent: '#FF814D',
   accentDeep: '#F26A33',
+  onAccent: '#141414',
