@@ -82,3 +82,4 @@ export default function ForgeHardwareHeroDemo() {
         eyebrow: 'Tools for real progress',
         subtext: 'Quality tools, trusted brands, and everything you need to bring your ideas to life — at home or on the job.',
         primary: { label: 'Shop Tools', href: '#shop' },
+        secondary: { label: 'Explore Categories', href: '#categories' },
