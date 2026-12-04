@@ -1140,3 +1140,5 @@ type KitBoardProps = {
 const RULER_MARKS = Array.from({ length: 11 }, (_, index) => index * 10)
 
 const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, onToggle, onActive, opened }: KitBoardProps) => {
+  const { COPY, TOOLS, TOOL_IDS, ASSETS, BOARD, INTRO } = useForge()
+
