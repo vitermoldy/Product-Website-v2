@@ -2735,3 +2735,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 
 .fg-spark {
   background: #ffd9a0;
+  box-shadow:
