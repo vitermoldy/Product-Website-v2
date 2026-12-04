@@ -1128,3 +1128,4 @@ type KitBoardProps = {
   // A job whose kit is shown while its tab is hovered, before it is chosen
   preview: ProjectType | null
   active: ToolId | null
+  finePointer: boolean
