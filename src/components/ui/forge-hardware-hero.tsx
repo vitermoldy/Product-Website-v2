@@ -1814,3 +1814,4 @@ const ForgeSplash = () => {
         </div>
 
         <m.p
+          initial={{ opacity: 0, letterSpacing: '0.5em' }}
