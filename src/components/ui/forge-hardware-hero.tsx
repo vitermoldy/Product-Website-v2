@@ -442,3 +442,4 @@ float hash(vec2 p) {
 
 float noise(vec2 p) {
   vec2 i = floor(p);
+  vec2 f = fract(p);
