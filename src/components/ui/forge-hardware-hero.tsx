@@ -2210,3 +2210,4 @@ const Navbar = () => {
 
       <AnimatePresence>
         {menuOpen && (
+          <m.div
