@@ -601,3 +601,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       const uRes = at('uRes')
       const uTime = at('uTime')
       const uMouse = at('uMouse')
+      const uReveal = at('uReveal')
