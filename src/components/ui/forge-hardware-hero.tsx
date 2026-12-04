@@ -1399,3 +1399,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
                   decoding='async'
                   className='size-6 object-contain'
                 />
+                <span className='bg-fg-ink text-fg-page absolute -top-1 -right-1 grid size-4 scale-0 place-items-center rounded-full transition-transform duration-200 group-hover:scale-100 group-focus-visible:scale-100'>
