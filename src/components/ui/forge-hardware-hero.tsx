@@ -2043,3 +2043,4 @@ const SearchField = () => {
       role='search'
       action={NAV.search.action}
       onSubmit={handleSubmit}
+      data-open={open || undefined}
