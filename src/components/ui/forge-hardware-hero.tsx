@@ -1092,3 +1092,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
               'fg-tag pointer-events-none absolute left-1/2 z-30 flex -translate-x-1/2 items-center gap-2 rounded-full py-1.5 pr-3 pl-1.5 whitespace-nowrap',
               labelBelow ? 'top-[calc(100%+8px)]' : 'bottom-[calc(100%+8px)]'
             )}
+          >
