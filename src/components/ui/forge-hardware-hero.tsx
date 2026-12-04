@@ -2047,3 +2047,4 @@ const SearchField = () => {
       className='fg-search-form flex items-center'
     >
       <m.div
+        initial={false}
