@@ -2620,3 +2620,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* The hero slides up under the transparent bar, so the scene reaches the very top of the screen */
 .fg-hero {
   margin-top: calc(-1 * var(--fg-nav-space));
+}
+
