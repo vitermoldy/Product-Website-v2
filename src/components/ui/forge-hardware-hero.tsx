@@ -2687,3 +2687,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
  * Where the pre-paint script skipped the splash, it never shows, and the bench photo (the largest paint)
  * is drawn in the first frame instead of waiting for the app to load and reveal it
  */
+.fg-root[data-nosplash] .fg-splash {
