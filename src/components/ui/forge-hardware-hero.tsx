@@ -2075,3 +2075,4 @@ const SearchField = () => {
           onChange={event => setQuery(event.target.value)}
           onBlur={handleBlur}
           onKeyDown={handleKeyDown}
+          className={cn(
