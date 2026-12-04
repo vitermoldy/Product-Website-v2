@@ -2826,3 +2826,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     rgba(255, 226, 190, 0.22) 0%,
     rgba(255, 226, 190, 0.08) 22%,
     transparent 48%
+  );
