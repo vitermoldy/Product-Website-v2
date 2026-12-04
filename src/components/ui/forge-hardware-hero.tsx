@@ -97,3 +97,5 @@ export interface ForgeNav {
   cart: { label: string; href: string }
   /** Pixels scrolled before the bar picks up its frosted background */
   frostAfter: number
+}
+
