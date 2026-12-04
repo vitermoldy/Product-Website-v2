@@ -2745,3 +2745,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   text-shadow: 0 0 10px rgba(255, 129, 77, 0.45);
 }
 
+.fg-logo:hover .fg-ember {
