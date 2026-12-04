@@ -1620,3 +1620,5 @@ const ForgeSplash = () => {
       later(0, () => {
         open()
         finish()
+      })
+
