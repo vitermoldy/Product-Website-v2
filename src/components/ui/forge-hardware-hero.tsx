@@ -737,3 +737,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         resizeObserver.disconnect()
         viewObserver.disconnect()
         document.removeEventListener('visibilitychange', sync)
+        window.removeEventListener('scroll', markStale)
