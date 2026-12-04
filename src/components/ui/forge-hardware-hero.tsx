@@ -1976,3 +1976,4 @@ const CategoriesMenu = () => {
 
       <AnimatePresence>
         {open && (
+          <m.div
