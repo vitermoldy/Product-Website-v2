@@ -1137,3 +1137,5 @@ type KitBoardProps = {
   opened: boolean
 }
 
+const RULER_MARKS = Array.from({ length: 11 }, (_, index) => index * 10)
+
