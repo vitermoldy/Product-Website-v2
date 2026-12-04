@@ -2684,3 +2684,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 /* ---------- Splash ---------- */
 
 /**
+ * Where the pre-paint script skipped the splash, it never shows, and the bench photo (the largest paint)
