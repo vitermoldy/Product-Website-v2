@@ -1993,3 +1993,4 @@ const CategoriesMenu = () => {
         )}
       </AnimatePresence>
     </li>
+  )
