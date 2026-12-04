@@ -2406,3 +2406,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   }
   .border-fg-line {
     border-color: var(--fg-line);
+  }
