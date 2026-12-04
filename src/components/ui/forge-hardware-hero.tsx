@@ -1021,3 +1021,4 @@ const LIFT_SPRING = { type: 'spring', stiffness: 260, damping: 24, mass: 0.7 } a
  * A tool cut out of the board photo and laid exactly over its own pixels. Out of the kit it is
  * invisible and the dimmed photo shows through; in the kit it lifts off the bench under the lamp
  */
+const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onActive }: BoardToolProps) => {
