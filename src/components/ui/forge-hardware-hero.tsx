@@ -2011,3 +2011,4 @@ const SearchField = () => {
   const reduceMotion = useReducedMotion()
 
   useEffect(() => {
+    if (open) inputRef.current?.focus()
