@@ -1964,3 +1964,4 @@ const CategoriesMenu = () => {
       onBlur={handleBlur}
     >
       <button
+        type='button'
