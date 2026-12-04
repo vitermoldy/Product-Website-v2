@@ -85,3 +85,4 @@ export default function ForgeHardwareHeroDemo() {
         secondary: { label: 'Explore Categories', href: '#categories' },
         picker: 'What are you building?',
         hint: 'Tap any tool to add or remove it',
+        trust: ['Trusted brands', 'Secure checkout', 'Expert support']
