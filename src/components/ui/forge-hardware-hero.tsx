@@ -2056,3 +2056,4 @@ const SearchField = () => {
         )}
       >
         <button
+          ref={buttonRef}
