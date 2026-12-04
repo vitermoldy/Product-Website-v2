@@ -126,3 +126,4 @@ export interface ForgeBoardImage {
   /** Intrinsic height of the large photo in px */
   height: number
   /** Accessible description of the photo */
+  alt: string
