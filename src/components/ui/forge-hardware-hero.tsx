@@ -736,3 +736,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         syncRef.current = () => {}
         resizeObserver.disconnect()
         viewObserver.disconnect()
+        document.removeEventListener('visibilitychange', sync)
