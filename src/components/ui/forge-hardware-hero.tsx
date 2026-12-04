@@ -1531,3 +1531,4 @@ const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean })
   useEffect(() => {
     return () => {
       animationRef.current?.cancel()
+      animationRef.current = null
