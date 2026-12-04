@@ -1595,3 +1595,4 @@ const ForgeSplash = () => {
       if (openedRef.current) return
 
       openedRef.current = true
+      openHero()
