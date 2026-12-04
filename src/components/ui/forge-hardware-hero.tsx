@@ -2808,3 +2808,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-ruler-y {
   background: repeating-linear-gradient(180deg, rgba(245, 243, 239, 0.28) 0 1px, transparent 1px 1.5%) right / 5px 100%
     no-repeat;
+}
+
