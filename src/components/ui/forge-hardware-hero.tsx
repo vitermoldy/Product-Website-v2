@@ -879,3 +879,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
           className='fg-focus border-fg-ink/45 text-fg-ink hover:bg-fg-ink hover:text-fg-page hover:border-fg-ink inline-flex h-[52px] items-center rounded-[16px] border px-5 text-[15px] font-medium transition-colors duration-300 ease-(--fg-ease) xl:px-6'
         >
           {COPY.secondary.label}
+        </a>
