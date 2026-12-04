@@ -33,3 +33,4 @@ const categories: NonNullable< ForgeProps['categories'] > = {
   safety: { label: 'Safety Gear', icon: 'glasses', href: '#safety', blurb: 'Eye, ear and breathing protection.' }
 }
 
+const tools: NonNullable< ForgeProps['tools'] > = {
