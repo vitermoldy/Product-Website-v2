@@ -1025,3 +1025,5 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
   const { CATEGORIES, TOOLS, TOOL_IDS, toolImage, BOARD } = useForge()
 
   // Largest tool first: a tool's place in this list is how far up the stack it sits
+  const BY_SIZE = [...TOOL_IDS].sort((a, b) => TOOLS[b].box[2] * TOOLS[b].box[3] - TOOLS[a].box[2] * TOOLS[a].box[3])
+
