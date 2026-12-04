@@ -1254,3 +1254,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         />
         <div aria-hidden className='fg-lamp pointer-events-none absolute inset-0' />
 
+        {/* A band of light passes over the bench whenever the project changes */}
