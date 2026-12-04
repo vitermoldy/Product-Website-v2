@@ -1680,3 +1680,4 @@ const ForgeSplash = () => {
     const start = () => {
       if (started) return
 
+      started = true
