@@ -60,3 +60,4 @@ export interface ForgeCategory {
 export interface ForgeTool {
   /** Name shown on the tool's label and in the kit */
   name: string
+  /** Id of the category the tool belongs to */
