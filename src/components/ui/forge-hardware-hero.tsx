@@ -1762,3 +1762,4 @@ const ForgeSplash = () => {
                 animate={
                   go
                     ? {
+                        opacity: 1,
