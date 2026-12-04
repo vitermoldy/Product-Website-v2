@@ -840,3 +840,5 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
       >
         <span aria-hidden className='bg-fg-accent h-px w-7' />
         {COPY.eyebrow}
+      </m.p>
+
