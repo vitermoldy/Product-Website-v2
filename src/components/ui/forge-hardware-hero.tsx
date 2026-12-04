@@ -1642,3 +1642,4 @@ const ForgeSplash = () => {
 
       try {
         sessionStorage.setItem(SPLASH.storageKey, '1')
+      } catch {
