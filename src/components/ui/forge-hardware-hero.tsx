@@ -763,3 +763,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
     return () => {
       teardown()
+      canvas.removeEventListener('webglcontextlost', handleLost)
