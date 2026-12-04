@@ -138,3 +138,4 @@ export interface ForgeTheme {
   ink: string
   /** Supporting text */
   grey: string
+  /** Brand accent: last headline line, primary button, active states */
