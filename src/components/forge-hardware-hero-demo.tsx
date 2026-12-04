@@ -100,3 +100,4 @@ export default function ForgeHardwareHeroDemo() {
         alt: 'A workbench with a cordless drill, bit set, saw, clamps, hammer, square, pencil and safety glasses laid out in rows'
       }}
     />
+  )
