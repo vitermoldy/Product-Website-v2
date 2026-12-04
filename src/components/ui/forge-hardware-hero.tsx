@@ -301,3 +301,4 @@ interface ForgeContextValue {
   CATEGORIES: Record< CategoryId, ResolvedCategory >
   CATEGORY_ORDER: CategoryId[]
   TOOLS: Record< ToolId, ForgeTool >
+  TOOL_IDS: ToolId[]
