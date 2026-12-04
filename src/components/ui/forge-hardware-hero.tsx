@@ -553,3 +553,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
   // Refs
   const canvasRef = useRef< HTMLCanvasElement >(null)
 
+  /**
