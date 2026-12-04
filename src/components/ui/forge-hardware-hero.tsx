@@ -2372,3 +2372,4 @@ const HeroSection = () => {
 
           <div className='lg:hidden'>
             <TrustRow />
+          </div>
