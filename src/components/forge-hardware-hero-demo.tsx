@@ -87,3 +87,4 @@ export default function ForgeHardwareHeroDemo() {
         hint: 'Tap any tool to add or remove it',
         trust: ['Trusted brands', 'Secure checkout', 'Expert support']
       }}
+      categories={categories}
