@@ -1845,3 +1845,4 @@ const panelMotion = {
 const Logo = () => {
   const { BRAND } = useForge()
 
+  return (
