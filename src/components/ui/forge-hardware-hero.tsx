@@ -2588,3 +2588,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-logo {
   font-weight: 800;
   font-stretch: 118%;
+  letter-spacing: -0.045em;
