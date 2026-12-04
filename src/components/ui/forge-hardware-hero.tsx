@@ -1284,3 +1284,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         <AnimatePresence>
           {preview && (
             <m.p
+              initial={{ opacity: 0, y: -6 }}
