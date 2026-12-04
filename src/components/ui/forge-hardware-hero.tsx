@@ -2679,3 +2679,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
       scale 0.07s ease-in,
       color 0.07s;
   }
+}
+
