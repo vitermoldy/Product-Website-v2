@@ -2071,3 +2071,4 @@ const SearchField = () => {
           tabIndex={open ? 0 : -1}
           aria-hidden={!open}
           aria-label='Search products'
+          placeholder={NAV.search.placeholder}
