@@ -707,3 +707,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       }
 
       const resizeObserver = new ResizeObserver(() => {
+        resize()
