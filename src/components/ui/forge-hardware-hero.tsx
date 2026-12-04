@@ -1551,3 +1551,4 @@ const Sparks = ({ seed, count, at, go }: { seed: number; count: number; at: numb
         <Spark key={index} spark={spark} at={at} go={go} />
       ))}
     </span>
+  )
