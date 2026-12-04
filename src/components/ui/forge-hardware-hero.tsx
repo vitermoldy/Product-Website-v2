@@ -182,3 +182,5 @@ export interface ForgeIntro {
   blur: number
   /** Seconds the window light takes to open */
   beam: number
+}
+
