@@ -1594,3 +1594,4 @@ const ForgeSplash = () => {
     const open = () => {
       if (openedRef.current) return
 
+      openedRef.current = true
