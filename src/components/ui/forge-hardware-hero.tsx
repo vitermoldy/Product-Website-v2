@@ -1856,3 +1856,4 @@ const Logo = () => {
   )
 }
 
+const CategoryList = ({ onPick }: { onPick?: () => void }) => {
