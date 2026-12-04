@@ -66,3 +66,4 @@ export interface ForgeTool {
   href: string
   /** Where the tool sits in the bench photo as [left, top, width, height] in percent; its cut-out is drawn exactly there */
   box: [number, number, number, number]
+  /** URL of the tool's transparent cut-out, cropped to its box */
