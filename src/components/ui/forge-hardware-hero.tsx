@@ -2667,3 +2667,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     scale 0.7s cubic-bezier(0.34, 1.56, 0.64, 1),
     color 0.9s var(--fg-ease);
   transform-origin: 50% 100%;
+}
+
