@@ -1749,3 +1749,4 @@ const ForgeSplash = () => {
           {/* The anvil: a faint line the letters are struck against */}
           <m.span
             aria-hidden
+            initial={{ opacity: 0, scaleX: 0.4 }}
