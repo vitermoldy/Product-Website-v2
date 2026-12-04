@@ -1,0 +1,2 @@
+import ForgeHardwareHeroDemo from '@/components/forge-hardware-hero-demo'
+
