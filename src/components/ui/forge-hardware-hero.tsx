@@ -1294,3 +1294,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
               Preview · {preview.label} · {preview.tools.length} tools
             </m.p>
           )}
+        </AnimatePresence>
+
