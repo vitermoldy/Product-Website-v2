@@ -2823,3 +2823,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   z-index: 10;
   background: radial-gradient(
     circle at calc(var(--lx) * 1%) calc(var(--ly) * 1%),
+    rgba(255, 226, 190, 0.22) 0%,
