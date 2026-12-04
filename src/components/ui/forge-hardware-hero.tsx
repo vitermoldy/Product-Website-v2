@@ -383,3 +383,4 @@ const useOpening = () => useContext(OpeningContext)
 /**
  * Loads Motion's animation, gesture, drag and layout features for the block's m
  * components. Under reduced motion, Motion drops every movement and keeps only the fades
+ */
