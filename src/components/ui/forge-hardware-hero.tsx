@@ -428,3 +428,4 @@ uniform vec3 uBase;
 uniform vec3 uLight;
 uniform float uIntensity;
 uniform float uDust;
+uniform float uGrain;
