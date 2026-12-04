@@ -2762,3 +2762,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 
 /* What shows if WebGL2 is unavailable: the same window beam, drawn once and still */
 .fg-light-fallback {
+  background: linear-gradient(
