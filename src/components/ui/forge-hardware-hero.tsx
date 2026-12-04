@@ -517,3 +517,5 @@ void main() {
   vec2 m = p - mouse;
   float glow = exp(-dot(m, m) * 7.0) * uCursor;
 
+  vec3 col = uBase + uLight * (beam * uIntensity + dust * uDust * 0.5 + glow * 0.05);
+
