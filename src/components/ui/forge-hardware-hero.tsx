@@ -2547,3 +2547,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 @media (min-width: 1024px) {
+  .fg-inset {
