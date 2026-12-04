@@ -1134,3 +1134,4 @@ type KitBoardProps = {
   onActive: (id: ToolId | null) => void
 
   // False while the splash is on; the bench photo comes up whole once it turns true
+  opened: boolean
