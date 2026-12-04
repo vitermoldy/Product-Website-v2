@@ -795,3 +795,4 @@ const fadeUp = (delay: number, go: boolean) => ({
 })
 
 /**
+ * A headline line that rolls letter by letter when its text changes: old letters lift out, new ones rise
