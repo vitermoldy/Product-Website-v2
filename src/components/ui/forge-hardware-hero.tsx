@@ -2044,3 +2044,4 @@ const SearchField = () => {
       action={NAV.search.action}
       onSubmit={handleSubmit}
       data-open={open || undefined}
+      className='fg-search-form flex items-center'
