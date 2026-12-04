@@ -19,3 +19,4 @@ import { animate, AnimatePresence, domMax, LazyMotion, m, MotionConfig, useMotio
 import { ArrowRight, BadgeCheck, Drill, Glasses, Hammer, LayoutGrid, Library, PanelTop, Ruler, Scissors, Wrench, ChevronDown, Eye, Headphones, Menu, MousePointerClick, Search, ShieldCheck, ShoppingCart, User, X, Check, Plus, RotateCcw } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 
+// Joins the truthy class names; the block's classes are passed through untouched
