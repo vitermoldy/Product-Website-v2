@@ -2157,3 +2157,4 @@ const Navbar = () => {
         <nav aria-label='Main' className='fg-container relative flex h-[76px] items-center gap-6'>
           <Logo />
 
+          <ul className='absolute left-1/2 hidden -translate-x-1/2 items-center gap-8 lg:flex'>
