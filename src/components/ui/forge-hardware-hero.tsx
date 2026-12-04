@@ -409,3 +409,4 @@ type WorkshopLightProps = {
 
 // One triangle that covers the screen, built from the vertex index, so no buffers are needed
 const VERTEX = `#version 300 es
+void main() {
