@@ -1017,3 +1017,4 @@ type BoardToolProps = {
 
 const LIFT_SPRING = { type: 'spring', stiffness: 260, damping: 24, mass: 0.7 } as const
 
+/**
