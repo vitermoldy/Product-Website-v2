@@ -1667,3 +1667,4 @@ const ForgeSplash = () => {
       animate(shakeX, [0, -strength, strength * 0.6, 0], { duration: 0.16 })
     }
 
+    const begin = () => {
