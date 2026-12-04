@@ -1794,3 +1794,5 @@ const ForgeSplash = () => {
               />
               <Sparks seed={index + 1} count={SPLASH.sparks} at={impactAt(index)} go={go} />
             </span>
+          ))}
+
