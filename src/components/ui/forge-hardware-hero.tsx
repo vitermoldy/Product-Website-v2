@@ -908,3 +908,4 @@ type ProjectPickerProps = {
 const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => {
   const { COPY, PROJECTS } = useForge()
 
+  // Refs
