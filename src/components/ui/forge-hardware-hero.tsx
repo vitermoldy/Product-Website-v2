@@ -493,3 +493,5 @@ void main() {
   // Drifting haze and long shafts give the light some body
   float haze = fbm(p * vec2(2.2, 3.0) + vec2(t * 0.03, -t * 0.045));
   float shafts = noise(vec2(across * 13.0, t * 0.12));
+  beam = shape * (0.5 + 0.9 * haze) * (0.72 + 0.5 * shafts);
+
