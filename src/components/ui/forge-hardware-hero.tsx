@@ -1841,3 +1841,4 @@ const panelMotion = {
   transition: { duration: 0.22, ease: EASE_OUT }
 }
 
+// The hit area grows through a pseudo-element, so the box the splash flies into keeps the text's size
