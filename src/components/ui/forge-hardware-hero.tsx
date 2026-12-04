@@ -1033,3 +1033,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
   const labelBelow = top < 14
 
   // The tool's centre feeds the lamp shadow in index.css, so each shadow falls away from the light
+  const style = {
