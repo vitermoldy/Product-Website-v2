@@ -2843,3 +2843,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
  * position, both in percent of the board, scaled to pixels by --fg-reach
  */
 .fg-lifted {
+  filter: drop-shadow(
