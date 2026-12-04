@@ -454,3 +454,4 @@ float fbm(vec2 p) {
     v += a * noise(p);
     p = p * 2.03 + vec2(1.7, 9.2);
     a *= 0.5;
+  }
