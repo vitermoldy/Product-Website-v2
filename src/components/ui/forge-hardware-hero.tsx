@@ -369,3 +369,4 @@ const OpeningProvider = ({ children }: { children: ReactNode }) => {
   const [opened, setOpened] = useState(!SPLASH.enabled)
 
   // Hooks
+  const open = useCallback(() => setOpened(true), [])
