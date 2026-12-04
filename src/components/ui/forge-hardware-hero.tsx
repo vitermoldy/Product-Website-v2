@@ -2127,3 +2127,5 @@ const Navbar = () => {
   useEffect(() => {
     if (!menuOpen) return
 
+    const desktop = window.matchMedia('(min-width: 1024px)')
+
