@@ -558,3 +558,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
    * or the window opening never tears down and recompiles the WebGL program
    */
   const flagsRef = useRef({ reduceMotion, finePointer, lit })
+  const syncRef = useRef<() => void>(() => {})
+
