@@ -2574,3 +2574,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   border-bottom: 1px solid transparent;
   transition:
     background-color 0.35s var(--fg-ease),
+    border-color 0.35s var(--fg-ease);
