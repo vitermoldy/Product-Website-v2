@@ -144,3 +144,4 @@ export interface ForgeTheme {
   accentDeep: string
   /** Text that sits on the accent */
   onAccent: string
+  /** Hairlines and outlines */
