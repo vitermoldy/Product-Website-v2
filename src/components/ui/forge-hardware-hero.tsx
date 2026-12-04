@@ -1835,3 +1835,4 @@ const ForgeSplash = () => {
 
 
 const panelMotion = {
+  initial: { opacity: 0, y: -6, scale: 0.98 },
