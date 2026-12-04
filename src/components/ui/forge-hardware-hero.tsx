@@ -858,3 +858,5 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
         className='text-fg-grey mt-7 max-w-[30rem] text-[16px] leading-[1.6] text-pretty sm:text-[17px] lg:[@media(max-height:900px)]:mt-5'
       >
         {COPY.subtext}
+      </m.p>
+
