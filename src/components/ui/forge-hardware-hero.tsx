@@ -370,3 +370,5 @@ const OpeningProvider = ({ children }: { children: ReactNode }) => {
 
   // Hooks
   const open = useCallback(() => setOpened(true), [])
+  const value = useMemo(() => ({ opened, open }), [opened, open])
+
