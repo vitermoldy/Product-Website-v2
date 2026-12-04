@@ -105,3 +105,4 @@ export interface ForgeCopy {
   /** Supporting paragraph under the headline */
   subtext: string
   /** Primary button */
+  primary: { label: string; href: string }
