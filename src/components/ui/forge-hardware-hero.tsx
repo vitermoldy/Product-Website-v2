@@ -964,3 +964,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
                 isActive ? 'text-fg-on-accent' : 'text-fg-ink/70 hover:text-fg-ink'
               )}
             >
+              {isActive && (
