@@ -1202,3 +1202,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
       <div aria-hidden className='fg-ruler-y absolute top-8 bottom-2.5 left-2.5 w-5 sm:top-[42px]'>
         {RULER_MARKS.filter(mark => mark < 100).map(mark => (
           <span key={mark} className='absolute -translate-y-1/2' style={{ top: `${mark}%` }}>
+            {mark / 10}
