@@ -1764,3 +1764,4 @@ const ForgeSplash = () => {
                     ? {
                         opacity: 1,
                         y: ['-0.32em', '0em', '0em'],
+                        scaleY: [1.1, 0.82, 1],
