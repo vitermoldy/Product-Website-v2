@@ -1262,3 +1262,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
               aria-hidden
               initial={{ x: '-60%', opacity: 0.9 }}
               animate={{ x: '160%', opacity: 0 }}
+              transition={{ duration: 1.1, ease: EASE_OUT }}
