@@ -2069,3 +2069,4 @@ const SearchField = () => {
           name='q'
           value={query}
           tabIndex={open ? 0 : -1}
+          aria-hidden={!open}
