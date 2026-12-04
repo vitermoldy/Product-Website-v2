@@ -1216,3 +1216,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         className='fg-board relative isolate aspect-[1600/1066] w-full overflow-hidden rounded-[14px]'
       >
         {/**
+         * The whole bench pulls into focus at once, from a little larger and softer. It starts at a
