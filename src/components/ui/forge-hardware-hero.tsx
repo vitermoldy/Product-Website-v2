@@ -666,3 +666,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         const opening = openedAt === null ? 0 : (time - openedAt) / (INTRO.beam * SHADER.speed)
 
         gl.uniform1f(uTime, still ? 12 : time)
+        gl.uniform1f(uReveal, !INTRO.enabled || still ? 1 : Math.min(1, opening))
