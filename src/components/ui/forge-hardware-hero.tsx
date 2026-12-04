@@ -2950,3 +2950,4 @@ const Forge = ({
     PROJECTS: projects.map(project => ({ ...project, icon: resolveIcon(project.icon) })),
     DEFAULT_PROJECT: defaultProject ?? projects[0]?.id ?? 'all',
     ASSETS: { board: boardImage },
+    BOARD: { ...DEFAULT_BOARD, ...boardOptions, lampRest: { ...DEFAULT_BOARD.lampRest, ...boardOptions?.lampRest } },
