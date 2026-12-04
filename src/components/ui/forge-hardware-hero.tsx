@@ -1826,3 +1826,4 @@ const ForgeSplash = () => {
         </m.p>
       </m.div>
     </div>
+  )
