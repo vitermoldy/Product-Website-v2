@@ -129,3 +129,4 @@ export interface ForgeBoardImage {
   alt: string
 }
 
+export interface ForgeTheme {
