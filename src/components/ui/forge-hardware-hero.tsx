@@ -469,3 +469,4 @@ void main() {
 
   // The beam: from a window above the top-left, falling down and to the right, swaying very slowly
   float sway = sin(t * 0.07) * 0.035 + (uMouse.x - 0.5) * 0.08 * uCursor;
+  vec2 dir = normalize(vec2(0.62 + sway, -1.0));
