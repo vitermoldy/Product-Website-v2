@@ -358,3 +358,4 @@ type OpeningType = {
 
 const OpeningContext = createContext< OpeningType >({ opened: true, open: () => {} })
 
+/**
