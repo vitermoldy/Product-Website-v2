@@ -822,3 +822,4 @@ type HeroCopyProps = {
   // The three title lines for the chosen job; the last is set in the accent
   lines: string[]
 
+  // False while the splash is still forging the logo; the copy holds hidden until it hands over
