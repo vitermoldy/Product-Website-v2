@@ -1143,3 +1143,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
   const { COPY, TOOLS, TOOL_IDS, ASSETS, BOARD, INTRO } = useForge()
 
   // Tools in reading order, top to bottom then left to right, so the Tab key moves across the bench naturally
+  const ORDER = [...TOOL_IDS].sort((a, b) => TOOLS[a].box[1] - TOOLS[b].box[1] || TOOLS[a].box[0] - TOOLS[b].box[0])
+
