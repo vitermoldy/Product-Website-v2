@@ -1692,3 +1692,4 @@ const ForgeSplash = () => {
     const handleSkip = () => {
       if (handed) return
 
+      handed = true
