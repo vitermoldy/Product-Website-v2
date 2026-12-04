@@ -2605,3 +2605,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   height: 1px;
   background: currentColor;
   transform: scaleX(0);
+  transform-origin: right;
