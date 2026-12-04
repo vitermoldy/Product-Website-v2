@@ -124,3 +124,4 @@ export interface ForgeBoardImage {
   /** Intrinsic width of the large photo in px, used for its aspect ratio */
   width: number
   /** Intrinsic height of the large photo in px */
+  height: number
