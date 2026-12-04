@@ -2876,3 +2876,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-picker {
   background: var(--fg-card);
   border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
