@@ -127,3 +127,5 @@ export interface ForgeBoardImage {
   height: number
   /** Accessible description of the photo */
   alt: string
+}
+
