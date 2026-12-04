@@ -2474,3 +2474,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   .placeholder\\:text-fg-grey\\/80::placeholder {
     color: var(--fg-grey);
     @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--fg-grey) 80%, transparent);
