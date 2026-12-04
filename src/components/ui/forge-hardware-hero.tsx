@@ -604,3 +604,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       const uReveal = at('uReveal')
       const uCursor = at('uCursor')
 
+      gl.uniform3fv(at('uBase'), SHADER.base)
