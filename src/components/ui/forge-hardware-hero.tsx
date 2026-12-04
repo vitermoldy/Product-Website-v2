@@ -2818,3 +2818,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   background: #2a2119;
 }
 
+/* A warm desk lamp that follows the pointer; it lifts the light without washing out the photo */
