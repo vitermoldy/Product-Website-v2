@@ -1453,3 +1453,4 @@ const STRIKE = 0.42
 // The full stop falls after the last letter and lands as the ember
 const DOT_DROP = 0.48
 
+const splashTimings = (name: string, splash: { firstStrike: number; strikeEvery: number; hold: number }) => {
