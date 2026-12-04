@@ -1960,3 +1960,4 @@ const CategoriesMenu = () => {
       ref={rootRef}
       className='relative'
       onPointerEnter={handleEnter}
+      onPointerLeave={handleLeave}
