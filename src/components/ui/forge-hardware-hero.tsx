@@ -231,3 +231,4 @@ export interface ForgeProps {
   tools?: Record< ToolId, ForgeTool >
   /** The jobs offered as tabs. The hero is not rendered without at least one. Default: none */
   projects?: ForgeProject[]
+  /** Id of the job the hero opens on. Default: the first project */
