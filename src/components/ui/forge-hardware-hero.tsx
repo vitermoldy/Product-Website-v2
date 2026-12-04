@@ -1333,3 +1333,4 @@ type KitDockProps = {
  * The kit as a shopping list: what the board lifted, editable from here too, with the cart button
  * counting along. No prices, because the block has none it could vouch for
  */
+const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockProps) => {
