@@ -1233,3 +1233,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           }
           transition={{ delay: INTRO.delay, duration: reduceMotion ? 0.4 : INTRO.reveal, ease: EASE_OUT }}
           src={ASSETS.board.large}
+          srcSet={`${ASSETS.board.small} 960w, ${ASSETS.board.large} 1600w`}
