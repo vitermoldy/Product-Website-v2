@@ -661,3 +661,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         mouse.y += (target.y - mouse.y) * 0.04
 
         // The beam opens from the moment the hero is lit, not from page load
+        if (isLit && openedAt === null) openedAt = time
+
