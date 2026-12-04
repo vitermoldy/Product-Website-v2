@@ -1113,3 +1113,11 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
 }
 
 
+const BoardTool = memo(BoardToolBase)
+
+
+
+
+
+
+
