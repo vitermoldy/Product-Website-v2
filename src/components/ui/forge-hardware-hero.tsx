@@ -94,3 +94,4 @@ export interface ForgeNav {
   /** Account icon link */
   account: { label: string; href: string }
   /** Cart icon link */
+  cart: { label: string; href: string }
