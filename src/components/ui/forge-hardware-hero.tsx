@@ -959,3 +959,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
               tabIndex={isActive ? 0 : -1}
               onClick={() => onPick(project.id)}
               onPointerEnter={event => handlePointerEnter(event, project.id)}
+              className={cn(
