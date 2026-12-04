@@ -1352,3 +1352,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
           {/* The count rolls like a tally counter as tools come and go */}
           <span className='relative inline-flex h-[1.25em] overflow-hidden tabular-nums'>
             <AnimatePresence mode='popLayout' initial={false}>
+              <m.span
