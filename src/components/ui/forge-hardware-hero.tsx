@@ -2218,3 +2218,4 @@ const Navbar = () => {
             transition={{ duration: 0.32, ease: EASE_OUT }}
             className='fg-inset overflow-hidden lg:hidden'
           >
+            <div className='fg-container border-fg-line border-t pt-3 pb-6'>
