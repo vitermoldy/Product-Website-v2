@@ -1634,3 +1634,4 @@ const ForgeSplash = () => {
       if (handed) return
 
       handed = true
+      const word = wordRef.current
