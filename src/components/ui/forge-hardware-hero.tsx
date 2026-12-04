@@ -385,3 +385,4 @@ const useOpening = () => useContext(OpeningContext)
  * components. Under reduced motion, Motion drops every movement and keeps only the fades
  */
 const MotionProvider = ({ children }: { children: ReactNode }) => {
+  const { REDUCED } = useForge()
