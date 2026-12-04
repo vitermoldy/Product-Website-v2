@@ -2512,3 +2512,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     .lg\\:max-w-\\[calc\\(\\(100svh-var\\(--fg-nav-space\\)-262px\\)\\*1\\.5\\+38px\\)\\] {
       max-width: calc((100svh - var(--fg-nav-space) - 262px) * 1.5 + 38px);
     }
+    .lg\\:pt-\\[calc\\(var\\(--fg-nav-space\\)\\+12px\\)\\] {
