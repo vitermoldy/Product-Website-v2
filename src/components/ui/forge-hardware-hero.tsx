@@ -896,3 +896,4 @@ const HeroCopy = memo(HeroCopyBase)
 type ProjectPickerProps = {
   active: ProjectId
 
+  // The tool being pointed at on the board: every job that uses it shows a dot
