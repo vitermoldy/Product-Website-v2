@@ -1635,3 +1635,5 @@ const ForgeSplash = () => {
 
       handed = true
       const word = wordRef.current
+      const logo = root?.querySelector< HTMLElement >('.fg-logo')
+
