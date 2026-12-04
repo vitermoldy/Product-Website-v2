@@ -966,3 +966,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
             >
               {isActive && (
                 <m.span
+                  layoutId='fg-picker-pill'
