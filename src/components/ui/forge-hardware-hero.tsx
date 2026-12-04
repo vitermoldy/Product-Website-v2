@@ -1430,3 +1430,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
             aria-hidden
             className='relative size-4 transition-transform duration-300 group-hover:translate-x-1'
           />
+        </button>
