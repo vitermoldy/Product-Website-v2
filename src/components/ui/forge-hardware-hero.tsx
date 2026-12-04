@@ -2178,3 +2178,4 @@ const Navbar = () => {
             <SearchField />
             <a
               href={NAV.account.href}
+              aria-label={NAV.account.label}
