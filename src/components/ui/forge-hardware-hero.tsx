@@ -1987,3 +1987,4 @@ const CategoriesMenu = () => {
               className='fg-focus text-fg-accent border-fg-line mt-1 flex items-center justify-between border-t px-2 pt-3 pb-1.5 text-[13px] font-semibold'
             >
               All categories
+              <ArrowRight aria-hidden className='size-4' />
