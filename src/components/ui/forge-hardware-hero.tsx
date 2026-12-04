@@ -2055,3 +2055,4 @@ const SearchField = () => {
           open ? 'border-fg-line bg-[rgba(30,29,28,0.6)]' : 'border-transparent'
         )}
       >
+        <button
