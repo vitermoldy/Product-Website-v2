@@ -1410,3 +1410,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
       </ul>
 
       <div className='flex shrink-0 items-center gap-2'>
+        {customised && (
