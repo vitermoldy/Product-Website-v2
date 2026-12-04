@@ -366,3 +366,5 @@ const OpeningProvider = ({ children }: { children: ReactNode }) => {
   const { SPLASH } = useForge()
 
   // States
+  const [opened, setOpened] = useState(!SPLASH.enabled)
+
