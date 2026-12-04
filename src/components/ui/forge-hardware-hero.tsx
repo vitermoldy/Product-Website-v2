@@ -599,3 +599,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
       const at = (name: string) => gl.getUniformLocation(program, name)
       const uRes = at('uRes')
+      const uTime = at('uTime')
