@@ -842,3 +842,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
         {COPY.eyebrow}
       </m.p>
 
+      <h1 className='fg-display text-fg-ink mt-6 lg:[@media(max-height:900px)]:mt-4'>
