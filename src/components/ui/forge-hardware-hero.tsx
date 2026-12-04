@@ -2592,3 +2592,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 /* Grows from the left on the way in and leaves to the right on the way out */
+.fg-underline {
