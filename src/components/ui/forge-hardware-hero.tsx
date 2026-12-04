@@ -2924,3 +2924,4 @@ const Forge = ({
   categories = {},
   categoryOrder = [],
   tools = {},
+  projects = [],
