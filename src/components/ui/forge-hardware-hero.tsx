@@ -1782,3 +1782,5 @@ const ForgeSplash = () => {
                 className='inline-block origin-bottom'
               >
                 {letter}
+              </m.span>
+
