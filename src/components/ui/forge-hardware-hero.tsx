@@ -575,3 +575,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
     // Builds everything the beam needs; run again if the browser restores a lost context
     const setup = () => {
+      const gl = canvas.getContext('webgl2', { antialias: false, alpha: false, powerPreference: 'low-power' })
+
