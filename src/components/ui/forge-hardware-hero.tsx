@@ -2752,3 +2752,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 @keyframes fg-ember {
   30% {
     text-shadow:
+      0 0 14px rgba(255, 214, 160, 1),
