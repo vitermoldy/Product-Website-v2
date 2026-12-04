@@ -110,3 +110,4 @@ export interface ForgeCopy {
   secondary: { label: string; href: string }
   /** Label above the project tabs */
   picker: string
+  /** Hint shown over the bench photo */
