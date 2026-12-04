@@ -158,3 +158,4 @@ export interface ForgeSplash {
   /** Seconds before the first strike */
   firstStrike: number
   /** Seconds between strikes */
+  strikeEvery: number
