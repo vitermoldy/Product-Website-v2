@@ -242,3 +242,4 @@ export interface ForgeProps {
   /** Bench intro dials; any subset overrides the originals */
   intro?: Partial< ForgeIntro >
   /** Bench lamp and lift dials; any subset overrides the originals */
+  boardOptions?: Partial< ForgeBoardOptions >
