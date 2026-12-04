@@ -95,3 +95,4 @@ export interface ForgeNav {
   account: { label: string; href: string }
   /** Cart icon link */
   cart: { label: string; href: string }
+  /** Pixels scrolled before the bar picks up its frosted background */
