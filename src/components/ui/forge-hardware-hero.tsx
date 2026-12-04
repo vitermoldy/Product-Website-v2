@@ -1878,3 +1878,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
               <span className='min-w-0 flex-1'>
                 <span className='text-fg-ink block text-[14px] font-medium'>{category.label}</span>
                 <span className='text-fg-grey block truncate text-[12.5px]'>{category.blurb}</span>
+              </span>
