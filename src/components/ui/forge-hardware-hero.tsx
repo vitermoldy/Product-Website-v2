@@ -1227,3 +1227,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
               : false
           }
           animate={
+            opened || !INTRO.enabled
