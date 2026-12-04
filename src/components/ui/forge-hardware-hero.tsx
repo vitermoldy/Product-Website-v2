@@ -529,3 +529,5 @@ void main() {
 const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
   const shader = gl.createShader(type)
 
+  if (!shader) return null
+
