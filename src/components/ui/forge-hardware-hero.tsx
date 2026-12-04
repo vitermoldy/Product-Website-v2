@@ -937,3 +937,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
       <p className='font-fg-mono text-fg-grey shrink-0 text-[10.5px] tracking-[0.2em] uppercase'>{COPY.picker}</p>
       <div
         role='radiogroup'
+        aria-label={COPY.picker}
