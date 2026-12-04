@@ -2871,3 +2871,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-sweep {
   background: linear-gradient(90deg, transparent, rgba(255, 236, 214, 0.16) 50%, transparent);
   mix-blend-mode: screen;
+}
+
