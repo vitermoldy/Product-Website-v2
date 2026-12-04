@@ -656,3 +656,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         const { reduceMotion: still, finePointer: fine, lit: isLit } = flags.current
 
         time += Math.min(now - last, 50) * 0.001 * SHADER.speed
+        last = now
