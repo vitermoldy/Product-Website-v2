@@ -731,3 +731,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       window.addEventListener('scroll', markStale, { passive: true })
       window.addEventListener('pointermove', handlePointer, { passive: true })
 
+      return () => {
