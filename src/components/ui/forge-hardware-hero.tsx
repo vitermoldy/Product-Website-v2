@@ -177,3 +177,4 @@ export interface ForgeIntro {
   /** Seconds the bench takes to come into focus */
   reveal: number
   /** Starting scale of the bench photo */
+  scale: number
