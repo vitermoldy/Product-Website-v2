@@ -2716,3 +2716,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 .fg-splash-word {
+  font-size: clamp(76px, 13vw, 190px);
