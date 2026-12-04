@@ -1990,3 +1990,4 @@ const CategoriesMenu = () => {
               <ArrowRight aria-hidden className='size-4' />
             </a>
           </m.div>
+        )}
