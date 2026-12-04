@@ -1300,3 +1300,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           {opened && (
             <m.p
               key='hint'
+              initial={{ opacity: 0, y: 6 }}
