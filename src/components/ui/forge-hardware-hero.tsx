@@ -329,3 +329,4 @@ const useForge = () => {
 
 // Server render and first paint assume the query fails; the real value lands on hydration
 const useMediaQuery = (query: string) => {
+  const subscribe = useCallback(
