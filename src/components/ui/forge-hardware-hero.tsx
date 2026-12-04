@@ -175,3 +175,4 @@ export interface ForgeIntro {
   /** Seconds after the splash hands over before the bench starts to appear */
   delay: number
   /** Seconds the bench takes to come into focus */
+  reveal: number
