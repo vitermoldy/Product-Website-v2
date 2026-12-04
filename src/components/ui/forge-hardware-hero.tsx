@@ -2848,3 +2848,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
         rgba(0, 0, 0, 0.78)
     )
     brightness(1.14) saturate(1.06);
+}
+
