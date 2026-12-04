@@ -2922,3 +2922,4 @@ const Forge = ({
   nav = { links: [], search: { action: '#', placeholder: '' }, account: { label: '', href: '#' }, cart: { label: '', href: '#' }, frostAfter: 12 },
   copy = { eyebrow: '', subtext: '', primary: { label: '', href: '#' }, secondary: { label: '', href: '#' }, picker: '', hint: '', trust: [] },
   categories = {},
+  categoryOrder = [],
