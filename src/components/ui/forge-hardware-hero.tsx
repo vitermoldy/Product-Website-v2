@@ -747,3 +747,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
     }
 
     // A GPU reset or a backgrounded mobile tab can drop the context; keep it restorable and rebuild then
+    const handleLost = (event: Event) => {
