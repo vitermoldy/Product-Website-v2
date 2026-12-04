@@ -2494,3 +2494,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
       background-color: var(--fg-ink);
     }
     @supports (color: color-mix(in lab, red, red)) {
+      .hover\\:bg-fg-ink\\/\\[0\\.06\\]:hover {
