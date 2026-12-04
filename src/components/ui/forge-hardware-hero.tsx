@@ -1149,3 +1149,5 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
     '--lx': BOARD.lampRest.x,
     '--ly': BOARD.lampRest.y,
     '--fg-reach': `${BOARD.shadowReach / 100}px`
+  } as CSSProperties
+
