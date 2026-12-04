@@ -2988,3 +2988,4 @@ const Forge = ({
           </OpeningProvider>
         </div>
       </MotionProvider>
+    </ForgeContext.Provider>
