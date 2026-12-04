@@ -2311,3 +2311,4 @@ const HeroSection = () => {
 
     if (!next) return
 
+    setProjectId(id)
