@@ -2323,3 +2323,5 @@ const HeroSection = () => {
 
   const handleRemove = useCallback((id: ToolId) => {
     setKit(current => current.filter(item => item !== id))
+  }, [])
+
