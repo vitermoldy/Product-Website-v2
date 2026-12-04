@@ -2953,3 +2953,4 @@ const Forge = ({
     BOARD: { ...DEFAULT_BOARD, ...boardOptions, lampRest: { ...DEFAULT_BOARD.lampRest, ...boardOptions?.lampRest } },
     INTRO: { ...DEFAULT_INTRO, ...intro },
     SPLASH: resolvedSplash,
+    SHADER: { ...DEFAULT_SHADER, ...shader },
