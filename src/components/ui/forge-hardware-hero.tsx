@@ -1073,3 +1073,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
         src={toolImage(id)}
         alt=''
         draggable={false}
+        decoding='async'
