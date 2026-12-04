@@ -66,3 +66,4 @@ export default function ForgeHardwareHeroDemo() {
       reducedMotion={capture ? true : undefined}
       brand={{ name: 'Forge', href: '#' }}
       nav={{
+        links: [
