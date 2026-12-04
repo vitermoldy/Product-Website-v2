@@ -2046,3 +2046,4 @@ const SearchField = () => {
       data-open={open || undefined}
       className='fg-search-form flex items-center'
     >
+      <m.div
