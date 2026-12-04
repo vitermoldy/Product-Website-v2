@@ -2223,3 +2223,4 @@ const Navbar = () => {
                 {NAV.links
                   .filter(link => !link.menu)
                   .map(link => (
+                    <li key={link.label}>
