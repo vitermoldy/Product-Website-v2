@@ -2354,3 +2354,4 @@ const HeroSection = () => {
                 active={active}
                 finePointer={finePointer}
                 reduceMotion={reduceMotion}
+                onToggle={handleToggle}
