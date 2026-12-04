@@ -1776,3 +1776,4 @@ const ForgeSplash = () => {
                   y: { duration: STRIKE, delay: strikeAt(index), times: [0, 0.35, 1], ease: 'easeOut' },
                   scaleY: { duration: STRIKE, delay: strikeAt(index), times: [0, 0.35, 1] },
                   scaleX: { duration: STRIKE, delay: strikeAt(index), times: [0, 0.35, 1] },
+                  color: { duration: 1.3, delay: strikeAt(index) + 0.1, times: [0, 0.2, 0.55, 1] },
