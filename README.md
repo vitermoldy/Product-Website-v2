@@ -20,3 +20,4 @@ Di layar di bawah 1024 px atau dengan "kurangi gerakan" aktif, splash dilewati d
 - `src/components/forge-hardware-hero-demo.tsx`: halaman, berisi data toko dari demo prompt (kategori, perkakas, proyek, teks).
 - `public/forge/`: foto meja kerja dan potongan tiap perkakas. `public/fonts/`: subset Archivo dan Geist Mono. Di prompt keduanya ditanam sebagai base64; di sini disimpan sebagai file agar bundle JavaScript tetap kecil.
 
+Komponen shadcn baru masuk ke `src/components/ui` (`npx shadcn@latest add <nama>`), sesuai alias `ui` di `components.json`. Folder ini penting karena CLI shadcn dan alias `@/components/ui` mengandalkannya.
