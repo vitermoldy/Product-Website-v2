@@ -1792,3 +1792,4 @@ const ForgeSplash = () => {
                 transition={{ duration: 0.5, delay: impactAt(index), times: [0, 0.15, 1] }}
                 className='fg-splash-flash absolute inset-x-[-25%] bottom-[-0.08em] h-[0.16em]'
               />
+              <Sparks seed={index + 1} count={SPLASH.sparks} at={impactAt(index)} go={go} />
