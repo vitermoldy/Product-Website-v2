@@ -313,3 +313,5 @@ interface ForgeContextValue {
   REDUCED: boolean | undefined
 }
 
+const ForgeContext = createContext< ForgeContextValue | null >(null)
+
