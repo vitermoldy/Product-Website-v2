@@ -2945,3 +2945,4 @@ const Forge = ({
     CATEGORIES: Object.fromEntries(Object.entries(categories).map(([id, category]) => [id, { ...category, icon: resolveIcon(category.icon) }])),
     CATEGORY_ORDER: categoryOrder,
     TOOLS: tools,
+    TOOL_IDS: Object.keys(tools),
