@@ -400,3 +400,4 @@ const MotionProvider = ({ children }: { children: ReactNode }) => {
 
 
 type WorkshopLightProps = {
+  reduceMotion: boolean
