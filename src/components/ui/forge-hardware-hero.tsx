@@ -262,3 +262,4 @@ const DEFAULT_THEME: ForgeTheme = {
   ink: '#F5F3EF',
   grey: '#AAA7A3',
   accent: '#FF814D',
+  accentDeep: '#F26A33',
