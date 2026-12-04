@@ -2065,3 +2065,4 @@ const SearchField = () => {
         </button>
         <input
           ref={inputRef}
+          type='search'
