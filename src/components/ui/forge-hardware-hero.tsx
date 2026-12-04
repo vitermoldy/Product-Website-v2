@@ -1072,3 +1072,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
       <m.img
         src={toolImage(id)}
         alt=''
+        draggable={false}
