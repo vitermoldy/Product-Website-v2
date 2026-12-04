@@ -1053,3 +1053,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
   // The kit lifts one tool after another rather than all at once
   const delay = inKit && !reduceMotion ? order * 0.06 : 0
   const opacity = inKit || active ? 1 : 0
+  const target = { opacity: active ? 1 : opacity, y: lifted ? -BOARD.lift : 0, scale: lifted ? BOARD.liftScale : 1 }
