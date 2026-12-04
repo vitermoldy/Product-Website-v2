@@ -1900,3 +1900,5 @@ const CategoriesMenu = () => {
   const timer = useRef(0)
 
   useEffect(() => {
+    if (!open) return
+
