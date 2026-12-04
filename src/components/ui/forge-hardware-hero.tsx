@@ -2392,3 +2392,4 @@ const useReducedPreference = () => {
 
 const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve from the --fg-* variables the root writes from the theme prop */
 [data-slot='forge'] {
+  --font-fg-sans: 'Archivo', ui-sans-serif, system-ui, sans-serif;
