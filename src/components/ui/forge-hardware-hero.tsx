@@ -187,3 +187,4 @@ export interface ForgeIntro {
 export interface ForgeBoardOptions {
   /** How dark the tools you do not need go, 0 = untouched, 1 = black */
   dim: number
+  /** How far a kit tool lifts off the board, in px */
