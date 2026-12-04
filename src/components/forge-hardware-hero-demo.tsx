@@ -61,3 +61,4 @@ const isCapture = () => typeof window !== 'undefined' && /[?&]capture=1/.test(wi
 export default function ForgeHardwareHeroDemo() {
   const [capture] = useState(isCapture)
 
+  return (
