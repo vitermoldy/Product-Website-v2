@@ -847,3 +847,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
         {lines.map((line, index) => (
           <span key={index} aria-hidden className='fg-mask block'>
             <m.span {...lineReveal(index, go)} className={cn('block', index === lastLine && 'text-fg-accent')}>
+              <RollingLine text={line} delay={index * 0.09} />
