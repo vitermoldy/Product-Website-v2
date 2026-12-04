@@ -230,3 +230,4 @@ export interface ForgeProps {
   /** The tools lying on the bench, by id. Default: none */
   tools?: Record< ToolId, ForgeTool >
   /** The jobs offered as tabs. The hero is not rendered without at least one. Default: none */
+  projects?: ForgeProject[]
