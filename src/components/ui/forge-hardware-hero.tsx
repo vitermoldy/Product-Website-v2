@@ -2648,3 +2648,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-sheen::after {
   content: '';
   position: absolute;
+  inset: 0;
