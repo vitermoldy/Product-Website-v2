@@ -875,3 +875,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
           />
         </a>
         <a
+          href={COPY.secondary.href}
