@@ -2791,3 +2791,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 
 .fg-ruler-x,
 .fg-ruler-y {
+  font-family: var(--font-fg-mono);
