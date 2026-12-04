@@ -1491,3 +1491,4 @@ const sparksFor = (seed: number, count: number) =>
 
     return {
       x: round(Math.cos(angle) * speed),
+      y: round(Math.sin(angle) * speed),
