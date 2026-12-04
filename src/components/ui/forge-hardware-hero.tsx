@@ -723,3 +723,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       draw(performance.now())
       canvas.dataset.ready = 'true'
       syncRef.current = sync
+      sync()
+
