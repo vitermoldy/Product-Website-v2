@@ -2438,3 +2438,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     color: var(--fg-accent);
   }
   .text-fg-grey {
+    color: var(--fg-grey);
