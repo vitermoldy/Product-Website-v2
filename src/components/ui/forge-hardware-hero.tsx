@@ -544,3 +544,4 @@ const compile = (gl: WebGL2RenderingContext, type: number, source: string) => {
 }
 
 /**
+ * Raw WebGL2 rather than three: one full-screen pass needs no scene graph. It pauses off screen and in
