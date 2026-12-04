@@ -2010,3 +2010,4 @@ const SearchField = () => {
   // Hooks
   const reduceMotion = useReducedMotion()
 
+  useEffect(() => {
