@@ -648,3 +648,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         rect.height = box.height || 1
       }
 
+      const markStale = () => {
