@@ -943,3 +943,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
         className='fg-picker flex [scrollbar-width:none] gap-1 overflow-x-auto rounded-[14px] p-1'
       >
         {PROJECTS.map((project, index) => {
+          const isActive = project.id === active
