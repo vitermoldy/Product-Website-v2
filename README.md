@@ -13,3 +13,5 @@ npm run preview  # http://localhost:4201, menyajikan dist/
 
 Di layar di bawah 1024 px atau dengan "kurangi gerakan" aktif, splash dilewati dan hero langsung tampil.
 
+## Struktur
+
