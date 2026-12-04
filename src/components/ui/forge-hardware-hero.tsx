@@ -586,3 +586,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
 
       if (!vertex || !fragment || !program) return () => {}
 
+      gl.attachShader(program, vertex)
