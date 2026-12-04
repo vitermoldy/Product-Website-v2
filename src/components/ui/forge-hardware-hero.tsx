@@ -2850,3 +2850,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
     brightness(1.14) saturate(1.06);
 }
 
+/* A tool outside the kit, shown while hovered, at the board's own light */
