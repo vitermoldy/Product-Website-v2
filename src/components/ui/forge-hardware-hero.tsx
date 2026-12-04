@@ -1619,3 +1619,4 @@ const ForgeSplash = () => {
     if (reduceMotion || seen || skipped) {
       later(0, () => {
         open()
+        finish()
