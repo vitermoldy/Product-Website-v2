@@ -703,3 +703,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         if (stale) measure()
 
         target.x = (event.clientX - rect.left) / rect.width
+        target.y = 1 - (event.clientY - rect.top) / rect.height
