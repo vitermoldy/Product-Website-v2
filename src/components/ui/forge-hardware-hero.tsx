@@ -501,3 +501,4 @@ void main() {
     float scale = 22.0 + fl * 16.0;
     vec2 q = p * scale;
     q.y -= t * (0.35 + fl * 0.2);
+    q.x += sin(t * 0.25 + fl * 2.0 + q.y * 0.08) * 0.6;
