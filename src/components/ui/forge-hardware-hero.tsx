@@ -566,3 +566,5 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
   }, [reduceMotion, finePointer, lit])
 
   useEffect(() => {
+    const canvas = canvasRef.current
+
