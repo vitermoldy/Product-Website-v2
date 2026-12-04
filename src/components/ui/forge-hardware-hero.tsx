@@ -1730,3 +1730,4 @@ const ForgeSplash = () => {
         className='bg-fg-page absolute inset-0'
       />
 
+      {/* Heat that builds with every strike and dies with the hand-off */}
