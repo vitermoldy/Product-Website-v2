@@ -1083,3 +1083,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
 
       <AnimatePresence>
         {active && (
+          <m.span
