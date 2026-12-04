@@ -2976,3 +2976,4 @@ const Forge = ({
         {/* The pre-paint script may mark the root before React hydrates, which is expected */}
         <div
           data-slot='forge'
+          suppressHydrationWarning
