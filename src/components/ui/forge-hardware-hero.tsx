@@ -2774,3 +2774,5 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 .fg-light-canvas {
   opacity: 0;
   transition: opacity 1.2s var(--fg-ease);
+}
+
