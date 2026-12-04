@@ -1378,3 +1378,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
               key={id}
               layout
               initial={{ opacity: 0, scale: 0.6 }}
+              animate={{ opacity: 1, scale: 1 }}
