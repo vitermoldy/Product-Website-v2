@@ -24,3 +24,4 @@ const cn = (...classes: Array< string | false | null | undefined >) => classes.f
 
 /* ------------------------------ Props ------------------------------ */
 
+type CategoryId = string
