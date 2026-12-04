@@ -860,3 +860,4 @@ const HeroCopyBase = ({ lines, go }: HeroCopyProps) => {
         {COPY.subtext}
       </m.p>
 
+      <m.div
