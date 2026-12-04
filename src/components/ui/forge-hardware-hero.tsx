@@ -1820,3 +1820,4 @@ const ForgeSplash = () => {
             letterSpacing: stage === 'forge' ? '0.32em' : '0.5em'
           }}
           transition={{ duration: stage === 'forge' ? 0.9 : 0.25, delay: stage === 'forge' ? DOT_IMPACT - 0.1 : 0 }}
+          className='font-fg-mono text-fg-grey absolute top-[calc(100%+28px)] text-[11px] whitespace-nowrap uppercase'
