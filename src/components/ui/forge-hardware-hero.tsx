@@ -1422,3 +1422,4 @@ const KitDockBase = ({ project, kit, customised, onRemove, onReset }: KitDockPro
         )}
         <button
           type='button'
+          disabled={count === 0}
