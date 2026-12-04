@@ -465,3 +465,5 @@ void main() {
   vec2 p = frag / unit;
   vec2 size = uRes / unit;
   vec2 mouse = uMouse * size;
+  float t = uTime;
+
