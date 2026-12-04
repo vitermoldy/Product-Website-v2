@@ -672,3 +672,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
         gl.drawArrays(gl.TRIANGLES, 0, 3)
       }
 
+      const loop = (now: number) => {
