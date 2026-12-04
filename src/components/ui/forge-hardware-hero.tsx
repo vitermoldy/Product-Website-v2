@@ -86,3 +86,4 @@ export interface ForgeProject {
 type ResolvedCategory = Omit< ForgeCategory, 'icon' > & { icon: LucideIcon }
 type ResolvedProject = Omit< ForgeProject, 'icon' > & { icon: LucideIcon }
 
+export interface ForgeNav {
