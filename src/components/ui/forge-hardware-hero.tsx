@@ -1772,3 +1772,4 @@ const ForgeSplash = () => {
                     : { opacity: 0 }
                 }
                 transition={{
+                  opacity: { duration: 0.05, delay: strikeAt(index) },
