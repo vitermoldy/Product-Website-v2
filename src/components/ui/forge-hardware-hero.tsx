@@ -7,3 +7,4 @@
  * Content (brand, navigation, copy, categories, tools, projects and the bench photo) is passed as props; the demo
  * supplies the original shop. Colours, splash, intro, lamp and shader dials are props with the original values as defaults.
  *
+ * Dependencies: motion (motion/react), lucide-react
