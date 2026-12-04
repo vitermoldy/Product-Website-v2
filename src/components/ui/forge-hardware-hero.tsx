@@ -1811,3 +1811,5 @@ const ForgeSplash = () => {
             </m.span>
             <Sparks seed={99} count={SPLASH.sparks * 2} at={DOT_IMPACT} go={go} />
           </span>
+        </div>
+
