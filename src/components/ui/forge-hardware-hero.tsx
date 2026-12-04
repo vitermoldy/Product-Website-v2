@@ -2923,3 +2923,4 @@ const Forge = ({
   copy = { eyebrow: '', subtext: '', primary: { label: '', href: '#' }, secondary: { label: '', href: '#' }, picker: '', hint: '', trust: [] },
   categories = {},
   categoryOrder = [],
+  tools = {},
