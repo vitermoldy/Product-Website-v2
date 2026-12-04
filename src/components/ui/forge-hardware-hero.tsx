@@ -2356,3 +2356,4 @@ const HeroSection = () => {
                 reduceMotion={reduceMotion}
                 onToggle={handleToggle}
                 onActive={setActive}
+                opened={opened}
