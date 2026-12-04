@@ -938,3 +938,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
       <div
         role='radiogroup'
         aria-label={COPY.picker}
+        onKeyDown={handleKeyDown}
