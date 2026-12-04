@@ -1272,3 +1272,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
           <BoardTool
             key={id}
             id={id}
+            inKit={kit.includes(id)}
