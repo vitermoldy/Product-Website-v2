@@ -673,3 +673,4 @@ const WorkshopLight = ({ reduceMotion, finePointer, lit }: WorkshopLightProps) =
       }
 
       const loop = (now: number) => {
+        draw(now)
