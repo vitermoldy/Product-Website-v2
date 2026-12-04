@@ -1487,3 +1487,5 @@ const sparksFor = (seed: number, count: number) =>
     const speed = 50 + 90 * rand(seed * 17 + i * 3)
 
     // Rounded, so the server and the browser print the same inline sizes
+    const round = (value: number) => Math.round(value * 10) / 10
+
