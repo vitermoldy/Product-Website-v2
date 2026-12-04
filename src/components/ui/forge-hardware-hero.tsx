@@ -1790,3 +1790,4 @@ const ForgeSplash = () => {
                 initial={{ opacity: 0 }}
                 animate={go ? { opacity: [0, 1, 0] } : { opacity: 0 }}
                 transition={{ duration: 0.5, delay: impactAt(index), times: [0, 0.15, 1] }}
+                className='fg-splash-flash absolute inset-x-[-25%] bottom-[-0.08em] h-[0.16em]'
