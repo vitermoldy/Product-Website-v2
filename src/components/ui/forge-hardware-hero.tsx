@@ -917,3 +917,5 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
   // Pointing at the chosen job ends any preview; pointing at another one previews it
   const handlePointerEnter = (event: ReactPointerEvent< HTMLButtonElement >, id: ProjectId) => {
     if (event.pointerType === 'mouse') onPeek(id === active ? null : id)
+  }
+
