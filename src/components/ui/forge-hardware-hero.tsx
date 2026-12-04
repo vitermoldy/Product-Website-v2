@@ -2480,3 +2480,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   .focus-within\\:border-fg-accent:focus-within {
     border-color: var(--fg-accent);
   }
+  @media (hover: hover) {
