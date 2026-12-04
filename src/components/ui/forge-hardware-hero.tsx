@@ -1248,3 +1248,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
         <m.div
           aria-hidden
           initial={false}
+          animate={{ opacity: bright ? 0 : kit.length ? BOARD.dim : 0.12 }}
