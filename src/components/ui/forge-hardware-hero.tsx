@@ -2352,3 +2352,4 @@ const HeroSection = () => {
                 kit={preview ? preview.tools : kit}
                 preview={preview}
                 active={active}
+                finePointer={finePointer}
