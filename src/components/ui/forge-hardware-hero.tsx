@@ -2094,3 +2094,5 @@ const Navbar = () => {
 
   // States
   const [scrolled, setScrolled] = useState(false)
+  const [menuOpen, setMenuOpen] = useState(false)
+
