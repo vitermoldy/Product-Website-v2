@@ -524,3 +524,5 @@ void main() {
   col += (hash(frag + fract(t * 7.3) * 91.0) - 0.5) * uGrain;
 
   fragColor = vec4(col, 1.0);
+}`
+
