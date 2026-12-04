@@ -1796,3 +1796,4 @@ const ForgeSplash = () => {
             </span>
           ))}
 
+          {/* The full stop falls last, molten, and stays lit as the brand's ember */}
