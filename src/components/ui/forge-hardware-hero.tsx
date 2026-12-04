@@ -2559,3 +2559,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
 }
 
 .fg-root ::selection {
+  background: var(--fg-accent);
