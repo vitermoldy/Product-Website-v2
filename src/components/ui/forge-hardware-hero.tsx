@@ -1093,3 +1093,4 @@ const BoardToolBase = ({ id, inKit, active, order, reduceMotion, onToggle, onAct
               labelBelow ? 'top-[calc(100%+8px)]' : 'bottom-[calc(100%+8px)]'
             )}
           >
+            <span
