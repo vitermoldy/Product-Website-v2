@@ -1584,3 +1584,5 @@ const ForgeSplash = () => {
   useEffect(() => {
     const root = rootRef.current?.closest< HTMLElement >('.fg-root')
     const timers: number[] = []
+    const later = (seconds: number, run: () => void) => timers.push(window.setTimeout(run, seconds * 1000))
+
