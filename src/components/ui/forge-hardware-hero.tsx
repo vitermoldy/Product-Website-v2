@@ -1163,3 +1163,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
 
   useEffect(() => () => cancelAnimationFrame(frameRef.current), [])
 
+  // The lamp is written once per frame at most, however fast the pointer events arrive
