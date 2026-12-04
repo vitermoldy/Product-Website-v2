@@ -928,3 +928,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
 
     const next = (activeIndex + step + PROJECTS.length) % PROJECTS.length
 
+    onPick(PROJECTS[next].id)
