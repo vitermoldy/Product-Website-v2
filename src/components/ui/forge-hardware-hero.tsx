@@ -2985,3 +2985,4 @@ const Forge = ({
             <main>{projects.length > 0 && <HeroSection />}</main>
             {/* At the root, so it covers the sticky nav as well as the hero */}
             {resolvedSplash.enabled && <ForgeSplash />}
+          </OpeningProvider>
