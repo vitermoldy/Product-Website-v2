@@ -2258,3 +2258,5 @@ const Navbar = () => {
 const TRUST_ICONS = [BadgeCheck, ShieldCheck, Headphones]
 
 const TrustRow = () => {
+  const { COPY } = useForge()
+
