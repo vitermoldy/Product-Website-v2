@@ -2289,3 +2289,4 @@ const HeroSection = () => {
   // States
   const [projectId, setProjectId] = useState< ProjectId >(DEFAULT_PROJECT)
   const [kit, setKit] = useState< ToolId[] >(PROJECTS.find(item => item.id === DEFAULT_PROJECT)?.tools ?? [])
+  const [active, setActive] = useState< ToolId | null >(null)
