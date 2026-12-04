@@ -350,3 +350,4 @@ const useMediaQuery = (query: string) => {
 
 
 
+type OpeningType = {
