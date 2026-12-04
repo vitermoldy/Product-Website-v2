@@ -468,3 +468,4 @@ void main() {
   float t = uTime;
 
   // The beam: from a window above the top-left, falling down and to the right, swaying very slowly
+  float sway = sin(t * 0.07) * 0.035 + (uMouse.x - 0.5) * 0.08 * uCursor;
