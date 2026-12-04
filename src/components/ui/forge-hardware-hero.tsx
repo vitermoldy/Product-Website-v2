@@ -911,3 +911,4 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
   // Refs
   const buttonRefs = useRef<(HTMLButtonElement | null)[]>([])
 
+  // Vars
