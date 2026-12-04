@@ -1860,3 +1860,4 @@ const CategoryList = ({ onPick }: { onPick?: () => void }) => {
   const { CATEGORIES, CATEGORY_ORDER } = useForge()
 
   return (
+    <ul className='grid gap-0.5'>
