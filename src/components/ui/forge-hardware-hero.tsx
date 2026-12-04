@@ -1198,3 +1198,4 @@ const KitBoard = ({ project, kit, preview, active, finePointer, reduceMotion, on
             {mark / 10}
           </span>
         ))}
+      </div>
