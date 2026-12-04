@@ -2266,3 +2266,4 @@ const TrustRow = () => {
         const Icon = TRUST_ICONS[index % TRUST_ICONS.length]
 
         return (
+          <li key={item} className='flex items-center gap-1.5'>
