@@ -926,3 +926,5 @@ const ProjectPicker = ({ active, tool, onPick, onPeek }: ProjectPickerProps) => 
 
     event.preventDefault()
 
+    const next = (activeIndex + step + PROJECTS.length) % PROJECTS.length
+
