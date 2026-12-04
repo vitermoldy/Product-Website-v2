@@ -1507,3 +1507,5 @@ type SparkType = ReturnType< typeof sparksFor >[number]
 const Spark = ({ spark, at, go }: { spark: SparkType; at: number; go: boolean }) => {
   // Refs
   const sparkRef = useRef< HTMLSpanElement >(null)
+  const animationRef = useRef< Animation | null >(null)
+
