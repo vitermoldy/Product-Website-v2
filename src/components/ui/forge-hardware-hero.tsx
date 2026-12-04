@@ -2654,3 +2654,4 @@ const BLOCK_CSS = `/* Theme roles (the block's @theme inline): colours resolve f
   pointer-events: none;
 }
 
+.fg-sheen:hover::after {
